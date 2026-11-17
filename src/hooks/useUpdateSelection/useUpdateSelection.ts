@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import callOnChange from "../../utils/callOnChange";
 import { Item, MassagedSelectProps } from "../../utils/SelectTypes";
 import inspect from "browser-util-inspect";
@@ -17,7 +17,7 @@ function isBooleanSwitch(props: MassagedSelectProps): boolean {
 
 function useUpdateSelection(
   props: MassagedSelectProps,
-  isCheckRadio = false
+  isCheckRadio = false,
 ): void {
   let originalSelection = props.selection;
   let selection = props.selection;
@@ -30,7 +30,7 @@ function useUpdateSelection(
       // No duplicates, distinct
       let selectionValues = selection.map((item) => item.value);
       let newSelection = selection.filter(
-        (item, index) => selectionValues.indexOf(item.value) === index
+        (item, index) => selectionValues.indexOf(item.value) === index,
       );
 
       // eslint-disable-next-line
@@ -45,7 +45,7 @@ function useUpdateSelection(
     if (!props.creatable && !booleanSwitch) {
       // Not creatable, only allow selections in the options
       let newSelection = selection.filter((item) =>
-        props.options.some((option) => option.value === item.value)
+        props.options.some((option) => option.value === item.value),
       );
 
       if (newSelection.length !== selection.length) selection = newSelection;
@@ -67,7 +67,7 @@ function useUpdateSelection(
       callOnChange(
         props,
         selection.map((item) => item.value),
-        "replace"
+        "replace",
       );
     }
   }, [
@@ -77,11 +77,16 @@ function useUpdateSelection(
     JSON.stringify(inspect(props.options)),
   ]);
 
+  const prevParseTo = useRef(props.parseTo);
   useEffect(() => {
+    // Don't fire onChange on init, only when parseTo actually changes
+    if (prevParseTo.current === props.parseTo) return;
+    prevParseTo.current = props.parseTo;
+
     callOnChange(
       props,
       selection.map((item) => item.value),
-      "replace"
+      "replace",
     ); // Always update with different parsing
     // eslint-disable-next-line
   }, [props.parseTo]);
