@@ -1,5 +1,4 @@
 import React from "react";
-import { storiesOf } from "@storybook/react";
 import { action } from "storybook/actions";
 import { mockStyles } from "../../mocks";
 import props from "../../utils/defaultProps";
@@ -28,56 +27,66 @@ let search = (
   />
 );
 
-storiesOf("(Internal) SelectionWrapper", module).add("closed", () => (
-  <SelectionWrapper
-    onFocus={action("onFocus")}
-    onBlur={action("onBlur")}
-    {...mockStyles}
-    areOptionsOpen={false}
-    SelectionList={selectionList}
-    Search={search}
-  />
-));
+export default {
+  title: "(Internal) SelectionWrapper",
+};
 
-storiesOf("(Internal) SelectionWrapper", module).add("open", () => (
-  <SelectionWrapper
-    onFocus={action("onFocus")}
-    onBlur={action("onBlur")}
-    {...mockStyles}
-    areOptionsOpen={true}
-    SelectionList={selectionList}
-    Search={search}
-  />
-));
+export const Closed = {
+  render: () => (
+    <SelectionWrapper
+      onFocus={action("onFocus")}
+      onBlur={action("onBlur")}
+      {...mockStyles}
+      areOptionsOpen={false}
+      SelectionList={selectionList}
+      Search={search}
+    />
+  ),
+};
+
+export const Open = {
+  render: () => (
+    <SelectionWrapper
+      onFocus={action("onFocus")}
+      onBlur={action("onBlur")}
+      {...mockStyles}
+      areOptionsOpen={true}
+      SelectionList={selectionList}
+      Search={search}
+    />
+  ),
+};
 
 let styles = {
   ...mockStyles,
   styles_disabled: true,
 };
 
-storiesOf("(Internal) SelectionWrapper", module).add("disabled", () => (
-  <SelectionWrapper
-    onFocus={action("onFocus")}
-    onBlur={action("onBlur")}
-    {...styles}
-    areOptionsOpen={false}
-    SelectionList={
-      <SelectionList
-        itemList={props.selection}
-        onClick={action("onRemove")}
-        removable={!props.disabled && props.removable}
-        Item={Selection}
-        {...styles}
-      />
-    }
-    Search={
-      <Search
-        placeholder={props.placeholder}
-        searchText={""}
-        onKeyDown={action("onKeyDown")}
-        onChange={action("onChange")}
-        {...styles}
-      />
-    }
-  />
-));
+export const Disabled = {
+  render: () => (
+    <SelectionWrapper
+      onFocus={action("onFocus")}
+      onBlur={action("onBlur")}
+      {...styles}
+      areOptionsOpen={false}
+      SelectionList={
+        <SelectionList
+          itemList={props.selection}
+          onClick={action("onRemove")}
+          removable={!props.disabled && props.removable}
+          Item={Selection}
+          {...styles}
+        />
+      }
+      Search={
+        <Search
+          placeholder={props.placeholder}
+          searchText={""}
+          onKeyDown={action("onKeyDown")}
+          onChange={action("onChange")}
+          {...styles}
+        />
+      }
+    />
+  ),
+};

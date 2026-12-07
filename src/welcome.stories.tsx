@@ -1,5 +1,4 @@
 import React, { useState, ChangeEvent } from "react";
-import { storiesOf } from "@storybook/react";
 import defaultProps from "./utils/defaultProps";
 import Druthers from "./components/Druthers/Druthers";
 
@@ -850,8 +849,12 @@ let Config = () => {
   );
 };
 
-storiesOf("Welcome", module)
-  .add("Features", () => (
+export default {
+  title: "Welcome",
+};
+
+export const Features = {
+  render: () => (
     <div>
       <h1>Druthers</h1>
       <b>
@@ -885,5 +888,9 @@ storiesOf("Welcome", module)
         <li>And much more!</li>
       </ul>
     </div>
-  ))
-  .add("Demo", () => <Config />);
+  ),
+};
+
+export const Demo = {
+  render: () => <Config />,
+};
