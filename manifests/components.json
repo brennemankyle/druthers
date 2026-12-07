@@ -1,0 +1,1170 @@
+{
+  "v": 0,
+  "components": {
+    "druthers": {
+      "id": "druthers",
+      "path": "./src/components/Druthers/Druthers.stories.tsx",
+      "name": "Druthers",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "Druthers",
+        "definedInFile": "src/components/Druthers/Druthers.tsx",
+        "actualName": "Druthers",
+        "exportName": "default",
+        "props": {
+          "onChange": {
+            "required": false,
+            "tsType": {
+              "name": "ChangeEventHandler",
+              "elements": [
+                {
+                  "name": "HTMLInputElement"
+                }
+              ],
+              "raw": "ChangeEventHandler<HTMLInputElement>"
+            },
+            "description": ""
+          },
+          "onBlur": {
+            "required": false,
+            "tsType": {
+              "name": "FocusEventHandler",
+              "elements": [
+                {
+                  "name": "HTMLInputElement"
+                }
+              ],
+              "raw": "FocusEventHandler<HTMLInputElement>"
+            },
+            "description": ""
+          },
+          "onFocus": {
+            "required": false,
+            "tsType": {
+              "name": "FocusEventHandler",
+              "elements": [
+                {
+                  "name": "HTMLInputElement"
+                }
+              ],
+              "raw": "FocusEventHandler<HTMLInputElement>"
+            },
+            "description": ""
+          },
+          "name": {
+            "required": false,
+            "tsType": {
+              "name": "string"
+            },
+            "description": ""
+          },
+          "className": {
+            "required": false,
+            "tsType": {
+              "name": "string"
+            },
+            "description": ""
+          },
+          "selection": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "| Array<string | number | boolean>\n| string\n| number\n| boolean\n| null\n| undefined",
+              "elements": [
+                {
+                  "name": "Array",
+                  "elements": [
+                    {
+                      "name": "union",
+                      "raw": "string | number | boolean",
+                      "elements": [
+                        {
+                          "name": "string"
+                        },
+                        {
+                          "name": "number"
+                        },
+                        {
+                          "name": "boolean"
+                        }
+                      ]
+                    }
+                  ],
+                  "raw": "Array<string | number | boolean>"
+                },
+                {
+                  "name": "string"
+                },
+                {
+                  "name": "number"
+                },
+                {
+                  "name": "boolean"
+                },
+                {
+                  "name": "null"
+                },
+                {
+                  "name": "undefined"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "options": {
+            "required": true,
+            "tsType": {
+              "name": "Array",
+              "elements": [
+                {
+                  "name": "RawItem"
+                }
+              ],
+              "raw": "RawItem[]"
+            },
+            "description": ""
+          },
+          "placeholder": {
+            "required": false,
+            "tsType": {
+              "name": "string"
+            },
+            "description": ""
+          },
+          "multiple": {
+            "required": false,
+            "tsType": {
+              "name": "boolean"
+            },
+            "description": ""
+          },
+          "disabled": {
+            "required": false,
+            "tsType": {
+              "name": "boolean"
+            },
+            "description": ""
+          },
+          "creatable": {
+            "required": false,
+            "tsType": {
+              "name": "boolean"
+            },
+            "description": ""
+          },
+          "removable": {
+            "required": false,
+            "tsType": {
+              "name": "boolean"
+            },
+            "description": ""
+          },
+          "appendToBody": {
+            "required": false,
+            "tsType": {
+              "name": "boolean"
+            },
+            "description": ""
+          },
+          "rightToLeft": {
+            "required": false,
+            "tsType": {
+              "name": "boolean"
+            },
+            "description": ""
+          },
+          "allowDuplicates": {
+            "required": false,
+            "tsType": {
+              "name": "boolean"
+            },
+            "description": ""
+          },
+          "alwaysReturnArray": {
+            "required": false,
+            "tsType": {
+              "name": "boolean"
+            },
+            "description": ""
+          },
+          "optionsAlwaysOpen": {
+            "required": false,
+            "tsType": {
+              "name": "boolean"
+            },
+            "description": ""
+          },
+          "overlayOptions": {
+            "required": false,
+            "tsType": {
+              "name": "boolean"
+            },
+            "description": ""
+          },
+          "searchable": {
+            "required": false,
+            "tsType": {
+              "name": "boolean"
+            },
+            "description": ""
+          },
+          "preventDisplayElementOptionClick": {
+            "required": false,
+            "tsType": {
+              "name": "boolean"
+            },
+            "description": ""
+          },
+          "filterOptions": {
+            "required": false,
+            "tsType": {
+              "name": "filterOptions"
+            },
+            "description": ""
+          },
+          "massageDataIn": {
+            "required": false,
+            "tsType": {
+              "name": "massageDataIn"
+            },
+            "description": ""
+          },
+          "massageDataOut": {
+            "required": false,
+            "tsType": {
+              "name": "massageDataOut"
+            },
+            "description": ""
+          },
+          "selectReducer": {
+            "required": false,
+            "tsType": {
+              "name": "selectReducer"
+            },
+            "description": ""
+          },
+          "valueKey": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "string | ((item: RawItem) => T | undefined)",
+              "elements": [
+                {
+                  "name": "string"
+                },
+                {
+                  "name": "unknown"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "labelKey": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "string | ((item: RawItem) => T | undefined)",
+              "elements": [
+                {
+                  "name": "string"
+                },
+                {
+                  "name": "unknown"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "optionsKey": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "string | ((item: RawItem) => T | undefined)",
+              "elements": [
+                {
+                  "name": "string"
+                },
+                {
+                  "name": "unknown"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "displayElementKey": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "string | ((item: RawItem) => T | undefined)",
+              "elements": [
+                {
+                  "name": "string"
+                },
+                {
+                  "name": "unknown"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "selectableKey": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "string | ((item: RawItem) => T | undefined)",
+              "elements": [
+                {
+                  "name": "string"
+                },
+                {
+                  "name": "unknown"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "checkRadioMaxCount": {
+            "required": false,
+            "tsType": {
+              "name": "number"
+            },
+            "description": ""
+          },
+          "truncateOptions": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "number | null",
+              "elements": [
+                {
+                  "name": "number"
+                },
+                {
+                  "name": "null"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "parseTo": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "\"string\" | \"number\" | \"int\" | \"float\" | \"boolean\"",
+              "elements": [
+                {
+                  "name": "literal",
+                  "value": "\"string\""
+                },
+                {
+                  "name": "literal",
+                  "value": "\"number\""
+                },
+                {
+                  "name": "literal",
+                  "value": "\"int\""
+                },
+                {
+                  "name": "literal",
+                  "value": "\"float\""
+                },
+                {
+                  "name": "literal",
+                  "value": "\"boolean\""
+                }
+              ]
+            },
+            "description": ""
+          },
+          "massaged": {
+            "required": false,
+            "tsType": {
+              "name": "boolean"
+            },
+            "description": ""
+          },
+          "text_placeholder": {
+            "required": false,
+            "tsType": {
+              "name": "string"
+            },
+            "description": ""
+          },
+          "text_noOptions": {
+            "required": false,
+            "tsType": {
+              "name": "string"
+            },
+            "description": ""
+          },
+          "text_truncatedShow": {
+            "required": false,
+            "tsType": {
+              "name": "string"
+            },
+            "description": ""
+          },
+          "text_truncatedHide": {
+            "required": false,
+            "tsType": {
+              "name": "string"
+            },
+            "description": ""
+          },
+          "text_create": {
+            "required": false,
+            "tsType": {
+              "name": "string"
+            },
+            "description": ""
+          },
+          "component_HtmlFieldData": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "| StyledComponent<any>\n| FunctionComponent<any>\n| ForwardRefExoticComponent<any>",
+              "elements": [
+                {
+                  "name": "StyledComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "StyledComponent<any>"
+                },
+                {
+                  "name": "FunctionComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "FunctionComponent<any>"
+                },
+                {
+                  "name": "ForwardRefExoticComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "ForwardRefExoticComponent<any>"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "component_Wrapper": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "| StyledComponent<any>\n| FunctionComponent<any>\n| ForwardRefExoticComponent<any>",
+              "elements": [
+                {
+                  "name": "StyledComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "StyledComponent<any>"
+                },
+                {
+                  "name": "FunctionComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "FunctionComponent<any>"
+                },
+                {
+                  "name": "ForwardRefExoticComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "ForwardRefExoticComponent<any>"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "component_Selection": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "| StyledComponent<any>\n| FunctionComponent<any>\n| ForwardRefExoticComponent<any>",
+              "elements": [
+                {
+                  "name": "StyledComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "StyledComponent<any>"
+                },
+                {
+                  "name": "FunctionComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "FunctionComponent<any>"
+                },
+                {
+                  "name": "ForwardRefExoticComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "ForwardRefExoticComponent<any>"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "component_SelectionList": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "| StyledComponent<any>\n| FunctionComponent<any>\n| ForwardRefExoticComponent<any>",
+              "elements": [
+                {
+                  "name": "StyledComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "StyledComponent<any>"
+                },
+                {
+                  "name": "FunctionComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "FunctionComponent<any>"
+                },
+                {
+                  "name": "ForwardRefExoticComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "ForwardRefExoticComponent<any>"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "component_OptionList": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "| StyledComponent<any>\n| FunctionComponent<any>\n| ForwardRefExoticComponent<any>",
+              "elements": [
+                {
+                  "name": "StyledComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "StyledComponent<any>"
+                },
+                {
+                  "name": "FunctionComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "FunctionComponent<any>"
+                },
+                {
+                  "name": "ForwardRefExoticComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "ForwardRefExoticComponent<any>"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "component_Option": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "| StyledComponent<any>\n| FunctionComponent<any>\n| ForwardRefExoticComponent<any>",
+              "elements": [
+                {
+                  "name": "StyledComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "StyledComponent<any>"
+                },
+                {
+                  "name": "FunctionComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "FunctionComponent<any>"
+                },
+                {
+                  "name": "ForwardRefExoticComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "ForwardRefExoticComponent<any>"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "component_Search": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "| StyledComponent<any>\n| FunctionComponent<any>\n| ForwardRefExoticComponent<any>",
+              "elements": [
+                {
+                  "name": "StyledComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "StyledComponent<any>"
+                },
+                {
+                  "name": "FunctionComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "FunctionComponent<any>"
+                },
+                {
+                  "name": "ForwardRefExoticComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "ForwardRefExoticComponent<any>"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "component_SelectionWrapper": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "| StyledComponent<any>\n| FunctionComponent<any>\n| ForwardRefExoticComponent<any>",
+              "elements": [
+                {
+                  "name": "StyledComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "StyledComponent<any>"
+                },
+                {
+                  "name": "FunctionComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "FunctionComponent<any>"
+                },
+                {
+                  "name": "ForwardRefExoticComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "ForwardRefExoticComponent<any>"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "component_OverlayOptionsWrapper": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "| StyledComponent<any>\n| FunctionComponent<any>\n| ForwardRefExoticComponent<any>",
+              "elements": [
+                {
+                  "name": "StyledComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "StyledComponent<any>"
+                },
+                {
+                  "name": "FunctionComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "FunctionComponent<any>"
+                },
+                {
+                  "name": "ForwardRefExoticComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "ForwardRefExoticComponent<any>"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "component_InPlaceOptionsWrapper": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "| StyledComponent<any>\n| FunctionComponent<any>\n| ForwardRefExoticComponent<any>",
+              "elements": [
+                {
+                  "name": "StyledComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "StyledComponent<any>"
+                },
+                {
+                  "name": "FunctionComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "FunctionComponent<any>"
+                },
+                {
+                  "name": "ForwardRefExoticComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "ForwardRefExoticComponent<any>"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "component_AppendToBodyOptionsWrapper": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "| StyledComponent<any>\n| FunctionComponent<any>\n| ForwardRefExoticComponent<any>",
+              "elements": [
+                {
+                  "name": "StyledComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "StyledComponent<any>"
+                },
+                {
+                  "name": "FunctionComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "FunctionComponent<any>"
+                },
+                {
+                  "name": "ForwardRefExoticComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "ForwardRefExoticComponent<any>"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "component_StyledAppendToBodyOptionsWrapper": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "| StyledComponent<any>\n| FunctionComponent<any>\n| ForwardRefExoticComponent<any>",
+              "elements": [
+                {
+                  "name": "StyledComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "StyledComponent<any>"
+                },
+                {
+                  "name": "FunctionComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "FunctionComponent<any>"
+                },
+                {
+                  "name": "ForwardRefExoticComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "ForwardRefExoticComponent<any>"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "svg_Checkmark": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "| StyledComponent<any>\n| FunctionComponent<any>\n| ForwardRefExoticComponent<any>",
+              "elements": [
+                {
+                  "name": "StyledComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "StyledComponent<any>"
+                },
+                {
+                  "name": "FunctionComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "FunctionComponent<any>"
+                },
+                {
+                  "name": "ForwardRefExoticComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "ForwardRefExoticComponent<any>"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "svg_Remove": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "| StyledComponent<any>\n| FunctionComponent<any>\n| ForwardRefExoticComponent<any>",
+              "elements": [
+                {
+                  "name": "StyledComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "StyledComponent<any>"
+                },
+                {
+                  "name": "FunctionComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "FunctionComponent<any>"
+                },
+                {
+                  "name": "ForwardRefExoticComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "ForwardRefExoticComponent<any>"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "svg_Expand": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "| StyledComponent<any>\n| FunctionComponent<any>\n| ForwardRefExoticComponent<any>",
+              "elements": [
+                {
+                  "name": "StyledComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "StyledComponent<any>"
+                },
+                {
+                  "name": "FunctionComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "FunctionComponent<any>"
+                },
+                {
+                  "name": "ForwardRefExoticComponent",
+                  "elements": [
+                    {
+                      "name": "any"
+                    }
+                  ],
+                  "raw": "ForwardRefExoticComponent<any>"
+                }
+              ]
+            },
+            "description": ""
+          }
+        }
+      },
+      "stories": [
+        {
+          "id": "druthers--single",
+          "name": "Single",
+          "snippet": "const Single = () => (\n  <StoryDruthers\n    name=\"Single\"\n    className=\"single\"\n    selection={selection}\n    options={options}\n    checkRadioMaxCount={0}\n  />\n);"
+        },
+        {
+          "id": "druthers--multiple",
+          "name": "Multiple",
+          "snippet": "const Multiple = () => (\n  <StoryDruthers\n    name=\"Multiple\"\n    selection={selection}\n    options={options}\n    multiple\n    checkRadioMaxCount={0}\n  />\n);"
+        },
+        {
+          "id": "druthers--create-single",
+          "name": "Create Single",
+          "snippet": "const CreateSingle = () => (\n  <StoryDruthers\n    name=\"SingleCreate\"\n    selection={selection}\n    options={options}\n    creatable\n  />\n);"
+        },
+        {
+          "id": "druthers--create-multiple",
+          "name": "Create Multiple",
+          "snippet": "const CreateMultiple = () => (\n  <StoryDruthers\n    name=\"MultipleCreate\"\n    selection={selection}\n    options={options}\n    creatable\n    multiple\n  />\n);"
+        },
+        {
+          "id": "druthers--option-groups",
+          "name": "Option Groups",
+          "snippet": "const OptionGroups = () => (\n  <StoryDruthers\n    name=\"OptionGroups\"\n    selection={selection}\n    options={optionGroupOptions}\n  />\n);"
+        },
+        {
+          "id": "druthers--truncate-options",
+          "name": "Truncate Options",
+          "snippet": "const TruncateOptions = () => (\n  <StoryDruthers\n    name=\"TruncateOptions\"\n    selection={selection}\n    options={optionGroupOptions}\n    truncateOptions={5}\n  />\n);"
+        },
+        {
+          "id": "druthers--scroll",
+          "name": "Scroll",
+          "snippet": "const Scroll = () => (\n  <StoryDruthers\n    name=\"Scroll\"\n    className=\"Scroll\"\n    selection={selection}\n    options={manyOptions}\n    checkRadioMaxCount={0}\n  />\n);"
+        },
+        {
+          "id": "druthers--selectable-option-groups",
+          "name": "Selectable Option Groups",
+          "snippet": "const SelectableOptionGroups = () => (\n  <StoryDruthers\n    name=\"SelectableOptionGroups\"\n    selection={selection}\n    options={selectableOptionGroupOptions}\n    multiple\n  />\n);"
+        },
+        {
+          "id": "druthers--infinite-nested-option-groups",
+          "name": "Infinite Nested Option Groups",
+          "snippet": "const InfiniteNestedOptionGroups = () => (\n  <StoryDruthers\n    name=\"InfiniteOptionGroupOptions\"\n    selection={selection}\n    options={infiniteOptionGroupOptions}\n    multiple\n  />\n);"
+        },
+        {
+          "id": "druthers--react-element-custom-display",
+          "name": "React Element Custom Display",
+          "snippet": "const ReactElementCustomDisplay = () => (\n  <StoryDruthers\n    name=\"ReactElementLabels\"\n    selection={selection}\n    options={displayElementOptions}\n    checkRadioMaxCount={0}\n    optionsAlwaysOpen\n    overlayOptions={false}\n  />\n);"
+        },
+        {
+          "id": "druthers--always-open-in-place-options",
+          "name": "Always Open In Place Options",
+          "snippet": "const AlwaysOpenInPlaceOptions = () => (\n  <StoryDruthers\n    name=\"AlwaysOpenInPlaceOptions\"\n    className=\"always-open-options\"\n    selection={selection}\n    options={optionGroupOptions}\n    checkRadioMaxCount={0}\n    optionsAlwaysOpen={true}\n    overlayOptions={false}\n  />\n);"
+        },
+        {
+          "id": "druthers--append-to-body",
+          "name": "Append to body",
+          "snippet": "const AppendToBody = () => (\n  <>\n    <StoryDruthers\n      name=\"AppendToBody\"\n      selection={selection}\n      options={options}\n      creatable\n      multiple\n      appendToBody\n    />\n    <div>\n      this is extra stuff to make sure the append to body works and goes\n      over this element\n    </div>\n  </>\n);"
+        },
+        {
+          "id": "druthers--focus-select",
+          "name": "Focus Select",
+          "snippet": "const FocusSelect = () => <FocusButton />;"
+        },
+        {
+          "id": "druthers--right-to-left",
+          "name": "Right to left",
+          "snippet": "const RightToLeft = () => (\n  <StoryDruthers\n    name=\"RightToLeft\"\n    selection={selection}\n    options={options}\n    rightToLeft\n    checkRadioMaxCount={0}\n  />\n);"
+        },
+        {
+          "id": "druthers--radios",
+          "name": "Radios",
+          "snippet": "const Radios = () => (\n  <StoryDruthers\n    name=\"Radios\"\n    selection={selection}\n    options={checkRadioOptions}\n  />\n);"
+        },
+        {
+          "id": "druthers--checkboxes",
+          "name": "Checkboxes",
+          "snippet": "const Checkboxes = () => (\n  <StoryDruthers\n    name=\"Checkboxes\"\n    selection={selection}\n    options={checkRadioOptions}\n    multiple\n  />\n);"
+        },
+        {
+          "id": "druthers--switch",
+          "name": "Switch",
+          "snippet": "const Switch = () => (\n  <StoryDruthers\n    name=\"Switch\"\n    selection={selection}\n    options={switchOptions}\n  />\n);"
+        },
+        {
+          "id": "druthers--true-false-switch",
+          "name": "True/False Switch",
+          "snippet": "const TrueFalseSwitch = () => (\n  <StoryDruthers\n    name=\"trueSwitch\"\n    selection={selection}\n    options={trueSwitchOptions}\n  />\n);"
+        },
+        {
+          "id": "druthers--single-no-options",
+          "name": "Single No Options",
+          "snippet": "const SingleNoOptions = () => (\n  <StoryDruthers name=\"SingleNoOptions\" selection={selection} creatable />\n);"
+        },
+        {
+          "id": "druthers--multiple-no-options",
+          "name": "Multiple No Options",
+          "snippet": "const MultipleNoOptions = () => (\n  <StoryDruthers\n    name=\"MultipleNoOptions\"\n    selection={selection}\n    creatable\n    multiple\n  />\n);"
+        },
+        {
+          "id": "druthers--single-disabled",
+          "name": "Single Disabled",
+          "snippet": "const SingleDisabled = () => (\n  <StoryDruthers\n    name=\"SingleDisabled\"\n    selection={[\"1\"]}\n    options={options}\n    disabled\n    checkRadioMaxCount={0}\n  />\n);"
+        },
+        {
+          "id": "druthers--multiple-disabled",
+          "name": "Multiple Disabled",
+          "snippet": "const MultipleDisabled = () => (\n  <StoryDruthers\n    name=\"MultipleDisabled\"\n    selection={[\"2\", \"3\"]}\n    options={options}\n    multiple\n    disabled\n    checkRadioMaxCount={0}\n  />\n);"
+        },
+        {
+          "id": "druthers--radios-disabled",
+          "name": "Radios Disabled",
+          "snippet": "const RadiosDisabled = () => (\n  <StoryDruthers\n    name=\"RadiosDisabled\"\n    selection={[\"1\"]}\n    options={checkRadioOptions}\n    disabled\n  />\n);"
+        },
+        {
+          "id": "druthers--checkboxes-disabled",
+          "name": "Checkboxes Disabled",
+          "snippet": "const CheckboxesDisabled = () => (\n  <StoryDruthers\n    name=\"CheckboxesDisabled\"\n    selection={[\"1\", \"2\"]}\n    options={checkRadioOptions}\n    multiple\n    disabled\n  />\n);"
+        },
+        {
+          "id": "druthers--switch-disabled",
+          "name": "Switch Disabled",
+          "snippet": "const SwitchDisabled = () => (\n  <StoryDruthers\n    name=\"SwitchDisabled\"\n    selection={[\"true\"]}\n    options={switchOptions}\n    disabled\n  />\n);"
+        },
+        {
+          "id": "druthers--no-duplicates",
+          "name": "No Duplicates",
+          "snippet": "const NoDuplicates = () => (\n  <StoryDruthers\n    name=\"NoDuplicates\"\n    selection={selection}\n    options={duplicateOptions}\n    creatable\n    multiple\n    allowDuplicates={false}\n  />\n);"
+        }
+      ],
+      "import": "import { Druthers } from 'druthers';"
+    },
+    "internal-selectionwrapper": {
+      "id": "internal-selectionwrapper",
+      "path": "./src/components/SelectionWrapper/SelectionWrapper.stories.tsx",
+      "name": "(Internal)SelectionWrapper",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component definition found",
+        "message": "File: src/components/SelectionWrapper/styled.tsx\nError:\nNo suitable component definition found.\nYou can debug your component file in this playground: https://react-docgen.dev/playground\nCode:\nimport React from \"react\";\nimport styled from \"@emotion/styled\";\nimport RawSelectionWrapper from \"./SelectionWrapper\";\n\nconst SelectionWrapper = styled(RawSelectionWrapper)(\n  (props) => `\n  border-color: ${props.styles_colors_secondary};\n  border-width: ${props.styles_borderWidth};\n  border-style: ${props.styles_borderStyle};\n  border-radius: ${props.styles_borderRadius};\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  padding-top: ${props.styles_paddingTop};\n  padding-bottom: ${props.styles_paddingBottom};\n  padding-right: ${props.styles_paddingRight};\n  padding-left: ${props.styles_paddingLeft};\n  & > div:first-of-type {\n    flex-grow: 1;\n    flex-shrink: 1;\n  }\n  & > * {\n    flex-shrink: 0;\n  }\n\n  svg.expand {\n    fill: ${props.styles_colors_primary};\n  }\n\n  ${\n    !props.styles_disabled\n      ? `&:hover {\n          border-color: ${props.styles_colors_primary};\n        }`\n      : ``\n  }\n\n  ${\n    props.areOptionsOpen\n      ? `svg.expand {\n          transform: scaleY(-1);\n        }\n        border-color: ${props.styles_colors_primary};`\n      : ``\n  }\n\n  ${\n    props.styles_hasOptions && !props.styles_optionsAlwaysOpen\n      ? `.divider {\n          width: 1px;\n          align-self: stretch;\n          background-color: ${props.styles_colors_secondary};\n          margin-top: calc(.2em - ${props.styles_paddingTop});\n          margin-bottom: calc(.2em - ${props.styles_paddingBottom});\n          margin-left: .4em;\n          margin-right: .4em;\n        }\n\n        svg.expand {\n          width: ${props.styles_icon_width};\n          height: ${props.styles_icon_width};\n          margin-top: -1px;\n          ${\n            !props.styles_disabled\n              ? `&:hover {\n                  opacity: 0.5;\n                }`\n              : ``\n          }\n        }`\n      : `.divider {\n        display: none;\n      }\n\n      .expand {\n        display: none;\n      }`\n  }\n\n  background-color: ${\n    props.styles_disabled\n      ? props.styles_colors_disabled\n      : props.styles_colors_background\n  };\n  ${props.styles_disabled ? `cursor: not-allowed;` : ``}\n`\n);\n\nexport { SelectionWrapper };\n"
+      },
+      "stories": [
+        {
+          "id": "internal-selectionwrapper--closed",
+          "name": "Closed",
+          "snippet": "const Closed = () => (\n  <SelectionWrapper\n    onFocus={action(\"onFocus\")}\n    onBlur={action(\"onBlur\")}\n    {...mockStyles}\n    areOptionsOpen={false}\n    SelectionList={selectionList}\n    Search={search}\n  />\n);"
+        },
+        {
+          "id": "internal-selectionwrapper--open",
+          "name": "Open",
+          "snippet": "const Open = () => (\n  <SelectionWrapper\n    onFocus={action(\"onFocus\")}\n    onBlur={action(\"onBlur\")}\n    {...mockStyles}\n    areOptionsOpen={true}\n    SelectionList={selectionList}\n    Search={search}\n  />\n);"
+        },
+        {
+          "id": "internal-selectionwrapper--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <SelectionWrapper\n    onFocus={action(\"onFocus\")}\n    onBlur={action(\"onBlur\")}\n    {...styles}\n    areOptionsOpen={false}\n    SelectionList={\n      <SelectionList\n        itemList={props.selection}\n        onClick={action(\"onRemove\")}\n        removable={!props.disabled && props.removable}\n        Item={Selection}\n        {...styles}\n      />\n    }\n    Search={\n      <Search\n        placeholder={props.placeholder}\n        searchText={\"\"}\n        onKeyDown={action(\"onKeyDown\")}\n        onChange={action(\"onChange\")}\n        {...styles}\n      />\n    }\n  />\n);"
+        }
+      ],
+      "import": "import { Search, SelectionList, SelectionWrapper } from 'druthers';"
+    },
+    "welcome": {
+      "id": "welcome",
+      "path": "./src/welcome.stories.tsx",
+      "name": "Welcome",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/welcome.stories.tsx: (852:0)\n> 852 | export default {\n      | ^\n\n./src/welcome.stories.tsx:\nimport React, { useState, ChangeEvent } from \"react\";\nimport defaultProps from \"./utils/defaultProps\";\nimport Druthers from \"./components/Druthers/Druthers\";\n\nlet trueOptions = [{ value: true, label: \"True\" }];\n\nlet parseToOptions = [\n  { value: \"string\", label: \"string\" },\n  { value: \"number\", label: \"number\" },\n  { value: \"int\", label: \"int\" },\n  { value: \"float\", label: \"float\" },\n  { value: \"boolean\", label: \"boolean\" },\n];\n\nlet Config = () => {\n  const [name, setName] = useState(defaultProps.name || \"defaultName\");\n  const [options, setOptions] = useState([\"Option 1\", \"Option 2\"]);\n  const [placeholder, setPlaceholder] = useState(defaultProps.placeholder);\n  const [multiple, setMultiple] = useState(defaultProps.multiple);\n  const [disabled, setDisabled] = useState(defaultProps.disabled);\n  const [creatable, setCreatable] = useState(defaultProps.creatable);\n  const [removable, setRemovable] = useState(defaultProps.removable);\n  const [appendToBody, setAppendToBody] = useState(defaultProps.appendToBody);\n  const [rightToLeft, setRightToLeft] = useState(defaultProps.rightToLeft);\n  const [allowDuplicates, setAllowDuplicates] = useState(\n    defaultProps.allowDuplicates\n  );\n  const [alwaysReturnArray, setAlwaysReturnArray] = useState(\n    defaultProps.alwaysReturnArray\n  );\n  const [checkRadioMaxCount, setCheckRadioMaxCount] = useState(\n    defaultProps.checkRadioMaxCount\n  );\n  const [parseTo, setParseTo] = useState(defaultProps.parseTo);\n  // Text\n  const [text_noOptions, setText_noOptions] = useState(\n    defaultProps.text_noOptions\n  );\n  const [text_create, setText_create] = useState(defaultProps.text_create);\n  // Styles\n  const [styles_fontSize, setStyles_fontSize] = useState(\n    defaultProps.styles_fontSize\n  );\n  const [styles_borderRadius, setStyles_borderRadius] = useState(\n    defaultProps.styles_borderRadius\n  );\n  const [styles_paddingTop, setStyles_paddingTop] = useState(\n    defaultProps.styles_paddingTop\n  );\n  const [styles_paddingBottom, setStyles_paddingBottom] = useState(\n    defaultProps.styles_paddingBottom\n  );\n  const [styles_paddingLeft, setStyles_paddingLeft] = useState(\n    defaultProps.styles_paddingLeft\n  );\n  const [styles_paddingRight, setStyles_paddingRight] = useState(\n    defaultProps.styles_paddingRight\n  );\n  const [styles_selection_paddingTop, setStyles_selection_paddingTop] =\n    useState(defaultProps.styles_selection_paddingTop);\n  const [styles_selection_paddingBottom, setStyles_selection_paddingBottom] =\n    useState(defaultProps.styles_selection_paddingBottom);\n  const [styles_selection_paddingLeft, setStyles_selection_paddingLeft] =\n    useState(defaultProps.styles_selection_paddingLeft);\n  const [styles_selection_paddingRight, setStyles_selection_paddingRight] =\n    useState(defaultProps.styles_selection_paddingRight);\n  const [styles_selection_margin, setStyles_selection_margin] = useState(\n    defaultProps.styles_selection_margin\n  );\n  const [styles_option_paddingTop, setStyles_option_paddingTop] = useState(\n    defaultProps.styles_option_paddingTop\n  );\n  const [styles_option_paddingBottom, setStyles_option_paddingBottom] =\n    useState(defaultProps.styles_option_paddingBottom);\n  const [styles_option_paddingLeft, setStyles_option_paddingLeft] = useState(\n    defaultProps.styles_option_paddingLeft\n  );\n  const [styles_option_paddingRight, setStyles_option_paddingRight] = useState(\n    defaultProps.styles_option_paddingRight\n  );\n  const [styles_checkRadio_borderWidth, setStyles_checkRadio_borderWidth] =\n    useState(defaultProps.styles_checkRadio_borderWidth);\n  const [styles_checkRadio_marginBetween, setStyles_checkRadio_marginBetween] =\n    useState(defaultProps.styles_checkRadio_marginBetween);\n  const [styles_checkRadio_labelMargin, setStyles_checkRadio_labelMargin] =\n    useState(defaultProps.styles_checkRadio_labelMargin);\n  const [styles_checkRadio_paddingTop, setStyles_checkRadio_paddingTop] =\n    useState(defaultProps.styles_checkRadio_paddingTop);\n  const [styles_checkRadio_paddingBottom, setStyles_checkRadio_paddingBottom] =\n    useState(defaultProps.styles_checkRadio_paddingBottom);\n  const [styles_checkRadio_paddingLeft, setStyles_checkRadio_paddingLeft] =\n    useState(defaultProps.styles_checkRadio_paddingLeft);\n  const [styles_checkRadio_paddingRight, setStyles_checkRadio_paddingRight] =\n    useState(defaultProps.styles_checkRadio_paddingRight);\n  const [styles_search_size, setStyles_search_size] = useState(\n    defaultProps.styles_search_size\n  );\n  const [styles_icon_width, setStyles_icon_width] = useState(\n    defaultProps.styles_icon_width\n  );\n  const [styles_colors_primary, setStyles_colors_primary] = useState(\n    defaultProps.styles_colors_primary\n  );\n  const [styles_colors_secondary, setStyles_colors_secondary] = useState(\n    defaultProps.styles_colors_secondary\n  );\n  const [styles_colors_highlight, setStyles_colors_highlight] = useState(\n    defaultProps.styles_colors_highlight\n  );\n  const [styles_colors_warning, setStyles_colors_warning] = useState(\n    defaultProps.styles_colors_warning\n  );\n  const [styles_colors_warningBold, setStyles_colors_warningBold] = useState(\n    defaultProps.styles_colors_warningBold\n  );\n  const [styles_colors_disabled, setStyles_colors_disabled] = useState(\n    defaultProps.styles_colors_disabled\n  );\n  const [styles_colors_background, setStyles_colors_background] = useState(\n    defaultProps.styles_colors_background\n  );\n  const [selectionMultipleCreate, setSelectionMultipleCreate] = useState<\n    string[]\n  >([]);\n\n  return (\n    <div style={{ display: \"flex\", justifyContent: \"space-between\" }}>\n      <div\n        style={{\n          width: \"45%\",\n          flexShrink: 0,\n          flexGrow: 0,\n          height: \"98vh\",\n          overflowY: \"auto\",\n        }}\n      >\n        <h1 style={{ textAlign: \"center\" }}>Props (Configure)</h1>\n        <label>\n          <b>name</b>\n          <span style={{ color: \"gray\" }}> (The HTML name in the form)</span>\n          <Druthers\n            name=\"name\"\n            selection={name}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setName(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>options</b>\n          <span style={{ color: \"gray\" }}> (The options to choose from)</span>\n          <Druthers\n            name=\"options\"\n            selection={options}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setOptions(e.target.value as unknown as string[])\n            }\n            creatable={true}\n            multiple={true}\n          />\n        </label>\n        <label>\n          <b>placeholder</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (The placeholder of the search field)\n          </span>\n          <Druthers\n            name=\"placeholder\"\n            selection={placeholder}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setPlaceholder(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>multiple</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (Whether multiple items can be selected)\n          </span>\n          <Druthers\n            name=\"multiple\"\n            selection={multiple}\n            options={trueOptions}\n            parseTo=\"boolean\"\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setMultiple(e.target.value)\n            }\n          />\n        </label>\n        <label>\n          <b>disabled</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (Whether component is disabled)\n          </span>\n          <Druthers\n            name=\"disabled\"\n            selection={disabled}\n            options={trueOptions}\n            parseTo=\"boolean\"\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setDisabled(e.target.value)\n            }\n          />\n        </label>\n        <label>\n          <b>creatable</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (Whether new selected items can be created)\n          </span>\n          <Druthers\n            name=\"creatable\"\n            selection={creatable}\n            options={trueOptions}\n            parseTo=\"boolean\"\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setCreatable(e.target.value)\n            }\n          />\n        </label>\n        <label>\n          <b>removable</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (Whether selected items are removable)\n          </span>\n          <Druthers\n            name=\"removable\"\n            selection={removable}\n            options={trueOptions}\n            parseTo=\"boolean\"\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setRemovable(e.target.value)\n            }\n          />\n        </label>\n        <label>\n          <b>appendToBody</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (Whether options append to the body tag (can prevent options from\n            being clipped))\n          </span>\n          <Druthers\n            name=\"appendToBody\"\n            selection={appendToBody}\n            options={trueOptions}\n            parseTo=\"boolean\"\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setAppendToBody(e.target.value)\n            }\n          />\n        </label>\n        <label>\n          <b>rightToLeft</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (Whether to show text from right to left instead)\n          </span>\n          <Druthers\n            name=\"rightToLeft\"\n            selection={rightToLeft}\n            options={trueOptions}\n            parseTo=\"boolean\"\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setRightToLeft(e.target.value)\n            }\n          />\n        </label>\n        <label>\n          <b>allowDuplicates</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (Whether duplicate selection items are allowed)\n          </span>\n          <Druthers\n            name=\"allowDuplicates\"\n            selection={allowDuplicates}\n            options={trueOptions}\n            parseTo=\"boolean\"\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setAllowDuplicates(e.target.value)\n            }\n          />\n        </label>\n        <label>\n          <b>alwaysReturnArray</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (Always return an array from onChange, instead of only when\n            multiple)\n          </span>\n          <Druthers\n            name=\"alwaysReturnArray\"\n            selection={alwaysReturnArray}\n            options={trueOptions}\n            parseTo=\"boolean\"\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setAlwaysReturnArray(e.target.value)\n            }\n          />\n        </label>\n        <label>\n          <b>checkRadioMaxCount</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (The maximum radio buttons allowed before rendering a Select\n            instead)\n          </span>\n          <Druthers\n            name=\"checkRadioMaxCount\"\n            selection={checkRadioMaxCount}\n            parseTo=\"int\"\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setCheckRadioMaxCount(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>parseTo</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (parse value from onChange to a js type: string, number, boolean, or\n            date)\n          </span>\n          <Druthers\n            name=\"parseTo\"\n            selection={parseTo}\n            options={parseToOptions}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setParseTo(e.target.value)\n            }\n          />\n        </label>\n        <label>\n          <b>text_noOptions</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (The text shown when there are no options)\n          </span>\n          <Druthers\n            name=\"text_noOptions\"\n            selection={text_noOptions}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setText_noOptions(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>text_create</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (The text shown when a new selection can be created)\n          </span>\n          <Druthers\n            name=\"text_create\"\n            selection={text_create}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setText_create(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <h3 style={{ textAlign: \"center\" }}>Styles</h3>\n        <label>\n          <b>styles_fontSize</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (Controls the entire size of the component)\n          </span>\n          <Druthers\n            name=\"styles_fontSize\"\n            selection={styles_fontSize}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_fontSize(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_borderRadius</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (The amount of curve of the border)\n          </span>\n          <Druthers\n            name=\"styles_borderRadius\"\n            selection={styles_borderRadius}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_borderRadius(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_paddingTop</b>\n          <span style={{ color: \"gray\" }}> (The padding top)</span>\n          <Druthers\n            name=\"styles_paddingTop\"\n            selection={styles_paddingTop}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_paddingTop(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_paddingBottom</b>\n          <span style={{ color: \"gray\" }}> (The padding bottom)</span>\n          <Druthers\n            name=\"styles_paddingBottom\"\n            selection={styles_paddingBottom}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_paddingBottom(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_paddingLeft</b>\n          <span style={{ color: \"gray\" }}> (The padding left)</span>\n          <Druthers\n            name=\"styles_paddingLeft\"\n            selection={styles_paddingLeft}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_paddingLeft(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_paddingRight</b>\n          <span style={{ color: \"gray\" }}> (The padding right)</span>\n          <Druthers\n            name=\"styles_paddingRight\"\n            selection={styles_paddingRight}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_paddingRight(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_selection_paddingTop</b>\n          <span style={{ color: \"gray\" }}> (The selection's padding top)</span>\n          <Druthers\n            name=\"styles_selection_paddingTop\"\n            selection={styles_selection_paddingTop}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_selection_paddingTop(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_selection_paddingBottom</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (The selection's padding bottom)\n          </span>\n          <Druthers\n            name=\"styles_selection_paddingBottom\"\n            selection={styles_selection_paddingBottom}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_selection_paddingBottom(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_selection_paddingLeft</b>\n          <span style={{ color: \"gray\" }}> (The selection's padding left)</span>\n          <Druthers\n            name=\"styles_selection_paddingLeft\"\n            selection={styles_selection_paddingLeft}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_selection_paddingLeft(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_selection_paddingRight</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (The selection's padding right)\n          </span>\n          <Druthers\n            name=\"styles_selection_paddingRight\"\n            selection={styles_selection_paddingRight}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_selection_paddingRight(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_selection_margin</b>\n          <span style={{ color: \"gray\" }}> (The selection's margin)</span>\n          <Druthers\n            name=\"styles_selection_margin\"\n            selection={styles_selection_margin}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_selection_margin(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_option_paddingTop</b>\n          <span style={{ color: \"gray\" }}> (The option's padding top)</span>\n          <Druthers\n            name=\"styles_option_paddingTop\"\n            selection={styles_option_paddingTop}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_option_paddingTop(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_option_paddingBottom</b>\n          <span style={{ color: \"gray\" }}> (The option's padding bottom)</span>\n          <Druthers\n            name=\"styles_option_paddingBottom\"\n            selection={styles_option_paddingBottom}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_option_paddingBottom(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_option_paddingLeft</b>\n          <span style={{ color: \"gray\" }}> (The option's padding left)</span>\n          <Druthers\n            name=\"styles_option_paddingLeft\"\n            selection={styles_option_paddingLeft}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_option_paddingLeft(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_option_paddingRight</b>\n          <span style={{ color: \"gray\" }}> (The option's padding right)</span>\n          <Druthers\n            name=\"styles_option_paddingRight\"\n            selection={styles_option_paddingRight}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_option_paddingRight(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_checkRadio_borderWidth</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (The border width for checkbox, radio, and switch)\n          </span>\n          <Druthers\n            name=\"styles_checkRadio_borderWidth\"\n            selection={styles_checkRadio_borderWidth}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_checkRadio_borderWidth(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_checkRadio_marginBetween</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (The margin between radios and checkboxes)\n          </span>\n          <Druthers\n            name=\"styles_checkRadio_marginBetween\"\n            selection={styles_checkRadio_marginBetween}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_checkRadio_marginBetween(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_checkRadio_labelMargin</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (The margin between the label and it's radio/checkbox/switch)\n          </span>\n          <Druthers\n            name=\"styles_checkRadio_labelMargin\"\n            selection={styles_checkRadio_labelMargin}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_checkRadio_labelMargin(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_checkRadio_paddingTop</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (The padding top for radio/checkbox/switch group)\n          </span>\n          <Druthers\n            name=\"styles_checkRadio_paddingTop\"\n            selection={styles_checkRadio_paddingTop}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_checkRadio_paddingTop(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_checkRadio_paddingBottom</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (The padding bottom for radio/checkbox/switch group)\n          </span>\n          <Druthers\n            name=\"styles_checkRadio_paddingBottom\"\n            selection={styles_checkRadio_paddingBottom}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_checkRadio_paddingBottom(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_checkRadio_paddingLeft</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (The padding left for radio/checkbox/switch group)\n          </span>\n          <Druthers\n            name=\"styles_checkRadio_paddingLeft\"\n            selection={styles_checkRadio_paddingLeft}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_checkRadio_paddingLeft(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_checkRadio_paddingRight</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (The padding right for radio/checkbox/switch group)\n          </span>\n          <Druthers\n            name=\"styles_checkRadio_paddingRight\"\n            selection={styles_checkRadio_paddingRight}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_checkRadio_paddingRight(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_search_size</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (The size of the search component)\n          </span>\n          <Druthers\n            name=\"styles_search_size\"\n            selection={styles_search_size}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_search_size(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_icon_width</b>\n          <span style={{ color: \"gray\" }}> (The width of all icon/SVGs)</span>\n          <Druthers\n            name=\"styles_icon_width\"\n            selection={styles_icon_width}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_icon_width(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_colors_primary</b>\n          <span style={{ color: \"gray\" }}> (The primary color used)</span>\n          <Druthers\n            name=\"styles_colors_primary\"\n            selection={styles_colors_primary}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_colors_primary(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_colors_secondary</b>\n          <span style={{ color: \"gray\" }}> (The secondary color used)</span>\n          <Druthers\n            name=\"styles_colors_secondary\"\n            selection={styles_colors_secondary}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_colors_secondary(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_colors_highlight</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (The color of a highlighted option)\n          </span>\n          <Druthers\n            name=\"styles_colors_highlight\"\n            selection={styles_colors_highlight}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_colors_highlight(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_colors_warning</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (The color of remove selection background)\n          </span>\n          <Druthers\n            name=\"styles_colors_warning\"\n            selection={styles_colors_warning}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_colors_warning(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_colors_warningBold</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (The color of the remove selection icon)\n          </span>\n          <Druthers\n            name=\"styles_colors_warningBold\"\n            selection={styles_colors_warningBold}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_colors_warningBold(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_colors_disabled</b>\n          <span style={{ color: \"gray\" }}>\n            {\" \"}\n            (The color for disabled elements)\n          </span>\n          <Druthers\n            name=\"styles_colors_disabled\"\n            selection={styles_colors_disabled}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_colors_disabled(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n        <label>\n          <b>styles_colors_background</b>\n          <span style={{ color: \"gray\" }}> (The background color used)</span>\n          <Druthers\n            name=\"styles_colors_background\"\n            selection={styles_colors_background}\n            onChange={(e: ChangeEvent<HTMLInputElement>) =>\n              setStyles_colors_background(e.target.value)\n            }\n            creatable={true}\n          />\n        </label>\n      </div>\n      <div style={{ width: \"45%\", flexShrink: 0, flexGrow: 0 }}>\n        <h1>Demo</h1>\n        <Druthers\n          selection={selectionMultipleCreate}\n          onChange={(e: ChangeEvent<HTMLInputElement>) =>\n            setSelectionMultipleCreate(e.target.value as unknown as string[])\n          }\n          name={name}\n          options={options.map((option) => ({ value: option, label: option }))}\n          placeholder={placeholder}\n          multiple={multiple}\n          disabled={disabled}\n          creatable={creatable}\n          removable={removable}\n          appendToBody={appendToBody}\n          rightToLeft={rightToLeft}\n          allowDuplicates={allowDuplicates}\n          alwaysReturnArray={alwaysReturnArray}\n          checkRadioMaxCount={checkRadioMaxCount}\n          parseTo={parseTo}\n          text_noOptions={text_noOptions}\n          text_create={text_create}\n          styles_fontSize={styles_fontSize}\n          styles_borderRadius={styles_borderRadius}\n          styles_paddingTop={styles_paddingTop}\n          styles_paddingBottom={styles_paddingBottom}\n          styles_paddingLeft={styles_paddingLeft}\n          styles_paddingRight={styles_paddingRight}\n          styles_selection_paddingTop={styles_selection_paddingTop}\n          styles_selection_paddingBottom={styles_selection_paddingBottom}\n          styles_selection_paddingLeft={styles_selection_paddingLeft}\n          styles_selection_paddingRight={styles_selection_paddingRight}\n          styles_selection_margin={styles_selection_margin}\n          styles_option_paddingTop={styles_option_paddingTop}\n          styles_option_paddingBottom={styles_option_paddingBottom}\n          styles_option_paddingLeft={styles_option_paddingLeft}\n          styles_option_paddingRight={styles_option_paddingRight}\n          styles_checkRadio_borderWidth={styles_checkRadio_borderWidth}\n          styles_checkRadio_marginBetween={styles_checkRadio_marginBetween}\n          styles_checkRadio_labelMargin={styles_checkRadio_labelMargin}\n          styles_checkRadio_paddingTop={styles_checkRadio_paddingTop}\n          styles_checkRadio_paddingBottom={styles_checkRadio_paddingBottom}\n          styles_checkRadio_paddingLeft={styles_checkRadio_paddingLeft}\n          styles_checkRadio_paddingRight={styles_checkRadio_paddingRight}\n          styles_search_size={styles_search_size}\n          styles_icon_width={styles_icon_width}\n          styles_colors_primary={styles_colors_primary}\n          styles_colors_secondary={styles_colors_secondary}\n          styles_colors_highlight={styles_colors_highlight}\n          styles_colors_warning={styles_colors_warning}\n          styles_colors_warningBold={styles_colors_warningBold}\n          styles_colors_disabled={styles_colors_disabled}\n          styles_colors_background={styles_colors_background}\n        />\n      </div>\n    </div>\n  );\n};\n\nexport default {\n  title: \"Welcome\",\n};\n\nexport const Features = {\n  render: () => (\n    <div>\n      <h1>Druthers</h1>\n      <b>\n        A robust multi-select that automatically uses Radios, Checkboxes, or a\n        Switch if they fit on one line\n      </b>\n      <h3>Features:</h3>\n      <ul>\n        <li>Deterministic even with dynamic/live prop updates</li>\n        <li>\n          Completely customizable: replace any internal component, styling,\n          icon, text, or search filter by changing props\n        </li>\n        <li>\n          Automatically uses Radios, Checkboxes, or a Switch if it fits on one\n          line (updates on live screen resizes)\n        </li>\n        <li>\n          Search using fuzzy matching: mossisippi &gt; Mississippi, py &gt; Pi.\n          Powered by https://glench.github.io/fuzzyset.js/\n        </li>\n        <li>Fully usable with only the Keyboard</li>\n        <li>Creatable options (managed by a prop not a separate component)</li>\n        <li>Infinite nestable Option Groups and parents are seletable</li>\n        <li>Small npm package size</li>\n        <li>No Jquery</li>\n        <li>\n          Modern browser support: Chrome, Safari, Edge, IE11, Firefox, iOS,\n          Android\n        </li>\n        <li>And much more!</li>\n      </ul>\n    </div>\n  ),\n};\n\nexport const Demo = {\n  render: () => <Config />,\n};\n"
+      },
+      "stories": [
+        {
+          "id": "welcome--features",
+          "name": "Features",
+          "snippet": "const Features = () => (\n  <div>\n    <h1>Druthers</h1>\n    <b>\n      A robust multi-select that automatically uses Radios, Checkboxes, or a\n      Switch if they fit on one line\n    </b>\n    <h3>Features:</h3>\n    <ul>\n      <li>Deterministic even with dynamic/live prop updates</li>\n      <li>\n        Completely customizable: replace any internal component, styling,\n        icon, text, or search filter by changing props\n      </li>\n      <li>\n        Automatically uses Radios, Checkboxes, or a Switch if it fits on one\n        line (updates on live screen resizes)\n      </li>\n      <li>\n        Search using fuzzy matching: mossisippi &gt; Mississippi, py &gt; Pi.\n        Powered by https://glench.github.io/fuzzyset.js/\n      </li>\n      <li>Fully usable with only the Keyboard</li>\n      <li>Creatable options (managed by a prop not a separate component)</li>\n      <li>Infinite nestable Option Groups and parents are seletable</li>\n      <li>Small npm package size</li>\n      <li>No Jquery</li>\n      <li>\n        Modern browser support: Chrome, Safari, Edge, IE11, Firefox, iOS,\n        Android\n      </li>\n      <li>And much more!</li>\n    </ul>\n  </div>\n);"
+        },
+        {
+          "id": "welcome--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => <Config />;"
+        }
+      ],
+      "import": "import { Druthers } from 'druthers';"
+    }
+  },
+  "meta": {
+    "docgen": "react-docgen",
+    "durationMs": 208
+  }
+}
