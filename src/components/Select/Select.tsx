@@ -14,6 +14,7 @@ import React, {
 import styled from "@emotion/styled";
 import { MassagedSelectProps, RawSelectProps } from "../../utils/SelectTypes";
 import defaultProps from "../../utils/defaultProps";
+import { State, Action } from "../../reducers/selectReducer";
 import { last } from "../../utils/utils";
 import ReactDOM from "react-dom";
 import { withKeys, noop } from "../../utils/utils";
@@ -51,7 +52,7 @@ const Select = forwardRef(function Select(
     ? (rawProps as unknown as MassagedSelectProps)
     : massageDataIn(rawProps, defaultProps);
   const selfRef = useRef<MutableRefObject<HTMLDivElement>>(null);
-  const [state, dispatch] = useReducer(props.selectReducer, {
+  const [state, dispatch] = useReducer<State, [Action]>(props.selectReducer, {
     areOptionsOpen: props.optionsAlwaysOpen,
     isFocused: false,
     showTruncated: false,

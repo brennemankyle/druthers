@@ -19,7 +19,8 @@
     "isolatedModules": true,
     "sourceMap": true,
     "declaration": true,
-    "outDir": "src",
+    "outDir": "dist",
+    "rootDir": "src",
     "jsx": "react-jsx"
   },
   "include": [
