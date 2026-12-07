@@ -1,0 +1,17 @@
+[10:40:41.115] [INFO] Initializing Storybook
+[10:40:41.278] [DEBUG] Getting package.json info for /Users/k.brenneman/src/druthers/package.json...
+[10:40:41.278] [INFO] Package manager: npm
+[10:40:41.279] [DEBUG] Getting CLI versions from NPM for storybook...
+[10:40:41.279] [DEBUG] Executing command: npm info storybook version
+[10:40:41.659] [INFO] Adding Storybook version 11.0.2 to your project
+[10:40:41.659] [DEBUG] Executing command: npm config get min-release-age --workspaces=false --include-workspace-root
+[10:40:41.750] [DEBUG] Executing command: npm info storybook time --json
+[10:40:42.178] [ERROR] npm min-release-age blocked storybook@11.0.2 from being installed.
+
+Please rerun Storybook creation with:
+npx create-storybook@11.0.0
+
+Read more:
+- https://docs.npmjs.com/cli/v11/using-npm/config#min-release-age
+[10:40:43.475] [PROMPT] Would you like to send anonymous crash reports to improve Storybook and fix bugs faster? {"choice":true}
+[10:40:43.476] [INFO] Storybook collects completely anonymous usage telemetry. We use it to shape Storybook's roadmap and prioritize features. You can learn more, including how to opt out, at https://storybook.js.org/telemetry
