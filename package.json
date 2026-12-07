@@ -23,8 +23,8 @@
     "start": "start-storybook -p 9009 -s public",
     "build": "build-storybook -s public",
     "deploy": "storybook-to-ghpages",
-    "storybook": "start-storybook -p 6006",
-    "build-storybook": "build-storybook",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
     "tsc": "tsc --noEmit",
     "tsc-build": "rm -rf dist && tsc --build",
     "tsc-clean": "tsc --build --clean"
@@ -46,7 +46,8 @@
   "license": "ISC",
   "eslintConfig": {
     "extends": [
-      "react-app"
+      "react-app",
+      "plugin:storybook/recommended"
     ]
   },
   "browserslist": {
@@ -62,7 +63,7 @@
     ]
   },
   "devDependencies": {
-    "@babel/core": "^8.1.4",
+    "@babel/core": "^7.1.0",
     "@pmmmwh/react-refresh-webpack-plugin": "^0.6.3",
     "@svgr/webpack": "^8.1.0",
     "@testing-library/react": "^16.3.3",
@@ -116,7 +117,12 @@
     "webpack": "^5.113.0",
     "webpack-dev-server": "^6.1.0",
     "webpack-manifest-plugin": "^6.0.1",
-    "workbox-webpack-plugin": "^7.4.1"
+    "workbox-webpack-plugin": "^7.4.1",
+    "react-docgen": "^8.0.2",
+    "storybook": "11.0.2",
+    "@storybook/react-webpack5": "11.0.2",
+    "@storybook/addon-webpack5-compiler-swc": "latest",
+    "eslint-plugin-storybook": "11.0.2"
   },
   "babel": {
     "presets": [

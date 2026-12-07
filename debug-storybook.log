@@ -1,17 +1,2728 @@
-[10:40:41.115] [INFO] Initializing Storybook
-[10:40:41.278] [DEBUG] Getting package.json info for /Users/k.brenneman/src/druthers/package.json...
-[10:40:41.278] [INFO] Package manager: npm
-[10:40:41.279] [DEBUG] Getting CLI versions from NPM for storybook...
-[10:40:41.279] [DEBUG] Executing command: npm info storybook version
-[10:40:41.659] [INFO] Adding Storybook version 11.0.2 to your project
-[10:40:41.659] [DEBUG] Executing command: npm config get min-release-age --workspaces=false --include-workspace-root
-[10:40:41.750] [DEBUG] Executing command: npm info storybook time --json
-[10:40:42.178] [ERROR] npm min-release-age blocked storybook@11.0.2 from being installed.
+[09:48:17.020] [INFO] Initializing Storybook
+[09:48:17.179] [DEBUG] Getting package.json info for /Users/k.brenneman/src/druthers/package.json...
+[09:48:17.179] [INFO] Package manager: npm
+[09:48:17.180] [DEBUG] Getting CLI versions from NPM for storybook...
+[09:48:17.180] [DEBUG] Executing command: npm info storybook version
+[09:48:17.729] [WARN] This version is behind the latest release, which is: 11.0.3!
+You likely ran the init command through npx, which can use a locally cached version.
 
-Please rerun Storybook creation with:
-npx create-storybook@11.0.0
+To get the latest, please run: npx storybook@latest init
+You may want to CTRL+C to stop, and run with the latest version instead.
+[09:48:17.730] [DEBUG] Executing command: npm config get min-release-age --workspaces=false --include-workspace-root
+[09:48:17.818] [DEBUG] Executing command: npm info storybook time --json
+[09:48:18.557] [DEBUG] Using cached package.json for /Users/k.brenneman/src/druthers/package.json...
+[09:48:18.557] [DEBUG] Project type detected: react
+[09:48:26.705] [PROMPT] We found a .storybook config directory in your project.
+We assume that Storybook is already instantiated for your project. Do you still want to continue and force the initialization? {"choice":true}
+[09:48:26.705] [DEBUG] Using cached package.json for /Users/k.brenneman/src/druthers/package.json...
+[09:48:26.706] [DEBUG] Using cached package.json for /Users/k.brenneman/src/druthers/package.json...
+[09:48:26.706] [INFO] Framework detected: react-webpack5
+[09:48:26.706] [DEBUG] Getting installed version for vitest...
+[09:48:26.707] [DEBUG] Executing command: npm ls --json --depth=99
+[09:48:26.889] [DEBUG] Executing command: npm ls --json --depth=0
+[09:48:27.060] [DEBUG] Error finding installations for vitest: SB_CLI_0003 (ExecaCommandFailedError): Command failed: npm ls --json --depth=0
 
-Read more:
-- https://docs.npmjs.com/cli/v11/using-npm/config#min-release-age
-[10:40:43.475] [PROMPT] Would you like to send anonymous crash reports to improve Storybook and fix bugs faster? {"choice":true}
-[10:40:43.476] [INFO] Storybook collects completely anonymous usage telemetry. We use it to shape Storybook's roadmap and prioritize features. You can learn more, including how to opt out, at https://storybook.js.org/telemetry
+Command failed with exit code 1: npm ls --json '--depth=0'
+{
+  "version": "4.0.0",
+  "name": "druthers",
+  "problems": [
+    "missing: @babel/core@^8.1.4, required by druthers@4.0.0",
+    "missing: @emotion/react@^11.14.0, required by druthers@4.0.0",
+    "missing: @emotion/styled@^11.14.1, required by druthers@4.0.0",
+    "missing: @pmmmwh/react-refresh-webpack-plugin@^0.6.3, required by druthers@4.0.0",
+    "missing: @svgr/webpack@^8.1.0, required by druthers@4.0.0",
+    "missing: @testing-library/react@^16.3.3, required by druthers@4.0.0",
+    "missing: @testing-library/user-event@^14.6.13, required by druthers@4.0.0",
+    "missing: @types/browser-util-inspect@^0.2.4, required by druthers@4.0.0",
+    "missing: @types/fuzzyset@^1.0.7, required by druthers@4.0.0",
+    "missing: @types/node@^26.6.11, required by druthers@4.0.0",
+    "missing: @types/react-dom@^19.3.0, required by druthers@4.0.0",
+    "missing: @types/react@^19.3.3, required by druthers@4.0.0",
+    "missing: babel-loader@^10.1.1, required by druthers@4.0.0",
+    "missing: babel-plugin-named-asset-import@^0.3.8, required by druthers@4.0.0",
+    "missing: babel-preset-react-app@^10.1.0, required by druthers@4.0.0",
+    "missing: bfj@^9.1.5, required by druthers@4.0.0",
+    "missing: browser-util-inspect@^0.2.0, required by druthers@4.0.0",
+    "missing: browserslist@^4.29.6, required by druthers@4.0.0",
+    "missing: camelcase@^10.0.0, required by druthers@4.0.0",
+    "missing: case-sensitive-paths-webpack-plugin@^2.4.0, required by druthers@4.0.0",
+    "missing: css-loader@^7.1.5, required by druthers@4.0.0",
+    "missing: css-minimizer-webpack-plugin@^8.0.0, required by druthers@4.0.0",
+    "missing: debounce@^4.0.0, required by druthers@4.0.0",
+    "missing: dotenv-expand@^1000.0.0, required by druthers@4.0.0",
+    "missing: dotenv@^18.0.10, required by druthers@4.0.0",
+    "missing: eslint-config-react-app@^7.0.1, required by druthers@4.0.0",
+    "missing: eslint-webpack-plugin@^6.0.0, required by druthers@4.0.0",
+    "missing: eslint@^10.16.0, required by druthers@4.0.0",
+    "missing: file-loader@^6.2.0, required by druthers@4.0.0",
+    "missing: fs-extra@^11.4.1, required by druthers@4.0.0",
+    "missing: fuzzyset@^1.0.7, required by druthers@4.0.0",
+    "missing: gh-pages@^6.3.0, required by druthers@4.0.0",
+    "missing: html-webpack-plugin@^5.6.8, required by druthers@4.0.0",
+    "missing: identity-obj-proxy@^3.0.0, required by druthers@4.0.0",
+    "missing: mini-css-extract-plugin@^2.10.2, required by druthers@4.0.0",
+    "missing: postcss-flexbugs-fixes@^5.0.2, required by druthers@4.0.0",
+    "missing: postcss-loader@^8.2.2, required by druthers@4.0.0",
+    "missing: postcss-normalize@^13.0.1, required by druthers@4.0.0",
+    "missing: postcss-preset-env@^11.6.3, required by druthers@4.0.0",
+    "missing: postcss@^8.5.34, required by druthers@4.0.0",
+    "missing: prompts@^2.4.2, required by druthers@4.0.0",
+    "missing: react-app-polyfill@^3.0.0, required by druthers@4.0.0",
+    "missing: react-dev-utils@^12.0.1, required by druthers@4.0.0",
+    "missing: react-dom@^19.3.1, required by druthers@4.0.0",
+    "missing: react-refresh@^0.19.0, required by druthers@4.0.0",
+    "missing: react@^19.3.1, required by druthers@4.0.0",
+    "missing: resolve-url-loader@^5.0.0, required by druthers@4.0.0",
+    "missing: resolve@^1.22.14, required by druthers@4.0.0",
+    "missing: sass-loader@^17.1.1, required by druthers@4.0.0",
+    "missing: semver@^7.8.6, required by druthers@4.0.0",
+    "missing: source-map-loader@^5.0.0, required by druthers@4.0.0",
+    "missing: style-loader@^4.0.0, required by druthers@4.0.0",
+    "missing: tailwindcss@^4.3.5, required by druthers@4.0.0",
+    "missing: terser-webpack-plugin@^5.6.1, required by druthers@4.0.0",
+    "missing: typescript@^7.0.2, required by druthers@4.0.0",
+    "missing: web-vitals@^6.2.3, required by druthers@4.0.0",
+    "missing: webpack-dev-server@^6.1.0, required by druthers@4.0.0",
+    "missing: webpack-manifest-plugin@^6.0.1, required by druthers@4.0.0",
+    "missing: webpack@^5.113.0, required by druthers@4.0.0",
+    "missing: workbox-webpack-plugin@^7.4.1, required by druthers@4.0.0"
+  ],
+  "dependencies": {
+    "@babel/core": {
+      "required": "^8.1.4",
+      "missing": true,
+      "problems": [
+        "missing: @babel/core@^8.1.4, required by druthers@4.0.0"
+      ]
+    },
+    "@emotion/react": {
+      "missing": true,
+      "problems": [
+        "missing: @emotion/react@^11.14.0, required by druthers@4.0.0"
+      ]
+    },
+    "@emotion/styled": {
+      "missing": true,
+      "problems": [
+        "missing: @emotion/styled@^11.14.1, required by druthers@4.0.0"
+      ]
+    },
+    "@pmmmwh/react-refresh-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: @pmmmwh/react-refresh-webpack-plugin@^0.6.3, required by druthers@4.0.0"
+      ]
+    },
+    "@svgr/webpack": {
+      "missing": true,
+      "problems": [
+        "missing: @svgr/webpack@^8.1.0, required by druthers@4.0.0"
+      ]
+    },
+    "@testing-library/react": {
+      "missing": true,
+      "problems": [
+        "missing: @testing-library/react@^16.3.3, required by druthers@4.0.0"
+      ]
+    },
+    "@testing-library/user-event": {
+      "missing": true,
+      "problems": [
+        "missing: @testing-library/user-event@^14.6.13, required by druthers@4.0.0"
+      ]
+    },
+    "@types/browser-util-inspect": {
+      "missing": true,
+      "problems": [
+        "missing: @types/browser-util-inspect@^0.2.4, required by druthers@4.0.0"
+      ]
+    },
+    "@types/fuzzyset": {
+      "missing": true,
+      "problems": [
+        "missing: @types/fuzzyset@^1.0.7, required by druthers@4.0.0"
+      ]
+    },
+    "@types/node": {
+      "missing": true,
+      "problems": [
+        "missing: @types/node@^26.6.11, required by druthers@4.0.0"
+      ]
+    },
+    "@types/react-dom": {
+      "missing": true,
+      "problems": [
+        "missing: @types/react-dom@^19.3.0, required by druthers@4.0.0"
+      ]
+    },
+    "@types/react": {
+      "missing": true,
+      "problems": [
+        "missing: @types/react@^19.3.3, required by druthers@4.0.0"
+      ]
+    },
+    "babel-loader": {
+      "missing": true,
+      "problems": [
+        "missing: babel-loader@^10.1.1, required by druthers@4.0.0"
+      ]
+    },
+    "babel-plugin-named-asset-import": {
+      "missing": true,
+      "problems": [
+        "missing: babel-plugin-named-asset-import@^0.3.8, required by druthers@4.0.0"
+      ]
+    },
+    "babel-preset-react-app": {
+      "missing": true,
+      "problems": [
+        "missing: babel-preset-react-app@^10.1.0, required by druthers@4.0.0"
+      ]
+    },
+    "bfj": {
+      "missing": true,
+      "problems": [
+        "missing: bfj@^9.1.5, required by druthers@4.0.0"
+      ]
+    },
+    "browser-util-inspect": {
+      "missing": true,
+      "problems": [
+        "missing: browser-util-inspect@^0.2.0, required by druthers@4.0.0"
+      ]
+    },
+    "browserslist": {
+      "missing": true,
+      "problems": [
+        "missing: browserslist@^4.29.6, required by druthers@4.0.0"
+      ]
+    },
+    "camelcase": {
+      "missing": true,
+      "problems": [
+        "missing: camelcase@^10.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "case-sensitive-paths-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: case-sensitive-paths-webpack-plugin@^2.4.0, required by druthers@4.0.0"
+      ]
+    },
+    "css-loader": {
+      "missing": true,
+      "problems": [
+        "missing: css-loader@^7.1.5, required by druthers@4.0.0"
+      ]
+    },
+    "css-minimizer-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: css-minimizer-webpack-plugin@^8.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "debounce": {
+      "missing": true,
+      "problems": [
+        "missing: debounce@^4.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "dotenv-expand": {
+      "missing": true,
+      "problems": [
+        "missing: dotenv-expand@^1000.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "dotenv": {
+      "missing": true,
+      "problems": [
+        "missing: dotenv@^18.0.10, required by druthers@4.0.0"
+      ]
+    },
+    "eslint-config-react-app": {
+      "missing": true,
+      "problems": [
+        "missing: eslint-config-react-app@^7.0.1, required by druthers@4.0.0"
+      ]
+    },
+    "eslint-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: eslint-webpack-plugin@^6.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "eslint": {
+      "missing": true,
+      "problems": [
+        "missing: eslint@^10.16.0, required by druthers@4.0.0"
+      ]
+    },
+    "file-loader": {
+      "missing": true,
+      "problems": [
+        "missing: file-loader@^6.2.0, required by druthers@4.0.0"
+      ]
+    },
+    "fs-extra": {
+      "missing": true,
+      "problems": [
+        "missing: fs-extra@^11.4.1, required by druthers@4.0.0"
+      ]
+    },
+    "fuzzyset": {
+      "missing": true,
+      "problems": [
+        "missing: fuzzyset@^1.0.7, required by druthers@4.0.0"
+      ]
+    },
+    "gh-pages": {
+      "missing": true,
+      "problems": [
+        "missing: gh-pages@^6.3.0, required by druthers@4.0.0"
+      ]
+    },
+    "html-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: html-webpack-plugin@^5.6.8, required by druthers@4.0.0"
+      ]
+    },
+    "identity-obj-proxy": {
+      "missing": true,
+      "problems": [
+        "missing: identity-obj-proxy@^3.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "mini-css-extract-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: mini-css-extract-plugin@^2.10.2, required by druthers@4.0.0"
+      ]
+    },
+    "postcss-flexbugs-fixes": {
+      "missing": true,
+      "problems": [
+        "missing: postcss-flexbugs-fixes@^5.0.2, required by druthers@4.0.0"
+      ]
+    },
+    "postcss-loader": {
+      "missing": true,
+      "problems": [
+        "missing: postcss-loader@^8.2.2, required by druthers@4.0.0"
+      ]
+    },
+    "postcss-normalize": {
+      "missing": true,
+      "problems": [
+        "missing: postcss-normalize@^13.0.1, required by druthers@4.0.0"
+      ]
+    },
+    "postcss-preset-env": {
+      "missing": true,
+      "problems": [
+        "missing: postcss-preset-env@^11.6.3, required by druthers@4.0.0"
+      ]
+    },
+    "postcss": {
+      "missing": true,
+      "problems": [
+        "missing: postcss@^8.5.34, required by druthers@4.0.0"
+      ]
+    },
+    "prompts": {
+      "missing": true,
+      "problems": [
+        "missing: prompts@^2.4.2, required by druthers@4.0.0"
+      ]
+    },
+    "react-app-polyfill": {
+      "missing": true,
+      "problems": [
+        "missing: react-app-polyfill@^3.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "react-dev-utils": {
+      "missing": true,
+      "problems": [
+        "missing: react-dev-utils@^12.0.1, required by druthers@4.0.0"
+      ]
+    },
+    "react-dom": {
+      "missing": true,
+      "problems": [
+        "missing: react-dom@^19.3.1, required by druthers@4.0.0"
+      ]
+    },
+    "react-refresh": {
+      "missing": true,
+      "problems": [
+        "missing: react-refresh@^0.19.0, required by druthers@4.0.0"
+      ]
+    },
+    "react": {
+      "missing": true,
+      "problems": [
+        "missing: react@^19.3.1, required by druthers@4.0.0"
+      ]
+    },
+    "resolve-url-loader": {
+      "missing": true,
+      "problems": [
+        "missing: resolve-url-loader@^5.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "resolve": {
+      "missing": true,
+      "problems": [
+        "missing: resolve@^1.22.14, required by druthers@4.0.0"
+      ]
+    },
+    "sass-loader": {
+      "missing": true,
+      "problems": [
+        "missing: sass-loader@^17.1.1, required by druthers@4.0.0"
+      ]
+    },
+    "semver": {
+      "missing": true,
+      "problems": [
+        "missing: semver@^7.8.6, required by druthers@4.0.0"
+      ]
+    },
+    "source-map-loader": {
+      "missing": true,
+      "problems": [
+        "missing: source-map-loader@^5.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "style-loader": {
+      "missing": true,
+      "problems": [
+        "missing: style-loader@^4.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "tailwindcss": {
+      "missing": true,
+      "problems": [
+        "missing: tailwindcss@^4.3.5, required by druthers@4.0.0"
+      ]
+    },
+    "terser-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: terser-webpack-plugin@^5.6.1, required by druthers@4.0.0"
+      ]
+    },
+    "typescript": {
+      "missing": true,
+      "problems": [
+        "missing: typescript@^7.0.2, required by druthers@4.0.0"
+      ]
+    },
+    "web-vitals": {
+      "missing": true,
+      "problems": [
+        "missing: web-vitals@^6.2.3, required by druthers@4.0.0"
+      ]
+    },
+    "webpack-dev-server": {
+      "missing": true,
+      "problems": [
+        "missing: webpack-dev-server@^6.1.0, required by druthers@4.0.0"
+      ]
+    },
+    "webpack-manifest-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: webpack-manifest-plugin@^6.0.1, required by druthers@4.0.0"
+      ]
+    },
+    "webpack": {
+      "missing": true,
+      "problems": [
+        "missing: webpack@^5.113.0, required by druthers@4.0.0"
+      ]
+    },
+    "workbox-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: workbox-webpack-plugin@^7.4.1, required by druthers@4.0.0"
+      ]
+    }
+  },
+  "error": {
+    "code": "ELSPROBLEMS",
+    "summary": "missing: @babel/core@^8.1.4, required by druthers@4.0.0\nmissing: @emotion/react@^11.14.0, required by druthers@4.0.0\nmissing: @emotion/styled@^11.14.1, required by druthers@4.0.0\nmissing: @pmmmwh/react-refresh-webpack-plugin@^0.6.3, required by druthers@4.0.0\nmissing: @svgr/webpack@^8.1.0, required by druthers@4.0.0\nmissing: @testing-library/react@^16.3.3, required by druthers@4.0.0\nmissing: @testing-library/user-event@^14.6.13, required by druthers@4.0.0\nmissing: @types/browser-util-inspect@^0.2.4, required by druthers@4.0.0\nmissing: @types/fuzzyset@^1.0.7, required by druthers@4.0.0\nmissing: @types/node@^26.6.11, required by druthers@4.0.0\nmissing: @types/react-dom@^19.3.0, required by druthers@4.0.0\nmissing: @types/react@^19.3.3, required by druthers@4.0.0\nmissing: babel-loader@^10.1.1, required by druthers@4.0.0\nmissing: babel-plugin-named-asset-import@^0.3.8, required by druthers@4.0.0\nmissing: babel-preset-react-app@^10.1.0, required by druthers@4.0.0\nmissing: bfj@^9.1.5, required by druthers@4.0.0\nmissing: browser-util-inspect@^0.2.0, required by druthers@4.0.0\nmissing: browserslist@^4.29.6, required by druthers@4.0.0\nmissing: camelcase@^10.0.0, required by druthers@4.0.0\nmissing: case-sensitive-paths-webpack-plugin@^2.4.0, required by druthers@4.0.0\nmissing: css-loader@^7.1.5, required by druthers@4.0.0\nmissing: css-minimizer-webpack-plugin@^8.0.0, required by druthers@4.0.0\nmissing: debounce@^4.0.0, required by druthers@4.0.0\nmissing: dotenv-expand@^1000.0.0, required by druthers@4.0.0\nmissing: dotenv@^18.0.10, required by druthers@4.0.0\nmissing: eslint-config-react-app@^7.0.1, required by druthers@4.0.0\nmissing: eslint-webpack-plugin@^6.0.0, required by druthers@4.0.0\nmissing: eslint@^10.16.0, required by druthers@4.0.0\nmissing: file-loader@^6.2.0, required by druthers@4.0.0\nmissing: fs-extra@^11.4.1, required by druthers@4.0.0\nmissing: fuzzyset@^1.0.7, required by druthers@4.0.0\nmissing: gh-pages@^6.3.0, required by druthers@4.0.0\nmissing: html-webpack-plugin@^5.6.8, required by druthers@4.0.0\nmissing: identity-obj-proxy@^3.0.0, required by druthers@4.0.0\nmissing: mini-css-extract-plugin@^2.10.2, required by druthers@4.0.0\nmissing: postcss-flexbugs-fixes@^5.0.2, required by druthers@4.0.0\nmissing: postcss-loader@^8.2.2, required by druthers@4.0.0\nmissing: postcss-normalize@^13.0.1, required by druthers@4.0.0\nmissing: postcss-preset-env@^11.6.3, required by druthers@4.0.0\nmissing: postcss@^8.5.34, required by druthers@4.0.0\nmissing: prompts@^2.4.2, required by druthers@4.0.0\nmissing: react-app-polyfill@^3.0.0, required by druthers@4.0.0\nmissing: react-dev-utils@^12.0.1, required by druthers@4.0.0\nmissing: react-dom@^19.3.1, required by druthers@4.0.0\nmissing: react-refresh@^0.19.0, required by druthers@4.0.0\nmissing: react@^19.3.1, required by druthers@4.0.0\nmissing: resolve-url-loader@^5.0.0, required by druthers@4.0.0\nmissing: resolve@^1.22.14, required by druthers@4.0.0\nmissing: sass-loader@^17.1.1, required by druthers@4.0.0\nmissing: semver@^7.8.6, required by druthers@4.0.0\nmissing: source-map-loader@^5.0.0, required by druthers@4.0.0\nmissing: style-loader@^4.0.0, required by druthers@4.0.0\nmissing: tailwindcss@^4.3.5, required by druthers@4.0.0\nmissing: terser-webpack-plugin@^5.6.1, required by druthers@4.0.0\nmissing: typescript@^7.0.2, required by druthers@4.0.0\nmissing: web-vitals@^6.2.3, required by druthers@4.0.0\nmissing: webpack-dev-server@^6.1.0, required by druthers@4.0.0\nmissing: webpack-manifest-plugin@^6.0.1, required by druthers@4.0.0\nmissing: webpack@^5.113.0, required by druthers@4.0.0\nmissing: workbox-webpack-plugin@^7.4.1, required by druthers@4.0.0",
+    "detail": ""
+  }
+}
+Command failed with exit code 1: npm ls --json '--depth=0'
+
+{
+  "version": "4.0.0",
+  "name": "druthers",
+  "problems": [
+    "missing: @babel/core@^8.1.4, required by druthers@4.0.0",
+    "missing: @emotion/react@^11.14.0, required by druthers@4.0.0",
+    "missing: @emotion/styled@^11.14.1, required by druthers@4.0.0",
+    "missing: @pmmmwh/react-refresh-webpack-plugin@^0.6.3, required by druthers@4.0.0",
+    "missing: @svgr/webpack@^8.1.0, required by druthers@4.0.0",
+    "missing: @testing-library/react@^16.3.3, required by druthers@4.0.0",
+    "missing: @testing-library/user-event@^14.6.13, required by druthers@4.0.0",
+    "missing: @types/browser-util-inspect@^0.2.4, required by druthers@4.0.0",
+    "missing: @types/fuzzyset@^1.0.7, required by druthers@4.0.0",
+    "missing: @types/node@^26.6.11, required by druthers@4.0.0",
+    "missing: @types/react-dom@^19.3.0, required by druthers@4.0.0",
+    "missing: @types/react@^19.3.3, required by druthers@4.0.0",
+    "missing: babel-loader@^10.1.1, required by druthers@4.0.0",
+    "missing: babel-plugin-named-asset-import@^0.3.8, required by druthers@4.0.0",
+    "missing: babel-preset-react-app@^10.1.0, required by druthers@4.0.0",
+    "missing: bfj@^9.1.5, required by druthers@4.0.0",
+    "missing: browser-util-inspect@^0.2.0, required by druthers@4.0.0",
+    "missing: browserslist@^4.29.6, required by druthers@4.0.0",
+    "missing: camelcase@^10.0.0, required by druthers@4.0.0",
+    "missing: case-sensitive-paths-webpack-plugin@^2.4.0, required by druthers@4.0.0",
+    "missing: css-loader@^7.1.5, required by druthers@4.0.0",
+    "missing: css-minimizer-webpack-plugin@^8.0.0, required by druthers@4.0.0",
+    "missing: debounce@^4.0.0, required by druthers@4.0.0",
+    "missing: dotenv-expand@^1000.0.0, required by druthers@4.0.0",
+    "missing: dotenv@^18.0.10, required by druthers@4.0.0",
+    "missing: eslint-config-react-app@^7.0.1, required by druthers@4.0.0",
+    "missing: eslint-webpack-plugin@^6.0.0, required by druthers@4.0.0",
+    "missing: eslint@^10.16.0, required by druthers@4.0.0",
+    "missing: file-loader@^6.2.0, required by druthers@4.0.0",
+    "missing: fs-extra@^11.4.1, required by druthers@4.0.0",
+    "missing: fuzzyset@^1.0.7, required by druthers@4.0.0",
+    "missing: gh-pages@^6.3.0, required by druthers@4.0.0",
+    "missing: html-webpack-plugin@^5.6.8, required by druthers@4.0.0",
+    "missing: identity-obj-proxy@^3.0.0, required by druthers@4.0.0",
+    "missing: mini-css-extract-plugin@^2.10.2, required by druthers@4.0.0",
+    "missing: postcss-flexbugs-fixes@^5.0.2, required by druthers@4.0.0",
+    "missing: postcss-loader@^8.2.2, required by druthers@4.0.0",
+    "missing: postcss-normalize@^13.0.1, required by druthers@4.0.0",
+    "missing: postcss-preset-env@^11.6.3, required by druthers@4.0.0",
+    "missing: postcss@^8.5.34, required by druthers@4.0.0",
+    "missing: prompts@^2.4.2, required by druthers@4.0.0",
+    "missing: react-app-polyfill@^3.0.0, required by druthers@4.0.0",
+    "missing: react-dev-utils@^12.0.1, required by druthers@4.0.0",
+    "missing: react-dom@^19.3.1, required by druthers@4.0.0",
+    "missing: react-refresh@^0.19.0, required by druthers@4.0.0",
+    "missing: react@^19.3.1, required by druthers@4.0.0",
+    "missing: resolve-url-loader@^5.0.0, required by druthers@4.0.0",
+    "missing: resolve@^1.22.14, required by druthers@4.0.0",
+    "missing: sass-loader@^17.1.1, required by druthers@4.0.0",
+    "missing: semver@^7.8.6, required by druthers@4.0.0",
+    "missing: source-map-loader@^5.0.0, required by druthers@4.0.0",
+    "missing: style-loader@^4.0.0, required by druthers@4.0.0",
+    "missing: tailwindcss@^4.3.5, required by druthers@4.0.0",
+    "missing: terser-webpack-plugin@^5.6.1, required by druthers@4.0.0",
+    "missing: typescript@^7.0.2, required by druthers@4.0.0",
+    "missing: web-vitals@^6.2.3, required by druthers@4.0.0",
+    "missing: webpack-dev-server@^6.1.0, required by druthers@4.0.0",
+    "missing: webpack-manifest-plugin@^6.0.1, required by druthers@4.0.0",
+    "missing: webpack@^5.113.0, required by druthers@4.0.0",
+    "missing: workbox-webpack-plugin@^7.4.1, required by druthers@4.0.0"
+  ],
+  "dependencies": {
+    "@babel/core": {
+      "required": "^8.1.4",
+      "missing": true,
+      "problems": [
+        "missing: @babel/core@^8.1.4, required by druthers@4.0.0"
+      ]
+    },
+    "@emotion/react": {
+      "missing": true,
+      "problems": [
+        "missing: @emotion/react@^11.14.0, required by druthers@4.0.0"
+      ]
+    },
+    "@emotion/styled": {
+      "missing": true,
+      "problems": [
+        "missing: @emotion/styled@^11.14.1, required by druthers@4.0.0"
+      ]
+    },
+    "@pmmmwh/react-refresh-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: @pmmmwh/react-refresh-webpack-plugin@^0.6.3, required by druthers@4.0.0"
+      ]
+    },
+    "@svgr/webpack": {
+      "missing": true,
+      "problems": [
+        "missing: @svgr/webpack@^8.1.0, required by druthers@4.0.0"
+      ]
+    },
+    "@testing-library/react": {
+      "missing": true,
+      "problems": [
+        "missing: @testing-library/react@^16.3.3, required by druthers@4.0.0"
+      ]
+    },
+    "@testing-library/user-event": {
+      "missing": true,
+      "problems": [
+        "missing: @testing-library/user-event@^14.6.13, required by druthers@4.0.0"
+      ]
+    },
+    "@types/browser-util-inspect": {
+      "missing": true,
+      "problems": [
+        "missing: @types/browser-util-inspect@^0.2.4, required by druthers@4.0.0"
+      ]
+    },
+    "@types/fuzzyset": {
+      "missing": true,
+      "problems": [
+        "missing: @types/fuzzyset@^1.0.7, required by druthers@4.0.0"
+      ]
+    },
+    "@types/node": {
+      "missing": true,
+      "problems": [
+        "missing: @types/node@^26.6.11, required by druthers@4.0.0"
+      ]
+    },
+    "@types/react-dom": {
+      "missing": true,
+      "problems": [
+        "missing: @types/react-dom@^19.3.0, required by druthers@4.0.0"
+      ]
+    },
+    "@types/react": {
+      "missing": true,
+      "problems": [
+        "missing: @types/react@^19.3.3, required by druthers@4.0.0"
+      ]
+    },
+    "babel-loader": {
+      "missing": true,
+      "problems": [
+        "missing: babel-loader@^10.1.1, required by druthers@4.0.0"
+      ]
+    },
+    "babel-plugin-named-asset-import": {
+      "missing": true,
+      "problems": [
+        "missing: babel-plugin-named-asset-import@^0.3.8, required by druthers@4.0.0"
+      ]
+    },
+    "babel-preset-react-app": {
+      "missing": true,
+      "problems": [
+        "missing: babel-preset-react-app@^10.1.0, required by druthers@4.0.0"
+      ]
+    },
+    "bfj": {
+      "missing": true,
+      "problems": [
+        "missing: bfj@^9.1.5, required by druthers@4.0.0"
+      ]
+    },
+    "browser-util-inspect": {
+      "missing": true,
+      "problems": [
+        "missing: browser-util-inspect@^0.2.0, required by druthers@4.0.0"
+      ]
+    },
+    "browserslist": {
+      "missing": true,
+      "problems": [
+        "missing: browserslist@^4.29.6, required by druthers@4.0.0"
+      ]
+    },
+    "camelcase": {
+      "missing": true,
+      "problems": [
+        "missing: camelcase@^10.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "case-sensitive-paths-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: case-sensitive-paths-webpack-plugin@^2.4.0, required by druthers@4.0.0"
+      ]
+    },
+    "css-loader": {
+      "missing": true,
+      "problems": [
+        "missing: css-loader@^7.1.5, required by druthers@4.0.0"
+      ]
+    },
+    "css-minimizer-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: css-minimizer-webpack-plugin@^8.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "debounce": {
+      "missing": true,
+      "problems": [
+        "missing: debounce@^4.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "dotenv-expand": {
+      "missing": true,
+      "problems": [
+        "missing: dotenv-expand@^1000.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "dotenv": {
+      "missing": true,
+      "problems": [
+        "missing: dotenv@^18.0.10, required by druthers@4.0.0"
+      ]
+    },
+    "eslint-config-react-app": {
+      "missing": true,
+      "problems": [
+        "missing: eslint-config-react-app@^7.0.1, required by druthers@4.0.0"
+      ]
+    },
+    "eslint-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: eslint-webpack-plugin@^6.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "eslint": {
+      "missing": true,
+      "problems": [
+        "missing: eslint@^10.16.0, required by druthers@4.0.0"
+      ]
+    },
+    "file-loader": {
+      "missing": true,
+      "problems": [
+        "missing: file-loader@^6.2.0, required by druthers@4.0.0"
+      ]
+    },
+    "fs-extra": {
+      "missing": true,
+      "problems": [
+        "missing: fs-extra@^11.4.1, required by druthers@4.0.0"
+      ]
+    },
+    "fuzzyset": {
+      "missing": true,
+      "problems": [
+        "missing: fuzzyset@^1.0.7, required by druthers@4.0.0"
+      ]
+    },
+    "gh-pages": {
+      "missing": true,
+      "problems": [
+        "missing: gh-pages@^6.3.0, required by druthers@4.0.0"
+      ]
+    },
+    "html-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: html-webpack-plugin@^5.6.8, required by druthers@4.0.0"
+      ]
+    },
+    "identity-obj-proxy": {
+      "missing": true,
+      "problems": [
+        "missing: identity-obj-proxy@^3.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "mini-css-extract-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: mini-css-extract-plugin@^2.10.2, required by druthers@4.0.0"
+      ]
+    },
+    "postcss-flexbugs-fixes": {
+      "missing": true,
+      "problems": [
+        "missing: postcss-flexbugs-fixes@^5.0.2, required by druthers@4.0.0"
+      ]
+    },
+    "postcss-loader": {
+      "missing": true,
+      "problems": [
+        "missing: postcss-loader@^8.2.2, required by druthers@4.0.0"
+      ]
+    },
+    "postcss-normalize": {
+      "missing": true,
+      "problems": [
+        "missing: postcss-normalize@^13.0.1, required by druthers@4.0.0"
+      ]
+    },
+    "postcss-preset-env": {
+      "missing": true,
+      "problems": [
+        "missing: postcss-preset-env@^11.6.3, required by druthers@4.0.0"
+      ]
+    },
+    "postcss": {
+      "missing": true,
+      "problems": [
+        "missing: postcss@^8.5.34, required by druthers@4.0.0"
+      ]
+    },
+    "prompts": {
+      "missing": true,
+      "problems": [
+        "missing: prompts@^2.4.2, required by druthers@4.0.0"
+      ]
+    },
+    "react-app-polyfill": {
+      "missing": true,
+      "problems": [
+        "missing: react-app-polyfill@^3.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "react-dev-utils": {
+      "missing": true,
+      "problems": [
+        "missing: react-dev-utils@^12.0.1, required by druthers@4.0.0"
+      ]
+    },
+    "react-dom": {
+      "missing": true,
+      "problems": [
+        "missing: react-dom@^19.3.1, required by druthers@4.0.0"
+      ]
+    },
+    "react-refresh": {
+      "missing": true,
+      "problems": [
+        "missing: react-refresh@^0.19.0, required by druthers@4.0.0"
+      ]
+    },
+    "react": {
+      "missing": true,
+      "problems": [
+        "missing: react@^19.3.1, required by druthers@4.0.0"
+      ]
+    },
+    "resolve-url-loader": {
+      "missing": true,
+      "problems": [
+        "missing: resolve-url-loader@^5.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "resolve": {
+      "missing": true,
+      "problems": [
+        "missing: resolve@^1.22.14, required by druthers@4.0.0"
+      ]
+    },
+    "sass-loader": {
+      "missing": true,
+      "problems": [
+        "missing: sass-loader@^17.1.1, required by druthers@4.0.0"
+      ]
+    },
+    "semver": {
+      "missing": true,
+      "problems": [
+        "missing: semver@^7.8.6, required by druthers@4.0.0"
+      ]
+    },
+    "source-map-loader": {
+      "missing": true,
+      "problems": [
+        "missing: source-map-loader@^5.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "style-loader": {
+      "missing": true,
+      "problems": [
+        "missing: style-loader@^4.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "tailwindcss": {
+      "missing": true,
+      "problems": [
+        "missing: tailwindcss@^4.3.5, required by druthers@4.0.0"
+      ]
+    },
+    "terser-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: terser-webpack-plugin@^5.6.1, required by druthers@4.0.0"
+      ]
+    },
+    "typescript": {
+      "missing": true,
+      "problems": [
+        "missing: typescript@^7.0.2, required by druthers@4.0.0"
+      ]
+    },
+    "web-vitals": {
+      "missing": true,
+      "problems": [
+        "missing: web-vitals@^6.2.3, required by druthers@4.0.0"
+      ]
+    },
+    "webpack-dev-server": {
+      "missing": true,
+      "problems": [
+        "missing: webpack-dev-server@^6.1.0, required by druthers@4.0.0"
+      ]
+    },
+    "webpack-manifest-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: webpack-manifest-plugin@^6.0.1, required by druthers@4.0.0"
+      ]
+    },
+    "webpack": {
+      "missing": true,
+      "problems": [
+        "missing: webpack@^5.113.0, required by druthers@4.0.0"
+      ]
+    },
+    "workbox-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: workbox-webpack-plugin@^7.4.1, required by druthers@4.0.0"
+      ]
+    }
+  },
+  "error": {
+    "code": "ELSPROBLEMS",
+    "summary": "missing: @babel/core@^8.1.4, required by druthers@4.0.0\nmissing: @emotion/react@^11.14.0, required by druthers@4.0.0\nmissing: @emotion/styled@^11.14.1, required by druthers@4.0.0\nmissing: @pmmmwh/react-refresh-webpack-plugin@^0.6.3, required by druthers@4.0.0\nmissing: @svgr/webpack@^8.1.0, required by druthers@4.0.0\nmissing: @testing-library/react@^16.3.3, required by druthers@4.0.0\nmissing: @testing-library/user-event@^14.6.13, required by druthers@4.0.0\nmissing: @types/browser-util-inspect@^0.2.4, required by druthers@4.0.0\nmissing: @types/fuzzyset@^1.0.7, required by druthers@4.0.0\nmissing: @types/node@^26.6.11, required by druthers@4.0.0\nmissing: @types/react-dom@^19.3.0, required by druthers@4.0.0\nmissing: @types/react@^19.3.3, required by druthers@4.0.0\nmissing: babel-loader@^10.1.1, required by druthers@4.0.0\nmissing: babel-plugin-named-asset-import@^0.3.8, required by druthers@4.0.0\nmissing: babel-preset-react-app@^10.1.0, required by druthers@4.0.0\nmissing: bfj@^9.1.5, required by druthers@4.0.0\nmissing: browser-util-inspect@^0.2.0, required by druthers@4.0.0\nmissing: browserslist@^4.29.6, required by druthers@4.0.0\nmissing: camelcase@^10.0.0, required by druthers@4.0.0\nmissing: case-sensitive-paths-webpack-plugin@^2.4.0, required by druthers@4.0.0\nmissing: css-loader@^7.1.5, required by druthers@4.0.0\nmissing: css-minimizer-webpack-plugin@^8.0.0, required by druthers@4.0.0\nmissing: debounce@^4.0.0, required by druthers@4.0.0\nmissing: dotenv-expand@^1000.0.0, required by druthers@4.0.0\nmissing: dotenv@^18.0.10, required by druthers@4.0.0\nmissing: eslint-config-react-app@^7.0.1, required by druthers@4.0.0\nmissing: eslint-webpack-plugin@^6.0.0, required by druthers@4.0.0\nmissing: eslint@^10.16.0, required by druthers@4.0.0\nmissing: file-loader@^6.2.0, required by druthers@4.0.0\nmissing: fs-extra@^11.4.1, required by druthers@4.0.0\nmissing: fuzzyset@^1.0.7, required by druthers@4.0.0\nmissing: gh-pages@^6.3.0, required by druthers@4.0.0\nmissing: html-webpack-plugin@^5.6.8, required by druthers@4.0.0\nmissing: identity-obj-proxy@^3.0.0, required by druthers@4.0.0\nmissing: mini-css-extract-plugin@^2.10.2, required by druthers@4.0.0\nmissing: postcss-flexbugs-fixes@^5.0.2, required by druthers@4.0.0\nmissing: postcss-loader@^8.2.2, required by druthers@4.0.0\nmissing: postcss-normalize@^13.0.1, required by druthers@4.0.0\nmissing: postcss-preset-env@^11.6.3, required by druthers@4.0.0\nmissing: postcss@^8.5.34, required by druthers@4.0.0\nmissing: prompts@^2.4.2, required by druthers@4.0.0\nmissing: react-app-polyfill@^3.0.0, required by druthers@4.0.0\nmissing: react-dev-utils@^12.0.1, required by druthers@4.0.0\nmissing: react-dom@^19.3.1, required by druthers@4.0.0\nmissing: react-refresh@^0.19.0, required by druthers@4.0.0\nmissing: react@^19.3.1, required by druthers@4.0.0\nmissing: resolve-url-loader@^5.0.0, required by druthers@4.0.0\nmissing: resolve@^1.22.14, required by druthers@4.0.0\nmissing: sass-loader@^17.1.1, required by druthers@4.0.0\nmissing: semver@^7.8.6, required by druthers@4.0.0\nmissing: source-map-loader@^5.0.0, required by druthers@4.0.0\nmissing: style-loader@^4.0.0, required by druthers@4.0.0\nmissing: tailwindcss@^4.3.5, required by druthers@4.0.0\nmissing: terser-webpack-plugin@^5.6.1, required by druthers@4.0.0\nmissing: typescript@^7.0.2, required by druthers@4.0.0\nmissing: web-vitals@^6.2.3, required by druthers@4.0.0\nmissing: webpack-dev-server@^6.1.0, required by druthers@4.0.0\nmissing: webpack-manifest-plugin@^6.0.1, required by druthers@4.0.0\nmissing: webpack@^5.113.0, required by druthers@4.0.0\nmissing: workbox-webpack-plugin@^7.4.1, required by druthers@4.0.0",
+    "detail": ""
+  }
+}
+[09:48:27.060] [DEBUG] No installations found for vitest
+[09:48:27.060] [DEBUG] Getting installed version for msw...
+[09:48:27.060] [DEBUG] Executing command: npm ls --json --depth=99
+[09:48:27.226] [DEBUG] Executing command: npm ls --json --depth=0
+[09:48:27.391] [DEBUG] Error finding installations for msw: SB_CLI_0003 (ExecaCommandFailedError): Command failed: npm ls --json --depth=0
+
+Command failed with exit code 1: npm ls --json '--depth=0'
+{
+  "version": "4.0.0",
+  "name": "druthers",
+  "problems": [
+    "missing: @babel/core@^8.1.4, required by druthers@4.0.0",
+    "missing: @emotion/react@^11.14.0, required by druthers@4.0.0",
+    "missing: @emotion/styled@^11.14.1, required by druthers@4.0.0",
+    "missing: @pmmmwh/react-refresh-webpack-plugin@^0.6.3, required by druthers@4.0.0",
+    "missing: @svgr/webpack@^8.1.0, required by druthers@4.0.0",
+    "missing: @testing-library/react@^16.3.3, required by druthers@4.0.0",
+    "missing: @testing-library/user-event@^14.6.13, required by druthers@4.0.0",
+    "missing: @types/browser-util-inspect@^0.2.4, required by druthers@4.0.0",
+    "missing: @types/fuzzyset@^1.0.7, required by druthers@4.0.0",
+    "missing: @types/node@^26.6.11, required by druthers@4.0.0",
+    "missing: @types/react-dom@^19.3.0, required by druthers@4.0.0",
+    "missing: @types/react@^19.3.3, required by druthers@4.0.0",
+    "missing: babel-loader@^10.1.1, required by druthers@4.0.0",
+    "missing: babel-plugin-named-asset-import@^0.3.8, required by druthers@4.0.0",
+    "missing: babel-preset-react-app@^10.1.0, required by druthers@4.0.0",
+    "missing: bfj@^9.1.5, required by druthers@4.0.0",
+    "missing: browser-util-inspect@^0.2.0, required by druthers@4.0.0",
+    "missing: browserslist@^4.29.6, required by druthers@4.0.0",
+    "missing: camelcase@^10.0.0, required by druthers@4.0.0",
+    "missing: case-sensitive-paths-webpack-plugin@^2.4.0, required by druthers@4.0.0",
+    "missing: css-loader@^7.1.5, required by druthers@4.0.0",
+    "missing: css-minimizer-webpack-plugin@^8.0.0, required by druthers@4.0.0",
+    "missing: debounce@^4.0.0, required by druthers@4.0.0",
+    "missing: dotenv-expand@^1000.0.0, required by druthers@4.0.0",
+    "missing: dotenv@^18.0.10, required by druthers@4.0.0",
+    "missing: eslint-config-react-app@^7.0.1, required by druthers@4.0.0",
+    "missing: eslint-webpack-plugin@^6.0.0, required by druthers@4.0.0",
+    "missing: eslint@^10.16.0, required by druthers@4.0.0",
+    "missing: file-loader@^6.2.0, required by druthers@4.0.0",
+    "missing: fs-extra@^11.4.1, required by druthers@4.0.0",
+    "missing: fuzzyset@^1.0.7, required by druthers@4.0.0",
+    "missing: gh-pages@^6.3.0, required by druthers@4.0.0",
+    "missing: html-webpack-plugin@^5.6.8, required by druthers@4.0.0",
+    "missing: identity-obj-proxy@^3.0.0, required by druthers@4.0.0",
+    "missing: mini-css-extract-plugin@^2.10.2, required by druthers@4.0.0",
+    "missing: postcss-flexbugs-fixes@^5.0.2, required by druthers@4.0.0",
+    "missing: postcss-loader@^8.2.2, required by druthers@4.0.0",
+    "missing: postcss-normalize@^13.0.1, required by druthers@4.0.0",
+    "missing: postcss-preset-env@^11.6.3, required by druthers@4.0.0",
+    "missing: postcss@^8.5.34, required by druthers@4.0.0",
+    "missing: prompts@^2.4.2, required by druthers@4.0.0",
+    "missing: react-app-polyfill@^3.0.0, required by druthers@4.0.0",
+    "missing: react-dev-utils@^12.0.1, required by druthers@4.0.0",
+    "missing: react-dom@^19.3.1, required by druthers@4.0.0",
+    "missing: react-refresh@^0.19.0, required by druthers@4.0.0",
+    "missing: react@^19.3.1, required by druthers@4.0.0",
+    "missing: resolve-url-loader@^5.0.0, required by druthers@4.0.0",
+    "missing: resolve@^1.22.14, required by druthers@4.0.0",
+    "missing: sass-loader@^17.1.1, required by druthers@4.0.0",
+    "missing: semver@^7.8.6, required by druthers@4.0.0",
+    "missing: source-map-loader@^5.0.0, required by druthers@4.0.0",
+    "missing: style-loader@^4.0.0, required by druthers@4.0.0",
+    "missing: tailwindcss@^4.3.5, required by druthers@4.0.0",
+    "missing: terser-webpack-plugin@^5.6.1, required by druthers@4.0.0",
+    "missing: typescript@^7.0.2, required by druthers@4.0.0",
+    "missing: web-vitals@^6.2.3, required by druthers@4.0.0",
+    "missing: webpack-dev-server@^6.1.0, required by druthers@4.0.0",
+    "missing: webpack-manifest-plugin@^6.0.1, required by druthers@4.0.0",
+    "missing: webpack@^5.113.0, required by druthers@4.0.0",
+    "missing: workbox-webpack-plugin@^7.4.1, required by druthers@4.0.0"
+  ],
+  "dependencies": {
+    "@babel/core": {
+      "required": "^8.1.4",
+      "missing": true,
+      "problems": [
+        "missing: @babel/core@^8.1.4, required by druthers@4.0.0"
+      ]
+    },
+    "@emotion/react": {
+      "missing": true,
+      "problems": [
+        "missing: @emotion/react@^11.14.0, required by druthers@4.0.0"
+      ]
+    },
+    "@emotion/styled": {
+      "missing": true,
+      "problems": [
+        "missing: @emotion/styled@^11.14.1, required by druthers@4.0.0"
+      ]
+    },
+    "@pmmmwh/react-refresh-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: @pmmmwh/react-refresh-webpack-plugin@^0.6.3, required by druthers@4.0.0"
+      ]
+    },
+    "@svgr/webpack": {
+      "missing": true,
+      "problems": [
+        "missing: @svgr/webpack@^8.1.0, required by druthers@4.0.0"
+      ]
+    },
+    "@testing-library/react": {
+      "missing": true,
+      "problems": [
+        "missing: @testing-library/react@^16.3.3, required by druthers@4.0.0"
+      ]
+    },
+    "@testing-library/user-event": {
+      "missing": true,
+      "problems": [
+        "missing: @testing-library/user-event@^14.6.13, required by druthers@4.0.0"
+      ]
+    },
+    "@types/browser-util-inspect": {
+      "missing": true,
+      "problems": [
+        "missing: @types/browser-util-inspect@^0.2.4, required by druthers@4.0.0"
+      ]
+    },
+    "@types/fuzzyset": {
+      "missing": true,
+      "problems": [
+        "missing: @types/fuzzyset@^1.0.7, required by druthers@4.0.0"
+      ]
+    },
+    "@types/node": {
+      "missing": true,
+      "problems": [
+        "missing: @types/node@^26.6.11, required by druthers@4.0.0"
+      ]
+    },
+    "@types/react-dom": {
+      "missing": true,
+      "problems": [
+        "missing: @types/react-dom@^19.3.0, required by druthers@4.0.0"
+      ]
+    },
+    "@types/react": {
+      "missing": true,
+      "problems": [
+        "missing: @types/react@^19.3.3, required by druthers@4.0.0"
+      ]
+    },
+    "babel-loader": {
+      "missing": true,
+      "problems": [
+        "missing: babel-loader@^10.1.1, required by druthers@4.0.0"
+      ]
+    },
+    "babel-plugin-named-asset-import": {
+      "missing": true,
+      "problems": [
+        "missing: babel-plugin-named-asset-import@^0.3.8, required by druthers@4.0.0"
+      ]
+    },
+    "babel-preset-react-app": {
+      "missing": true,
+      "problems": [
+        "missing: babel-preset-react-app@^10.1.0, required by druthers@4.0.0"
+      ]
+    },
+    "bfj": {
+      "missing": true,
+      "problems": [
+        "missing: bfj@^9.1.5, required by druthers@4.0.0"
+      ]
+    },
+    "browser-util-inspect": {
+      "missing": true,
+      "problems": [
+        "missing: browser-util-inspect@^0.2.0, required by druthers@4.0.0"
+      ]
+    },
+    "browserslist": {
+      "missing": true,
+      "problems": [
+        "missing: browserslist@^4.29.6, required by druthers@4.0.0"
+      ]
+    },
+    "camelcase": {
+      "missing": true,
+      "problems": [
+        "missing: camelcase@^10.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "case-sensitive-paths-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: case-sensitive-paths-webpack-plugin@^2.4.0, required by druthers@4.0.0"
+      ]
+    },
+    "css-loader": {
+      "missing": true,
+      "problems": [
+        "missing: css-loader@^7.1.5, required by druthers@4.0.0"
+      ]
+    },
+    "css-minimizer-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: css-minimizer-webpack-plugin@^8.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "debounce": {
+      "missing": true,
+      "problems": [
+        "missing: debounce@^4.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "dotenv-expand": {
+      "missing": true,
+      "problems": [
+        "missing: dotenv-expand@^1000.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "dotenv": {
+      "missing": true,
+      "problems": [
+        "missing: dotenv@^18.0.10, required by druthers@4.0.0"
+      ]
+    },
+    "eslint-config-react-app": {
+      "missing": true,
+      "problems": [
+        "missing: eslint-config-react-app@^7.0.1, required by druthers@4.0.0"
+      ]
+    },
+    "eslint-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: eslint-webpack-plugin@^6.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "eslint": {
+      "missing": true,
+      "problems": [
+        "missing: eslint@^10.16.0, required by druthers@4.0.0"
+      ]
+    },
+    "file-loader": {
+      "missing": true,
+      "problems": [
+        "missing: file-loader@^6.2.0, required by druthers@4.0.0"
+      ]
+    },
+    "fs-extra": {
+      "missing": true,
+      "problems": [
+        "missing: fs-extra@^11.4.1, required by druthers@4.0.0"
+      ]
+    },
+    "fuzzyset": {
+      "missing": true,
+      "problems": [
+        "missing: fuzzyset@^1.0.7, required by druthers@4.0.0"
+      ]
+    },
+    "gh-pages": {
+      "missing": true,
+      "problems": [
+        "missing: gh-pages@^6.3.0, required by druthers@4.0.0"
+      ]
+    },
+    "html-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: html-webpack-plugin@^5.6.8, required by druthers@4.0.0"
+      ]
+    },
+    "identity-obj-proxy": {
+      "missing": true,
+      "problems": [
+        "missing: identity-obj-proxy@^3.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "mini-css-extract-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: mini-css-extract-plugin@^2.10.2, required by druthers@4.0.0"
+      ]
+    },
+    "postcss-flexbugs-fixes": {
+      "missing": true,
+      "problems": [
+        "missing: postcss-flexbugs-fixes@^5.0.2, required by druthers@4.0.0"
+      ]
+    },
+    "postcss-loader": {
+      "missing": true,
+      "problems": [
+        "missing: postcss-loader@^8.2.2, required by druthers@4.0.0"
+      ]
+    },
+    "postcss-normalize": {
+      "missing": true,
+      "problems": [
+        "missing: postcss-normalize@^13.0.1, required by druthers@4.0.0"
+      ]
+    },
+    "postcss-preset-env": {
+      "missing": true,
+      "problems": [
+        "missing: postcss-preset-env@^11.6.3, required by druthers@4.0.0"
+      ]
+    },
+    "postcss": {
+      "missing": true,
+      "problems": [
+        "missing: postcss@^8.5.34, required by druthers@4.0.0"
+      ]
+    },
+    "prompts": {
+      "missing": true,
+      "problems": [
+        "missing: prompts@^2.4.2, required by druthers@4.0.0"
+      ]
+    },
+    "react-app-polyfill": {
+      "missing": true,
+      "problems": [
+        "missing: react-app-polyfill@^3.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "react-dev-utils": {
+      "missing": true,
+      "problems": [
+        "missing: react-dev-utils@^12.0.1, required by druthers@4.0.0"
+      ]
+    },
+    "react-dom": {
+      "missing": true,
+      "problems": [
+        "missing: react-dom@^19.3.1, required by druthers@4.0.0"
+      ]
+    },
+    "react-refresh": {
+      "missing": true,
+      "problems": [
+        "missing: react-refresh@^0.19.0, required by druthers@4.0.0"
+      ]
+    },
+    "react": {
+      "missing": true,
+      "problems": [
+        "missing: react@^19.3.1, required by druthers@4.0.0"
+      ]
+    },
+    "resolve-url-loader": {
+      "missing": true,
+      "problems": [
+        "missing: resolve-url-loader@^5.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "resolve": {
+      "missing": true,
+      "problems": [
+        "missing: resolve@^1.22.14, required by druthers@4.0.0"
+      ]
+    },
+    "sass-loader": {
+      "missing": true,
+      "problems": [
+        "missing: sass-loader@^17.1.1, required by druthers@4.0.0"
+      ]
+    },
+    "semver": {
+      "missing": true,
+      "problems": [
+        "missing: semver@^7.8.6, required by druthers@4.0.0"
+      ]
+    },
+    "source-map-loader": {
+      "missing": true,
+      "problems": [
+        "missing: source-map-loader@^5.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "style-loader": {
+      "missing": true,
+      "problems": [
+        "missing: style-loader@^4.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "tailwindcss": {
+      "missing": true,
+      "problems": [
+        "missing: tailwindcss@^4.3.5, required by druthers@4.0.0"
+      ]
+    },
+    "terser-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: terser-webpack-plugin@^5.6.1, required by druthers@4.0.0"
+      ]
+    },
+    "typescript": {
+      "missing": true,
+      "problems": [
+        "missing: typescript@^7.0.2, required by druthers@4.0.0"
+      ]
+    },
+    "web-vitals": {
+      "missing": true,
+      "problems": [
+        "missing: web-vitals@^6.2.3, required by druthers@4.0.0"
+      ]
+    },
+    "webpack-dev-server": {
+      "missing": true,
+      "problems": [
+        "missing: webpack-dev-server@^6.1.0, required by druthers@4.0.0"
+      ]
+    },
+    "webpack-manifest-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: webpack-manifest-plugin@^6.0.1, required by druthers@4.0.0"
+      ]
+    },
+    "webpack": {
+      "missing": true,
+      "problems": [
+        "missing: webpack@^5.113.0, required by druthers@4.0.0"
+      ]
+    },
+    "workbox-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: workbox-webpack-plugin@^7.4.1, required by druthers@4.0.0"
+      ]
+    }
+  },
+  "error": {
+    "code": "ELSPROBLEMS",
+    "summary": "missing: @babel/core@^8.1.4, required by druthers@4.0.0\nmissing: @emotion/react@^11.14.0, required by druthers@4.0.0\nmissing: @emotion/styled@^11.14.1, required by druthers@4.0.0\nmissing: @pmmmwh/react-refresh-webpack-plugin@^0.6.3, required by druthers@4.0.0\nmissing: @svgr/webpack@^8.1.0, required by druthers@4.0.0\nmissing: @testing-library/react@^16.3.3, required by druthers@4.0.0\nmissing: @testing-library/user-event@^14.6.13, required by druthers@4.0.0\nmissing: @types/browser-util-inspect@^0.2.4, required by druthers@4.0.0\nmissing: @types/fuzzyset@^1.0.7, required by druthers@4.0.0\nmissing: @types/node@^26.6.11, required by druthers@4.0.0\nmissing: @types/react-dom@^19.3.0, required by druthers@4.0.0\nmissing: @types/react@^19.3.3, required by druthers@4.0.0\nmissing: babel-loader@^10.1.1, required by druthers@4.0.0\nmissing: babel-plugin-named-asset-import@^0.3.8, required by druthers@4.0.0\nmissing: babel-preset-react-app@^10.1.0, required by druthers@4.0.0\nmissing: bfj@^9.1.5, required by druthers@4.0.0\nmissing: browser-util-inspect@^0.2.0, required by druthers@4.0.0\nmissing: browserslist@^4.29.6, required by druthers@4.0.0\nmissing: camelcase@^10.0.0, required by druthers@4.0.0\nmissing: case-sensitive-paths-webpack-plugin@^2.4.0, required by druthers@4.0.0\nmissing: css-loader@^7.1.5, required by druthers@4.0.0\nmissing: css-minimizer-webpack-plugin@^8.0.0, required by druthers@4.0.0\nmissing: debounce@^4.0.0, required by druthers@4.0.0\nmissing: dotenv-expand@^1000.0.0, required by druthers@4.0.0\nmissing: dotenv@^18.0.10, required by druthers@4.0.0\nmissing: eslint-config-react-app@^7.0.1, required by druthers@4.0.0\nmissing: eslint-webpack-plugin@^6.0.0, required by druthers@4.0.0\nmissing: eslint@^10.16.0, required by druthers@4.0.0\nmissing: file-loader@^6.2.0, required by druthers@4.0.0\nmissing: fs-extra@^11.4.1, required by druthers@4.0.0\nmissing: fuzzyset@^1.0.7, required by druthers@4.0.0\nmissing: gh-pages@^6.3.0, required by druthers@4.0.0\nmissing: html-webpack-plugin@^5.6.8, required by druthers@4.0.0\nmissing: identity-obj-proxy@^3.0.0, required by druthers@4.0.0\nmissing: mini-css-extract-plugin@^2.10.2, required by druthers@4.0.0\nmissing: postcss-flexbugs-fixes@^5.0.2, required by druthers@4.0.0\nmissing: postcss-loader@^8.2.2, required by druthers@4.0.0\nmissing: postcss-normalize@^13.0.1, required by druthers@4.0.0\nmissing: postcss-preset-env@^11.6.3, required by druthers@4.0.0\nmissing: postcss@^8.5.34, required by druthers@4.0.0\nmissing: prompts@^2.4.2, required by druthers@4.0.0\nmissing: react-app-polyfill@^3.0.0, required by druthers@4.0.0\nmissing: react-dev-utils@^12.0.1, required by druthers@4.0.0\nmissing: react-dom@^19.3.1, required by druthers@4.0.0\nmissing: react-refresh@^0.19.0, required by druthers@4.0.0\nmissing: react@^19.3.1, required by druthers@4.0.0\nmissing: resolve-url-loader@^5.0.0, required by druthers@4.0.0\nmissing: resolve@^1.22.14, required by druthers@4.0.0\nmissing: sass-loader@^17.1.1, required by druthers@4.0.0\nmissing: semver@^7.8.6, required by druthers@4.0.0\nmissing: source-map-loader@^5.0.0, required by druthers@4.0.0\nmissing: style-loader@^4.0.0, required by druthers@4.0.0\nmissing: tailwindcss@^4.3.5, required by druthers@4.0.0\nmissing: terser-webpack-plugin@^5.6.1, required by druthers@4.0.0\nmissing: typescript@^7.0.2, required by druthers@4.0.0\nmissing: web-vitals@^6.2.3, required by druthers@4.0.0\nmissing: webpack-dev-server@^6.1.0, required by druthers@4.0.0\nmissing: webpack-manifest-plugin@^6.0.1, required by druthers@4.0.0\nmissing: webpack@^5.113.0, required by druthers@4.0.0\nmissing: workbox-webpack-plugin@^7.4.1, required by druthers@4.0.0",
+    "detail": ""
+  }
+}
+Command failed with exit code 1: npm ls --json '--depth=0'
+
+{
+  "version": "4.0.0",
+  "name": "druthers",
+  "problems": [
+    "missing: @babel/core@^8.1.4, required by druthers@4.0.0",
+    "missing: @emotion/react@^11.14.0, required by druthers@4.0.0",
+    "missing: @emotion/styled@^11.14.1, required by druthers@4.0.0",
+    "missing: @pmmmwh/react-refresh-webpack-plugin@^0.6.3, required by druthers@4.0.0",
+    "missing: @svgr/webpack@^8.1.0, required by druthers@4.0.0",
+    "missing: @testing-library/react@^16.3.3, required by druthers@4.0.0",
+    "missing: @testing-library/user-event@^14.6.13, required by druthers@4.0.0",
+    "missing: @types/browser-util-inspect@^0.2.4, required by druthers@4.0.0",
+    "missing: @types/fuzzyset@^1.0.7, required by druthers@4.0.0",
+    "missing: @types/node@^26.6.11, required by druthers@4.0.0",
+    "missing: @types/react-dom@^19.3.0, required by druthers@4.0.0",
+    "missing: @types/react@^19.3.3, required by druthers@4.0.0",
+    "missing: babel-loader@^10.1.1, required by druthers@4.0.0",
+    "missing: babel-plugin-named-asset-import@^0.3.8, required by druthers@4.0.0",
+    "missing: babel-preset-react-app@^10.1.0, required by druthers@4.0.0",
+    "missing: bfj@^9.1.5, required by druthers@4.0.0",
+    "missing: browser-util-inspect@^0.2.0, required by druthers@4.0.0",
+    "missing: browserslist@^4.29.6, required by druthers@4.0.0",
+    "missing: camelcase@^10.0.0, required by druthers@4.0.0",
+    "missing: case-sensitive-paths-webpack-plugin@^2.4.0, required by druthers@4.0.0",
+    "missing: css-loader@^7.1.5, required by druthers@4.0.0",
+    "missing: css-minimizer-webpack-plugin@^8.0.0, required by druthers@4.0.0",
+    "missing: debounce@^4.0.0, required by druthers@4.0.0",
+    "missing: dotenv-expand@^1000.0.0, required by druthers@4.0.0",
+    "missing: dotenv@^18.0.10, required by druthers@4.0.0",
+    "missing: eslint-config-react-app@^7.0.1, required by druthers@4.0.0",
+    "missing: eslint-webpack-plugin@^6.0.0, required by druthers@4.0.0",
+    "missing: eslint@^10.16.0, required by druthers@4.0.0",
+    "missing: file-loader@^6.2.0, required by druthers@4.0.0",
+    "missing: fs-extra@^11.4.1, required by druthers@4.0.0",
+    "missing: fuzzyset@^1.0.7, required by druthers@4.0.0",
+    "missing: gh-pages@^6.3.0, required by druthers@4.0.0",
+    "missing: html-webpack-plugin@^5.6.8, required by druthers@4.0.0",
+    "missing: identity-obj-proxy@^3.0.0, required by druthers@4.0.0",
+    "missing: mini-css-extract-plugin@^2.10.2, required by druthers@4.0.0",
+    "missing: postcss-flexbugs-fixes@^5.0.2, required by druthers@4.0.0",
+    "missing: postcss-loader@^8.2.2, required by druthers@4.0.0",
+    "missing: postcss-normalize@^13.0.1, required by druthers@4.0.0",
+    "missing: postcss-preset-env@^11.6.3, required by druthers@4.0.0",
+    "missing: postcss@^8.5.34, required by druthers@4.0.0",
+    "missing: prompts@^2.4.2, required by druthers@4.0.0",
+    "missing: react-app-polyfill@^3.0.0, required by druthers@4.0.0",
+    "missing: react-dev-utils@^12.0.1, required by druthers@4.0.0",
+    "missing: react-dom@^19.3.1, required by druthers@4.0.0",
+    "missing: react-refresh@^0.19.0, required by druthers@4.0.0",
+    "missing: react@^19.3.1, required by druthers@4.0.0",
+    "missing: resolve-url-loader@^5.0.0, required by druthers@4.0.0",
+    "missing: resolve@^1.22.14, required by druthers@4.0.0",
+    "missing: sass-loader@^17.1.1, required by druthers@4.0.0",
+    "missing: semver@^7.8.6, required by druthers@4.0.0",
+    "missing: source-map-loader@^5.0.0, required by druthers@4.0.0",
+    "missing: style-loader@^4.0.0, required by druthers@4.0.0",
+    "missing: tailwindcss@^4.3.5, required by druthers@4.0.0",
+    "missing: terser-webpack-plugin@^5.6.1, required by druthers@4.0.0",
+    "missing: typescript@^7.0.2, required by druthers@4.0.0",
+    "missing: web-vitals@^6.2.3, required by druthers@4.0.0",
+    "missing: webpack-dev-server@^6.1.0, required by druthers@4.0.0",
+    "missing: webpack-manifest-plugin@^6.0.1, required by druthers@4.0.0",
+    "missing: webpack@^5.113.0, required by druthers@4.0.0",
+    "missing: workbox-webpack-plugin@^7.4.1, required by druthers@4.0.0"
+  ],
+  "dependencies": {
+    "@babel/core": {
+      "required": "^8.1.4",
+      "missing": true,
+      "problems": [
+        "missing: @babel/core@^8.1.4, required by druthers@4.0.0"
+      ]
+    },
+    "@emotion/react": {
+      "missing": true,
+      "problems": [
+        "missing: @emotion/react@^11.14.0, required by druthers@4.0.0"
+      ]
+    },
+    "@emotion/styled": {
+      "missing": true,
+      "problems": [
+        "missing: @emotion/styled@^11.14.1, required by druthers@4.0.0"
+      ]
+    },
+    "@pmmmwh/react-refresh-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: @pmmmwh/react-refresh-webpack-plugin@^0.6.3, required by druthers@4.0.0"
+      ]
+    },
+    "@svgr/webpack": {
+      "missing": true,
+      "problems": [
+        "missing: @svgr/webpack@^8.1.0, required by druthers@4.0.0"
+      ]
+    },
+    "@testing-library/react": {
+      "missing": true,
+      "problems": [
+        "missing: @testing-library/react@^16.3.3, required by druthers@4.0.0"
+      ]
+    },
+    "@testing-library/user-event": {
+      "missing": true,
+      "problems": [
+        "missing: @testing-library/user-event@^14.6.13, required by druthers@4.0.0"
+      ]
+    },
+    "@types/browser-util-inspect": {
+      "missing": true,
+      "problems": [
+        "missing: @types/browser-util-inspect@^0.2.4, required by druthers@4.0.0"
+      ]
+    },
+    "@types/fuzzyset": {
+      "missing": true,
+      "problems": [
+        "missing: @types/fuzzyset@^1.0.7, required by druthers@4.0.0"
+      ]
+    },
+    "@types/node": {
+      "missing": true,
+      "problems": [
+        "missing: @types/node@^26.6.11, required by druthers@4.0.0"
+      ]
+    },
+    "@types/react-dom": {
+      "missing": true,
+      "problems": [
+        "missing: @types/react-dom@^19.3.0, required by druthers@4.0.0"
+      ]
+    },
+    "@types/react": {
+      "missing": true,
+      "problems": [
+        "missing: @types/react@^19.3.3, required by druthers@4.0.0"
+      ]
+    },
+    "babel-loader": {
+      "missing": true,
+      "problems": [
+        "missing: babel-loader@^10.1.1, required by druthers@4.0.0"
+      ]
+    },
+    "babel-plugin-named-asset-import": {
+      "missing": true,
+      "problems": [
+        "missing: babel-plugin-named-asset-import@^0.3.8, required by druthers@4.0.0"
+      ]
+    },
+    "babel-preset-react-app": {
+      "missing": true,
+      "problems": [
+        "missing: babel-preset-react-app@^10.1.0, required by druthers@4.0.0"
+      ]
+    },
+    "bfj": {
+      "missing": true,
+      "problems": [
+        "missing: bfj@^9.1.5, required by druthers@4.0.0"
+      ]
+    },
+    "browser-util-inspect": {
+      "missing": true,
+      "problems": [
+        "missing: browser-util-inspect@^0.2.0, required by druthers@4.0.0"
+      ]
+    },
+    "browserslist": {
+      "missing": true,
+      "problems": [
+        "missing: browserslist@^4.29.6, required by druthers@4.0.0"
+      ]
+    },
+    "camelcase": {
+      "missing": true,
+      "problems": [
+        "missing: camelcase@^10.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "case-sensitive-paths-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: case-sensitive-paths-webpack-plugin@^2.4.0, required by druthers@4.0.0"
+      ]
+    },
+    "css-loader": {
+      "missing": true,
+      "problems": [
+        "missing: css-loader@^7.1.5, required by druthers@4.0.0"
+      ]
+    },
+    "css-minimizer-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: css-minimizer-webpack-plugin@^8.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "debounce": {
+      "missing": true,
+      "problems": [
+        "missing: debounce@^4.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "dotenv-expand": {
+      "missing": true,
+      "problems": [
+        "missing: dotenv-expand@^1000.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "dotenv": {
+      "missing": true,
+      "problems": [
+        "missing: dotenv@^18.0.10, required by druthers@4.0.0"
+      ]
+    },
+    "eslint-config-react-app": {
+      "missing": true,
+      "problems": [
+        "missing: eslint-config-react-app@^7.0.1, required by druthers@4.0.0"
+      ]
+    },
+    "eslint-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: eslint-webpack-plugin@^6.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "eslint": {
+      "missing": true,
+      "problems": [
+        "missing: eslint@^10.16.0, required by druthers@4.0.0"
+      ]
+    },
+    "file-loader": {
+      "missing": true,
+      "problems": [
+        "missing: file-loader@^6.2.0, required by druthers@4.0.0"
+      ]
+    },
+    "fs-extra": {
+      "missing": true,
+      "problems": [
+        "missing: fs-extra@^11.4.1, required by druthers@4.0.0"
+      ]
+    },
+    "fuzzyset": {
+      "missing": true,
+      "problems": [
+        "missing: fuzzyset@^1.0.7, required by druthers@4.0.0"
+      ]
+    },
+    "gh-pages": {
+      "missing": true,
+      "problems": [
+        "missing: gh-pages@^6.3.0, required by druthers@4.0.0"
+      ]
+    },
+    "html-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: html-webpack-plugin@^5.6.8, required by druthers@4.0.0"
+      ]
+    },
+    "identity-obj-proxy": {
+      "missing": true,
+      "problems": [
+        "missing: identity-obj-proxy@^3.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "mini-css-extract-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: mini-css-extract-plugin@^2.10.2, required by druthers@4.0.0"
+      ]
+    },
+    "postcss-flexbugs-fixes": {
+      "missing": true,
+      "problems": [
+        "missing: postcss-flexbugs-fixes@^5.0.2, required by druthers@4.0.0"
+      ]
+    },
+    "postcss-loader": {
+      "missing": true,
+      "problems": [
+        "missing: postcss-loader@^8.2.2, required by druthers@4.0.0"
+      ]
+    },
+    "postcss-normalize": {
+      "missing": true,
+      "problems": [
+        "missing: postcss-normalize@^13.0.1, required by druthers@4.0.0"
+      ]
+    },
+    "postcss-preset-env": {
+      "missing": true,
+      "problems": [
+        "missing: postcss-preset-env@^11.6.3, required by druthers@4.0.0"
+      ]
+    },
+    "postcss": {
+      "missing": true,
+      "problems": [
+        "missing: postcss@^8.5.34, required by druthers@4.0.0"
+      ]
+    },
+    "prompts": {
+      "missing": true,
+      "problems": [
+        "missing: prompts@^2.4.2, required by druthers@4.0.0"
+      ]
+    },
+    "react-app-polyfill": {
+      "missing": true,
+      "problems": [
+        "missing: react-app-polyfill@^3.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "react-dev-utils": {
+      "missing": true,
+      "problems": [
+        "missing: react-dev-utils@^12.0.1, required by druthers@4.0.0"
+      ]
+    },
+    "react-dom": {
+      "missing": true,
+      "problems": [
+        "missing: react-dom@^19.3.1, required by druthers@4.0.0"
+      ]
+    },
+    "react-refresh": {
+      "missing": true,
+      "problems": [
+        "missing: react-refresh@^0.19.0, required by druthers@4.0.0"
+      ]
+    },
+    "react": {
+      "missing": true,
+      "problems": [
+        "missing: react@^19.3.1, required by druthers@4.0.0"
+      ]
+    },
+    "resolve-url-loader": {
+      "missing": true,
+      "problems": [
+        "missing: resolve-url-loader@^5.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "resolve": {
+      "missing": true,
+      "problems": [
+        "missing: resolve@^1.22.14, required by druthers@4.0.0"
+      ]
+    },
+    "sass-loader": {
+      "missing": true,
+      "problems": [
+        "missing: sass-loader@^17.1.1, required by druthers@4.0.0"
+      ]
+    },
+    "semver": {
+      "missing": true,
+      "problems": [
+        "missing: semver@^7.8.6, required by druthers@4.0.0"
+      ]
+    },
+    "source-map-loader": {
+      "missing": true,
+      "problems": [
+        "missing: source-map-loader@^5.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "style-loader": {
+      "missing": true,
+      "problems": [
+        "missing: style-loader@^4.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "tailwindcss": {
+      "missing": true,
+      "problems": [
+        "missing: tailwindcss@^4.3.5, required by druthers@4.0.0"
+      ]
+    },
+    "terser-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: terser-webpack-plugin@^5.6.1, required by druthers@4.0.0"
+      ]
+    },
+    "typescript": {
+      "missing": true,
+      "problems": [
+        "missing: typescript@^7.0.2, required by druthers@4.0.0"
+      ]
+    },
+    "web-vitals": {
+      "missing": true,
+      "problems": [
+        "missing: web-vitals@^6.2.3, required by druthers@4.0.0"
+      ]
+    },
+    "webpack-dev-server": {
+      "missing": true,
+      "problems": [
+        "missing: webpack-dev-server@^6.1.0, required by druthers@4.0.0"
+      ]
+    },
+    "webpack-manifest-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: webpack-manifest-plugin@^6.0.1, required by druthers@4.0.0"
+      ]
+    },
+    "webpack": {
+      "missing": true,
+      "problems": [
+        "missing: webpack@^5.113.0, required by druthers@4.0.0"
+      ]
+    },
+    "workbox-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: workbox-webpack-plugin@^7.4.1, required by druthers@4.0.0"
+      ]
+    }
+  },
+  "error": {
+    "code": "ELSPROBLEMS",
+    "summary": "missing: @babel/core@^8.1.4, required by druthers@4.0.0\nmissing: @emotion/react@^11.14.0, required by druthers@4.0.0\nmissing: @emotion/styled@^11.14.1, required by druthers@4.0.0\nmissing: @pmmmwh/react-refresh-webpack-plugin@^0.6.3, required by druthers@4.0.0\nmissing: @svgr/webpack@^8.1.0, required by druthers@4.0.0\nmissing: @testing-library/react@^16.3.3, required by druthers@4.0.0\nmissing: @testing-library/user-event@^14.6.13, required by druthers@4.0.0\nmissing: @types/browser-util-inspect@^0.2.4, required by druthers@4.0.0\nmissing: @types/fuzzyset@^1.0.7, required by druthers@4.0.0\nmissing: @types/node@^26.6.11, required by druthers@4.0.0\nmissing: @types/react-dom@^19.3.0, required by druthers@4.0.0\nmissing: @types/react@^19.3.3, required by druthers@4.0.0\nmissing: babel-loader@^10.1.1, required by druthers@4.0.0\nmissing: babel-plugin-named-asset-import@^0.3.8, required by druthers@4.0.0\nmissing: babel-preset-react-app@^10.1.0, required by druthers@4.0.0\nmissing: bfj@^9.1.5, required by druthers@4.0.0\nmissing: browser-util-inspect@^0.2.0, required by druthers@4.0.0\nmissing: browserslist@^4.29.6, required by druthers@4.0.0\nmissing: camelcase@^10.0.0, required by druthers@4.0.0\nmissing: case-sensitive-paths-webpack-plugin@^2.4.0, required by druthers@4.0.0\nmissing: css-loader@^7.1.5, required by druthers@4.0.0\nmissing: css-minimizer-webpack-plugin@^8.0.0, required by druthers@4.0.0\nmissing: debounce@^4.0.0, required by druthers@4.0.0\nmissing: dotenv-expand@^1000.0.0, required by druthers@4.0.0\nmissing: dotenv@^18.0.10, required by druthers@4.0.0\nmissing: eslint-config-react-app@^7.0.1, required by druthers@4.0.0\nmissing: eslint-webpack-plugin@^6.0.0, required by druthers@4.0.0\nmissing: eslint@^10.16.0, required by druthers@4.0.0\nmissing: file-loader@^6.2.0, required by druthers@4.0.0\nmissing: fs-extra@^11.4.1, required by druthers@4.0.0\nmissing: fuzzyset@^1.0.7, required by druthers@4.0.0\nmissing: gh-pages@^6.3.0, required by druthers@4.0.0\nmissing: html-webpack-plugin@^5.6.8, required by druthers@4.0.0\nmissing: identity-obj-proxy@^3.0.0, required by druthers@4.0.0\nmissing: mini-css-extract-plugin@^2.10.2, required by druthers@4.0.0\nmissing: postcss-flexbugs-fixes@^5.0.2, required by druthers@4.0.0\nmissing: postcss-loader@^8.2.2, required by druthers@4.0.0\nmissing: postcss-normalize@^13.0.1, required by druthers@4.0.0\nmissing: postcss-preset-env@^11.6.3, required by druthers@4.0.0\nmissing: postcss@^8.5.34, required by druthers@4.0.0\nmissing: prompts@^2.4.2, required by druthers@4.0.0\nmissing: react-app-polyfill@^3.0.0, required by druthers@4.0.0\nmissing: react-dev-utils@^12.0.1, required by druthers@4.0.0\nmissing: react-dom@^19.3.1, required by druthers@4.0.0\nmissing: react-refresh@^0.19.0, required by druthers@4.0.0\nmissing: react@^19.3.1, required by druthers@4.0.0\nmissing: resolve-url-loader@^5.0.0, required by druthers@4.0.0\nmissing: resolve@^1.22.14, required by druthers@4.0.0\nmissing: sass-loader@^17.1.1, required by druthers@4.0.0\nmissing: semver@^7.8.6, required by druthers@4.0.0\nmissing: source-map-loader@^5.0.0, required by druthers@4.0.0\nmissing: style-loader@^4.0.0, required by druthers@4.0.0\nmissing: tailwindcss@^4.3.5, required by druthers@4.0.0\nmissing: terser-webpack-plugin@^5.6.1, required by druthers@4.0.0\nmissing: typescript@^7.0.2, required by druthers@4.0.0\nmissing: web-vitals@^6.2.3, required by druthers@4.0.0\nmissing: webpack-dev-server@^6.1.0, required by druthers@4.0.0\nmissing: webpack-manifest-plugin@^6.0.1, required by druthers@4.0.0\nmissing: webpack@^5.113.0, required by druthers@4.0.0\nmissing: workbox-webpack-plugin@^7.4.1, required by druthers@4.0.0",
+    "detail": ""
+  }
+}
+[09:48:27.391] [DEBUG] No installations found for msw
+[09:48:33.543] [PROMPT] New to Storybook? {"choice":false}
+[09:48:44.905] [PROMPT] What configuration should we install? {"choice":"light"}
+[09:48:51.118] [PROMPT] Do you want AI features, like skills, in your Storybook? {"choice":false}
+[09:48:51.119] [DEBUG] Using cached package.json for /Users/k.brenneman/src/druthers/package.json...
+[09:48:51.119] [DEBUG] Getting installed version for typescript...
+[09:48:51.119] [DEBUG] Executing command: npm ls --json --depth=99
+[09:48:51.302] [DEBUG] Executing command: npm ls --json --depth=0
+[09:48:51.473] [DEBUG] Error finding installations for typescript: SB_CLI_0003 (ExecaCommandFailedError): Command failed: npm ls --json --depth=0
+
+Command failed with exit code 1: npm ls --json '--depth=0'
+{
+  "version": "4.0.0",
+  "name": "druthers",
+  "problems": [
+    "missing: @babel/core@^8.1.4, required by druthers@4.0.0",
+    "missing: @emotion/react@^11.14.0, required by druthers@4.0.0",
+    "missing: @emotion/styled@^11.14.1, required by druthers@4.0.0",
+    "missing: @pmmmwh/react-refresh-webpack-plugin@^0.6.3, required by druthers@4.0.0",
+    "missing: @svgr/webpack@^8.1.0, required by druthers@4.0.0",
+    "missing: @testing-library/react@^16.3.3, required by druthers@4.0.0",
+    "missing: @testing-library/user-event@^14.6.13, required by druthers@4.0.0",
+    "missing: @types/browser-util-inspect@^0.2.4, required by druthers@4.0.0",
+    "missing: @types/fuzzyset@^1.0.7, required by druthers@4.0.0",
+    "missing: @types/node@^26.6.11, required by druthers@4.0.0",
+    "missing: @types/react-dom@^19.3.0, required by druthers@4.0.0",
+    "missing: @types/react@^19.3.3, required by druthers@4.0.0",
+    "missing: babel-loader@^10.1.1, required by druthers@4.0.0",
+    "missing: babel-plugin-named-asset-import@^0.3.8, required by druthers@4.0.0",
+    "missing: babel-preset-react-app@^10.1.0, required by druthers@4.0.0",
+    "missing: bfj@^9.1.5, required by druthers@4.0.0",
+    "missing: browser-util-inspect@^0.2.0, required by druthers@4.0.0",
+    "missing: browserslist@^4.29.6, required by druthers@4.0.0",
+    "missing: camelcase@^10.0.0, required by druthers@4.0.0",
+    "missing: case-sensitive-paths-webpack-plugin@^2.4.0, required by druthers@4.0.0",
+    "missing: css-loader@^7.1.5, required by druthers@4.0.0",
+    "missing: css-minimizer-webpack-plugin@^8.0.0, required by druthers@4.0.0",
+    "missing: debounce@^4.0.0, required by druthers@4.0.0",
+    "missing: dotenv-expand@^1000.0.0, required by druthers@4.0.0",
+    "missing: dotenv@^18.0.10, required by druthers@4.0.0",
+    "missing: eslint-config-react-app@^7.0.1, required by druthers@4.0.0",
+    "missing: eslint-webpack-plugin@^6.0.0, required by druthers@4.0.0",
+    "missing: eslint@^10.16.0, required by druthers@4.0.0",
+    "missing: file-loader@^6.2.0, required by druthers@4.0.0",
+    "missing: fs-extra@^11.4.1, required by druthers@4.0.0",
+    "missing: fuzzyset@^1.0.7, required by druthers@4.0.0",
+    "missing: gh-pages@^6.3.0, required by druthers@4.0.0",
+    "missing: html-webpack-plugin@^5.6.8, required by druthers@4.0.0",
+    "missing: identity-obj-proxy@^3.0.0, required by druthers@4.0.0",
+    "missing: mini-css-extract-plugin@^2.10.2, required by druthers@4.0.0",
+    "missing: postcss-flexbugs-fixes@^5.0.2, required by druthers@4.0.0",
+    "missing: postcss-loader@^8.2.2, required by druthers@4.0.0",
+    "missing: postcss-normalize@^13.0.1, required by druthers@4.0.0",
+    "missing: postcss-preset-env@^11.6.3, required by druthers@4.0.0",
+    "missing: postcss@^8.5.34, required by druthers@4.0.0",
+    "missing: prompts@^2.4.2, required by druthers@4.0.0",
+    "missing: react-app-polyfill@^3.0.0, required by druthers@4.0.0",
+    "missing: react-dev-utils@^12.0.1, required by druthers@4.0.0",
+    "missing: react-dom@^19.3.1, required by druthers@4.0.0",
+    "missing: react-refresh@^0.19.0, required by druthers@4.0.0",
+    "missing: react@^19.3.1, required by druthers@4.0.0",
+    "missing: resolve-url-loader@^5.0.0, required by druthers@4.0.0",
+    "missing: resolve@^1.22.14, required by druthers@4.0.0",
+    "missing: sass-loader@^17.1.1, required by druthers@4.0.0",
+    "missing: semver@^7.8.6, required by druthers@4.0.0",
+    "missing: source-map-loader@^5.0.0, required by druthers@4.0.0",
+    "missing: style-loader@^4.0.0, required by druthers@4.0.0",
+    "missing: tailwindcss@^4.3.5, required by druthers@4.0.0",
+    "missing: terser-webpack-plugin@^5.6.1, required by druthers@4.0.0",
+    "missing: typescript@^7.0.2, required by druthers@4.0.0",
+    "missing: web-vitals@^6.2.3, required by druthers@4.0.0",
+    "missing: webpack-dev-server@^6.1.0, required by druthers@4.0.0",
+    "missing: webpack-manifest-plugin@^6.0.1, required by druthers@4.0.0",
+    "missing: webpack@^5.113.0, required by druthers@4.0.0",
+    "missing: workbox-webpack-plugin@^7.4.1, required by druthers@4.0.0"
+  ],
+  "dependencies": {
+    "@babel/core": {
+      "required": "^8.1.4",
+      "missing": true,
+      "problems": [
+        "missing: @babel/core@^8.1.4, required by druthers@4.0.0"
+      ]
+    },
+    "@emotion/react": {
+      "missing": true,
+      "problems": [
+        "missing: @emotion/react@^11.14.0, required by druthers@4.0.0"
+      ]
+    },
+    "@emotion/styled": {
+      "missing": true,
+      "problems": [
+        "missing: @emotion/styled@^11.14.1, required by druthers@4.0.0"
+      ]
+    },
+    "@pmmmwh/react-refresh-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: @pmmmwh/react-refresh-webpack-plugin@^0.6.3, required by druthers@4.0.0"
+      ]
+    },
+    "@svgr/webpack": {
+      "missing": true,
+      "problems": [
+        "missing: @svgr/webpack@^8.1.0, required by druthers@4.0.0"
+      ]
+    },
+    "@testing-library/react": {
+      "missing": true,
+      "problems": [
+        "missing: @testing-library/react@^16.3.3, required by druthers@4.0.0"
+      ]
+    },
+    "@testing-library/user-event": {
+      "missing": true,
+      "problems": [
+        "missing: @testing-library/user-event@^14.6.13, required by druthers@4.0.0"
+      ]
+    },
+    "@types/browser-util-inspect": {
+      "missing": true,
+      "problems": [
+        "missing: @types/browser-util-inspect@^0.2.4, required by druthers@4.0.0"
+      ]
+    },
+    "@types/fuzzyset": {
+      "missing": true,
+      "problems": [
+        "missing: @types/fuzzyset@^1.0.7, required by druthers@4.0.0"
+      ]
+    },
+    "@types/node": {
+      "missing": true,
+      "problems": [
+        "missing: @types/node@^26.6.11, required by druthers@4.0.0"
+      ]
+    },
+    "@types/react-dom": {
+      "missing": true,
+      "problems": [
+        "missing: @types/react-dom@^19.3.0, required by druthers@4.0.0"
+      ]
+    },
+    "@types/react": {
+      "missing": true,
+      "problems": [
+        "missing: @types/react@^19.3.3, required by druthers@4.0.0"
+      ]
+    },
+    "babel-loader": {
+      "missing": true,
+      "problems": [
+        "missing: babel-loader@^10.1.1, required by druthers@4.0.0"
+      ]
+    },
+    "babel-plugin-named-asset-import": {
+      "missing": true,
+      "problems": [
+        "missing: babel-plugin-named-asset-import@^0.3.8, required by druthers@4.0.0"
+      ]
+    },
+    "babel-preset-react-app": {
+      "missing": true,
+      "problems": [
+        "missing: babel-preset-react-app@^10.1.0, required by druthers@4.0.0"
+      ]
+    },
+    "bfj": {
+      "missing": true,
+      "problems": [
+        "missing: bfj@^9.1.5, required by druthers@4.0.0"
+      ]
+    },
+    "browser-util-inspect": {
+      "missing": true,
+      "problems": [
+        "missing: browser-util-inspect@^0.2.0, required by druthers@4.0.0"
+      ]
+    },
+    "browserslist": {
+      "missing": true,
+      "problems": [
+        "missing: browserslist@^4.29.6, required by druthers@4.0.0"
+      ]
+    },
+    "camelcase": {
+      "missing": true,
+      "problems": [
+        "missing: camelcase@^10.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "case-sensitive-paths-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: case-sensitive-paths-webpack-plugin@^2.4.0, required by druthers@4.0.0"
+      ]
+    },
+    "css-loader": {
+      "missing": true,
+      "problems": [
+        "missing: css-loader@^7.1.5, required by druthers@4.0.0"
+      ]
+    },
+    "css-minimizer-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: css-minimizer-webpack-plugin@^8.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "debounce": {
+      "missing": true,
+      "problems": [
+        "missing: debounce@^4.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "dotenv-expand": {
+      "missing": true,
+      "problems": [
+        "missing: dotenv-expand@^1000.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "dotenv": {
+      "missing": true,
+      "problems": [
+        "missing: dotenv@^18.0.10, required by druthers@4.0.0"
+      ]
+    },
+    "eslint-config-react-app": {
+      "missing": true,
+      "problems": [
+        "missing: eslint-config-react-app@^7.0.1, required by druthers@4.0.0"
+      ]
+    },
+    "eslint-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: eslint-webpack-plugin@^6.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "eslint": {
+      "missing": true,
+      "problems": [
+        "missing: eslint@^10.16.0, required by druthers@4.0.0"
+      ]
+    },
+    "file-loader": {
+      "missing": true,
+      "problems": [
+        "missing: file-loader@^6.2.0, required by druthers@4.0.0"
+      ]
+    },
+    "fs-extra": {
+      "missing": true,
+      "problems": [
+        "missing: fs-extra@^11.4.1, required by druthers@4.0.0"
+      ]
+    },
+    "fuzzyset": {
+      "missing": true,
+      "problems": [
+        "missing: fuzzyset@^1.0.7, required by druthers@4.0.0"
+      ]
+    },
+    "gh-pages": {
+      "missing": true,
+      "problems": [
+        "missing: gh-pages@^6.3.0, required by druthers@4.0.0"
+      ]
+    },
+    "html-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: html-webpack-plugin@^5.6.8, required by druthers@4.0.0"
+      ]
+    },
+    "identity-obj-proxy": {
+      "missing": true,
+      "problems": [
+        "missing: identity-obj-proxy@^3.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "mini-css-extract-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: mini-css-extract-plugin@^2.10.2, required by druthers@4.0.0"
+      ]
+    },
+    "postcss-flexbugs-fixes": {
+      "missing": true,
+      "problems": [
+        "missing: postcss-flexbugs-fixes@^5.0.2, required by druthers@4.0.0"
+      ]
+    },
+    "postcss-loader": {
+      "missing": true,
+      "problems": [
+        "missing: postcss-loader@^8.2.2, required by druthers@4.0.0"
+      ]
+    },
+    "postcss-normalize": {
+      "missing": true,
+      "problems": [
+        "missing: postcss-normalize@^13.0.1, required by druthers@4.0.0"
+      ]
+    },
+    "postcss-preset-env": {
+      "missing": true,
+      "problems": [
+        "missing: postcss-preset-env@^11.6.3, required by druthers@4.0.0"
+      ]
+    },
+    "postcss": {
+      "missing": true,
+      "problems": [
+        "missing: postcss@^8.5.34, required by druthers@4.0.0"
+      ]
+    },
+    "prompts": {
+      "missing": true,
+      "problems": [
+        "missing: prompts@^2.4.2, required by druthers@4.0.0"
+      ]
+    },
+    "react-app-polyfill": {
+      "missing": true,
+      "problems": [
+        "missing: react-app-polyfill@^3.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "react-dev-utils": {
+      "missing": true,
+      "problems": [
+        "missing: react-dev-utils@^12.0.1, required by druthers@4.0.0"
+      ]
+    },
+    "react-dom": {
+      "missing": true,
+      "problems": [
+        "missing: react-dom@^19.3.1, required by druthers@4.0.0"
+      ]
+    },
+    "react-refresh": {
+      "missing": true,
+      "problems": [
+        "missing: react-refresh@^0.19.0, required by druthers@4.0.0"
+      ]
+    },
+    "react": {
+      "missing": true,
+      "problems": [
+        "missing: react@^19.3.1, required by druthers@4.0.0"
+      ]
+    },
+    "resolve-url-loader": {
+      "missing": true,
+      "problems": [
+        "missing: resolve-url-loader@^5.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "resolve": {
+      "missing": true,
+      "problems": [
+        "missing: resolve@^1.22.14, required by druthers@4.0.0"
+      ]
+    },
+    "sass-loader": {
+      "missing": true,
+      "problems": [
+        "missing: sass-loader@^17.1.1, required by druthers@4.0.0"
+      ]
+    },
+    "semver": {
+      "missing": true,
+      "problems": [
+        "missing: semver@^7.8.6, required by druthers@4.0.0"
+      ]
+    },
+    "source-map-loader": {
+      "missing": true,
+      "problems": [
+        "missing: source-map-loader@^5.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "style-loader": {
+      "missing": true,
+      "problems": [
+        "missing: style-loader@^4.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "tailwindcss": {
+      "missing": true,
+      "problems": [
+        "missing: tailwindcss@^4.3.5, required by druthers@4.0.0"
+      ]
+    },
+    "terser-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: terser-webpack-plugin@^5.6.1, required by druthers@4.0.0"
+      ]
+    },
+    "typescript": {
+      "missing": true,
+      "problems": [
+        "missing: typescript@^7.0.2, required by druthers@4.0.0"
+      ]
+    },
+    "web-vitals": {
+      "missing": true,
+      "problems": [
+        "missing: web-vitals@^6.2.3, required by druthers@4.0.0"
+      ]
+    },
+    "webpack-dev-server": {
+      "missing": true,
+      "problems": [
+        "missing: webpack-dev-server@^6.1.0, required by druthers@4.0.0"
+      ]
+    },
+    "webpack-manifest-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: webpack-manifest-plugin@^6.0.1, required by druthers@4.0.0"
+      ]
+    },
+    "webpack": {
+      "missing": true,
+      "problems": [
+        "missing: webpack@^5.113.0, required by druthers@4.0.0"
+      ]
+    },
+    "workbox-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: workbox-webpack-plugin@^7.4.1, required by druthers@4.0.0"
+      ]
+    }
+  },
+  "error": {
+    "code": "ELSPROBLEMS",
+    "summary": "missing: @babel/core@^8.1.4, required by druthers@4.0.0\nmissing: @emotion/react@^11.14.0, required by druthers@4.0.0\nmissing: @emotion/styled@^11.14.1, required by druthers@4.0.0\nmissing: @pmmmwh/react-refresh-webpack-plugin@^0.6.3, required by druthers@4.0.0\nmissing: @svgr/webpack@^8.1.0, required by druthers@4.0.0\nmissing: @testing-library/react@^16.3.3, required by druthers@4.0.0\nmissing: @testing-library/user-event@^14.6.13, required by druthers@4.0.0\nmissing: @types/browser-util-inspect@^0.2.4, required by druthers@4.0.0\nmissing: @types/fuzzyset@^1.0.7, required by druthers@4.0.0\nmissing: @types/node@^26.6.11, required by druthers@4.0.0\nmissing: @types/react-dom@^19.3.0, required by druthers@4.0.0\nmissing: @types/react@^19.3.3, required by druthers@4.0.0\nmissing: babel-loader@^10.1.1, required by druthers@4.0.0\nmissing: babel-plugin-named-asset-import@^0.3.8, required by druthers@4.0.0\nmissing: babel-preset-react-app@^10.1.0, required by druthers@4.0.0\nmissing: bfj@^9.1.5, required by druthers@4.0.0\nmissing: browser-util-inspect@^0.2.0, required by druthers@4.0.0\nmissing: browserslist@^4.29.6, required by druthers@4.0.0\nmissing: camelcase@^10.0.0, required by druthers@4.0.0\nmissing: case-sensitive-paths-webpack-plugin@^2.4.0, required by druthers@4.0.0\nmissing: css-loader@^7.1.5, required by druthers@4.0.0\nmissing: css-minimizer-webpack-plugin@^8.0.0, required by druthers@4.0.0\nmissing: debounce@^4.0.0, required by druthers@4.0.0\nmissing: dotenv-expand@^1000.0.0, required by druthers@4.0.0\nmissing: dotenv@^18.0.10, required by druthers@4.0.0\nmissing: eslint-config-react-app@^7.0.1, required by druthers@4.0.0\nmissing: eslint-webpack-plugin@^6.0.0, required by druthers@4.0.0\nmissing: eslint@^10.16.0, required by druthers@4.0.0\nmissing: file-loader@^6.2.0, required by druthers@4.0.0\nmissing: fs-extra@^11.4.1, required by druthers@4.0.0\nmissing: fuzzyset@^1.0.7, required by druthers@4.0.0\nmissing: gh-pages@^6.3.0, required by druthers@4.0.0\nmissing: html-webpack-plugin@^5.6.8, required by druthers@4.0.0\nmissing: identity-obj-proxy@^3.0.0, required by druthers@4.0.0\nmissing: mini-css-extract-plugin@^2.10.2, required by druthers@4.0.0\nmissing: postcss-flexbugs-fixes@^5.0.2, required by druthers@4.0.0\nmissing: postcss-loader@^8.2.2, required by druthers@4.0.0\nmissing: postcss-normalize@^13.0.1, required by druthers@4.0.0\nmissing: postcss-preset-env@^11.6.3, required by druthers@4.0.0\nmissing: postcss@^8.5.34, required by druthers@4.0.0\nmissing: prompts@^2.4.2, required by druthers@4.0.0\nmissing: react-app-polyfill@^3.0.0, required by druthers@4.0.0\nmissing: react-dev-utils@^12.0.1, required by druthers@4.0.0\nmissing: react-dom@^19.3.1, required by druthers@4.0.0\nmissing: react-refresh@^0.19.0, required by druthers@4.0.0\nmissing: react@^19.3.1, required by druthers@4.0.0\nmissing: resolve-url-loader@^5.0.0, required by druthers@4.0.0\nmissing: resolve@^1.22.14, required by druthers@4.0.0\nmissing: sass-loader@^17.1.1, required by druthers@4.0.0\nmissing: semver@^7.8.6, required by druthers@4.0.0\nmissing: source-map-loader@^5.0.0, required by druthers@4.0.0\nmissing: style-loader@^4.0.0, required by druthers@4.0.0\nmissing: tailwindcss@^4.3.5, required by druthers@4.0.0\nmissing: terser-webpack-plugin@^5.6.1, required by druthers@4.0.0\nmissing: typescript@^7.0.2, required by druthers@4.0.0\nmissing: web-vitals@^6.2.3, required by druthers@4.0.0\nmissing: webpack-dev-server@^6.1.0, required by druthers@4.0.0\nmissing: webpack-manifest-plugin@^6.0.1, required by druthers@4.0.0\nmissing: webpack@^5.113.0, required by druthers@4.0.0\nmissing: workbox-webpack-plugin@^7.4.1, required by druthers@4.0.0",
+    "detail": ""
+  }
+}
+Command failed with exit code 1: npm ls --json '--depth=0'
+
+{
+  "version": "4.0.0",
+  "name": "druthers",
+  "problems": [
+    "missing: @babel/core@^8.1.4, required by druthers@4.0.0",
+    "missing: @emotion/react@^11.14.0, required by druthers@4.0.0",
+    "missing: @emotion/styled@^11.14.1, required by druthers@4.0.0",
+    "missing: @pmmmwh/react-refresh-webpack-plugin@^0.6.3, required by druthers@4.0.0",
+    "missing: @svgr/webpack@^8.1.0, required by druthers@4.0.0",
+    "missing: @testing-library/react@^16.3.3, required by druthers@4.0.0",
+    "missing: @testing-library/user-event@^14.6.13, required by druthers@4.0.0",
+    "missing: @types/browser-util-inspect@^0.2.4, required by druthers@4.0.0",
+    "missing: @types/fuzzyset@^1.0.7, required by druthers@4.0.0",
+    "missing: @types/node@^26.6.11, required by druthers@4.0.0",
+    "missing: @types/react-dom@^19.3.0, required by druthers@4.0.0",
+    "missing: @types/react@^19.3.3, required by druthers@4.0.0",
+    "missing: babel-loader@^10.1.1, required by druthers@4.0.0",
+    "missing: babel-plugin-named-asset-import@^0.3.8, required by druthers@4.0.0",
+    "missing: babel-preset-react-app@^10.1.0, required by druthers@4.0.0",
+    "missing: bfj@^9.1.5, required by druthers@4.0.0",
+    "missing: browser-util-inspect@^0.2.0, required by druthers@4.0.0",
+    "missing: browserslist@^4.29.6, required by druthers@4.0.0",
+    "missing: camelcase@^10.0.0, required by druthers@4.0.0",
+    "missing: case-sensitive-paths-webpack-plugin@^2.4.0, required by druthers@4.0.0",
+    "missing: css-loader@^7.1.5, required by druthers@4.0.0",
+    "missing: css-minimizer-webpack-plugin@^8.0.0, required by druthers@4.0.0",
+    "missing: debounce@^4.0.0, required by druthers@4.0.0",
+    "missing: dotenv-expand@^1000.0.0, required by druthers@4.0.0",
+    "missing: dotenv@^18.0.10, required by druthers@4.0.0",
+    "missing: eslint-config-react-app@^7.0.1, required by druthers@4.0.0",
+    "missing: eslint-webpack-plugin@^6.0.0, required by druthers@4.0.0",
+    "missing: eslint@^10.16.0, required by druthers@4.0.0",
+    "missing: file-loader@^6.2.0, required by druthers@4.0.0",
+    "missing: fs-extra@^11.4.1, required by druthers@4.0.0",
+    "missing: fuzzyset@^1.0.7, required by druthers@4.0.0",
+    "missing: gh-pages@^6.3.0, required by druthers@4.0.0",
+    "missing: html-webpack-plugin@^5.6.8, required by druthers@4.0.0",
+    "missing: identity-obj-proxy@^3.0.0, required by druthers@4.0.0",
+    "missing: mini-css-extract-plugin@^2.10.2, required by druthers@4.0.0",
+    "missing: postcss-flexbugs-fixes@^5.0.2, required by druthers@4.0.0",
+    "missing: postcss-loader@^8.2.2, required by druthers@4.0.0",
+    "missing: postcss-normalize@^13.0.1, required by druthers@4.0.0",
+    "missing: postcss-preset-env@^11.6.3, required by druthers@4.0.0",
+    "missing: postcss@^8.5.34, required by druthers@4.0.0",
+    "missing: prompts@^2.4.2, required by druthers@4.0.0",
+    "missing: react-app-polyfill@^3.0.0, required by druthers@4.0.0",
+    "missing: react-dev-utils@^12.0.1, required by druthers@4.0.0",
+    "missing: react-dom@^19.3.1, required by druthers@4.0.0",
+    "missing: react-refresh@^0.19.0, required by druthers@4.0.0",
+    "missing: react@^19.3.1, required by druthers@4.0.0",
+    "missing: resolve-url-loader@^5.0.0, required by druthers@4.0.0",
+    "missing: resolve@^1.22.14, required by druthers@4.0.0",
+    "missing: sass-loader@^17.1.1, required by druthers@4.0.0",
+    "missing: semver@^7.8.6, required by druthers@4.0.0",
+    "missing: source-map-loader@^5.0.0, required by druthers@4.0.0",
+    "missing: style-loader@^4.0.0, required by druthers@4.0.0",
+    "missing: tailwindcss@^4.3.5, required by druthers@4.0.0",
+    "missing: terser-webpack-plugin@^5.6.1, required by druthers@4.0.0",
+    "missing: typescript@^7.0.2, required by druthers@4.0.0",
+    "missing: web-vitals@^6.2.3, required by druthers@4.0.0",
+    "missing: webpack-dev-server@^6.1.0, required by druthers@4.0.0",
+    "missing: webpack-manifest-plugin@^6.0.1, required by druthers@4.0.0",
+    "missing: webpack@^5.113.0, required by druthers@4.0.0",
+    "missing: workbox-webpack-plugin@^7.4.1, required by druthers@4.0.0"
+  ],
+  "dependencies": {
+    "@babel/core": {
+      "required": "^8.1.4",
+      "missing": true,
+      "problems": [
+        "missing: @babel/core@^8.1.4, required by druthers@4.0.0"
+      ]
+    },
+    "@emotion/react": {
+      "missing": true,
+      "problems": [
+        "missing: @emotion/react@^11.14.0, required by druthers@4.0.0"
+      ]
+    },
+    "@emotion/styled": {
+      "missing": true,
+      "problems": [
+        "missing: @emotion/styled@^11.14.1, required by druthers@4.0.0"
+      ]
+    },
+    "@pmmmwh/react-refresh-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: @pmmmwh/react-refresh-webpack-plugin@^0.6.3, required by druthers@4.0.0"
+      ]
+    },
+    "@svgr/webpack": {
+      "missing": true,
+      "problems": [
+        "missing: @svgr/webpack@^8.1.0, required by druthers@4.0.0"
+      ]
+    },
+    "@testing-library/react": {
+      "missing": true,
+      "problems": [
+        "missing: @testing-library/react@^16.3.3, required by druthers@4.0.0"
+      ]
+    },
+    "@testing-library/user-event": {
+      "missing": true,
+      "problems": [
+        "missing: @testing-library/user-event@^14.6.13, required by druthers@4.0.0"
+      ]
+    },
+    "@types/browser-util-inspect": {
+      "missing": true,
+      "problems": [
+        "missing: @types/browser-util-inspect@^0.2.4, required by druthers@4.0.0"
+      ]
+    },
+    "@types/fuzzyset": {
+      "missing": true,
+      "problems": [
+        "missing: @types/fuzzyset@^1.0.7, required by druthers@4.0.0"
+      ]
+    },
+    "@types/node": {
+      "missing": true,
+      "problems": [
+        "missing: @types/node@^26.6.11, required by druthers@4.0.0"
+      ]
+    },
+    "@types/react-dom": {
+      "missing": true,
+      "problems": [
+        "missing: @types/react-dom@^19.3.0, required by druthers@4.0.0"
+      ]
+    },
+    "@types/react": {
+      "missing": true,
+      "problems": [
+        "missing: @types/react@^19.3.3, required by druthers@4.0.0"
+      ]
+    },
+    "babel-loader": {
+      "missing": true,
+      "problems": [
+        "missing: babel-loader@^10.1.1, required by druthers@4.0.0"
+      ]
+    },
+    "babel-plugin-named-asset-import": {
+      "missing": true,
+      "problems": [
+        "missing: babel-plugin-named-asset-import@^0.3.8, required by druthers@4.0.0"
+      ]
+    },
+    "babel-preset-react-app": {
+      "missing": true,
+      "problems": [
+        "missing: babel-preset-react-app@^10.1.0, required by druthers@4.0.0"
+      ]
+    },
+    "bfj": {
+      "missing": true,
+      "problems": [
+        "missing: bfj@^9.1.5, required by druthers@4.0.0"
+      ]
+    },
+    "browser-util-inspect": {
+      "missing": true,
+      "problems": [
+        "missing: browser-util-inspect@^0.2.0, required by druthers@4.0.0"
+      ]
+    },
+    "browserslist": {
+      "missing": true,
+      "problems": [
+        "missing: browserslist@^4.29.6, required by druthers@4.0.0"
+      ]
+    },
+    "camelcase": {
+      "missing": true,
+      "problems": [
+        "missing: camelcase@^10.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "case-sensitive-paths-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: case-sensitive-paths-webpack-plugin@^2.4.0, required by druthers@4.0.0"
+      ]
+    },
+    "css-loader": {
+      "missing": true,
+      "problems": [
+        "missing: css-loader@^7.1.5, required by druthers@4.0.0"
+      ]
+    },
+    "css-minimizer-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: css-minimizer-webpack-plugin@^8.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "debounce": {
+      "missing": true,
+      "problems": [
+        "missing: debounce@^4.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "dotenv-expand": {
+      "missing": true,
+      "problems": [
+        "missing: dotenv-expand@^1000.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "dotenv": {
+      "missing": true,
+      "problems": [
+        "missing: dotenv@^18.0.10, required by druthers@4.0.0"
+      ]
+    },
+    "eslint-config-react-app": {
+      "missing": true,
+      "problems": [
+        "missing: eslint-config-react-app@^7.0.1, required by druthers@4.0.0"
+      ]
+    },
+    "eslint-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: eslint-webpack-plugin@^6.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "eslint": {
+      "missing": true,
+      "problems": [
+        "missing: eslint@^10.16.0, required by druthers@4.0.0"
+      ]
+    },
+    "file-loader": {
+      "missing": true,
+      "problems": [
+        "missing: file-loader@^6.2.0, required by druthers@4.0.0"
+      ]
+    },
+    "fs-extra": {
+      "missing": true,
+      "problems": [
+        "missing: fs-extra@^11.4.1, required by druthers@4.0.0"
+      ]
+    },
+    "fuzzyset": {
+      "missing": true,
+      "problems": [
+        "missing: fuzzyset@^1.0.7, required by druthers@4.0.0"
+      ]
+    },
+    "gh-pages": {
+      "missing": true,
+      "problems": [
+        "missing: gh-pages@^6.3.0, required by druthers@4.0.0"
+      ]
+    },
+    "html-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: html-webpack-plugin@^5.6.8, required by druthers@4.0.0"
+      ]
+    },
+    "identity-obj-proxy": {
+      "missing": true,
+      "problems": [
+        "missing: identity-obj-proxy@^3.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "mini-css-extract-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: mini-css-extract-plugin@^2.10.2, required by druthers@4.0.0"
+      ]
+    },
+    "postcss-flexbugs-fixes": {
+      "missing": true,
+      "problems": [
+        "missing: postcss-flexbugs-fixes@^5.0.2, required by druthers@4.0.0"
+      ]
+    },
+    "postcss-loader": {
+      "missing": true,
+      "problems": [
+        "missing: postcss-loader@^8.2.2, required by druthers@4.0.0"
+      ]
+    },
+    "postcss-normalize": {
+      "missing": true,
+      "problems": [
+        "missing: postcss-normalize@^13.0.1, required by druthers@4.0.0"
+      ]
+    },
+    "postcss-preset-env": {
+      "missing": true,
+      "problems": [
+        "missing: postcss-preset-env@^11.6.3, required by druthers@4.0.0"
+      ]
+    },
+    "postcss": {
+      "missing": true,
+      "problems": [
+        "missing: postcss@^8.5.34, required by druthers@4.0.0"
+      ]
+    },
+    "prompts": {
+      "missing": true,
+      "problems": [
+        "missing: prompts@^2.4.2, required by druthers@4.0.0"
+      ]
+    },
+    "react-app-polyfill": {
+      "missing": true,
+      "problems": [
+        "missing: react-app-polyfill@^3.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "react-dev-utils": {
+      "missing": true,
+      "problems": [
+        "missing: react-dev-utils@^12.0.1, required by druthers@4.0.0"
+      ]
+    },
+    "react-dom": {
+      "missing": true,
+      "problems": [
+        "missing: react-dom@^19.3.1, required by druthers@4.0.0"
+      ]
+    },
+    "react-refresh": {
+      "missing": true,
+      "problems": [
+        "missing: react-refresh@^0.19.0, required by druthers@4.0.0"
+      ]
+    },
+    "react": {
+      "missing": true,
+      "problems": [
+        "missing: react@^19.3.1, required by druthers@4.0.0"
+      ]
+    },
+    "resolve-url-loader": {
+      "missing": true,
+      "problems": [
+        "missing: resolve-url-loader@^5.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "resolve": {
+      "missing": true,
+      "problems": [
+        "missing: resolve@^1.22.14, required by druthers@4.0.0"
+      ]
+    },
+    "sass-loader": {
+      "missing": true,
+      "problems": [
+        "missing: sass-loader@^17.1.1, required by druthers@4.0.0"
+      ]
+    },
+    "semver": {
+      "missing": true,
+      "problems": [
+        "missing: semver@^7.8.6, required by druthers@4.0.0"
+      ]
+    },
+    "source-map-loader": {
+      "missing": true,
+      "problems": [
+        "missing: source-map-loader@^5.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "style-loader": {
+      "missing": true,
+      "problems": [
+        "missing: style-loader@^4.0.0, required by druthers@4.0.0"
+      ]
+    },
+    "tailwindcss": {
+      "missing": true,
+      "problems": [
+        "missing: tailwindcss@^4.3.5, required by druthers@4.0.0"
+      ]
+    },
+    "terser-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: terser-webpack-plugin@^5.6.1, required by druthers@4.0.0"
+      ]
+    },
+    "typescript": {
+      "missing": true,
+      "problems": [
+        "missing: typescript@^7.0.2, required by druthers@4.0.0"
+      ]
+    },
+    "web-vitals": {
+      "missing": true,
+      "problems": [
+        "missing: web-vitals@^6.2.3, required by druthers@4.0.0"
+      ]
+    },
+    "webpack-dev-server": {
+      "missing": true,
+      "problems": [
+        "missing: webpack-dev-server@^6.1.0, required by druthers@4.0.0"
+      ]
+    },
+    "webpack-manifest-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: webpack-manifest-plugin@^6.0.1, required by druthers@4.0.0"
+      ]
+    },
+    "webpack": {
+      "missing": true,
+      "problems": [
+        "missing: webpack@^5.113.0, required by druthers@4.0.0"
+      ]
+    },
+    "workbox-webpack-plugin": {
+      "missing": true,
+      "problems": [
+        "missing: workbox-webpack-plugin@^7.4.1, required by druthers@4.0.0"
+      ]
+    }
+  },
+  "error": {
+    "code": "ELSPROBLEMS",
+    "summary": "missing: @babel/core@^8.1.4, required by druthers@4.0.0\nmissing: @emotion/react@^11.14.0, required by druthers@4.0.0\nmissing: @emotion/styled@^11.14.1, required by druthers@4.0.0\nmissing: @pmmmwh/react-refresh-webpack-plugin@^0.6.3, required by druthers@4.0.0\nmissing: @svgr/webpack@^8.1.0, required by druthers@4.0.0\nmissing: @testing-library/react@^16.3.3, required by druthers@4.0.0\nmissing: @testing-library/user-event@^14.6.13, required by druthers@4.0.0\nmissing: @types/browser-util-inspect@^0.2.4, required by druthers@4.0.0\nmissing: @types/fuzzyset@^1.0.7, required by druthers@4.0.0\nmissing: @types/node@^26.6.11, required by druthers@4.0.0\nmissing: @types/react-dom@^19.3.0, required by druthers@4.0.0\nmissing: @types/react@^19.3.3, required by druthers@4.0.0\nmissing: babel-loader@^10.1.1, required by druthers@4.0.0\nmissing: babel-plugin-named-asset-import@^0.3.8, required by druthers@4.0.0\nmissing: babel-preset-react-app@^10.1.0, required by druthers@4.0.0\nmissing: bfj@^9.1.5, required by druthers@4.0.0\nmissing: browser-util-inspect@^0.2.0, required by druthers@4.0.0\nmissing: browserslist@^4.29.6, required by druthers@4.0.0\nmissing: camelcase@^10.0.0, required by druthers@4.0.0\nmissing: case-sensitive-paths-webpack-plugin@^2.4.0, required by druthers@4.0.0\nmissing: css-loader@^7.1.5, required by druthers@4.0.0\nmissing: css-minimizer-webpack-plugin@^8.0.0, required by druthers@4.0.0\nmissing: debounce@^4.0.0, required by druthers@4.0.0\nmissing: dotenv-expand@^1000.0.0, required by druthers@4.0.0\nmissing: dotenv@^18.0.10, required by druthers@4.0.0\nmissing: eslint-config-react-app@^7.0.1, required by druthers@4.0.0\nmissing: eslint-webpack-plugin@^6.0.0, required by druthers@4.0.0\nmissing: eslint@^10.16.0, required by druthers@4.0.0\nmissing: file-loader@^6.2.0, required by druthers@4.0.0\nmissing: fs-extra@^11.4.1, required by druthers@4.0.0\nmissing: fuzzyset@^1.0.7, required by druthers@4.0.0\nmissing: gh-pages@^6.3.0, required by druthers@4.0.0\nmissing: html-webpack-plugin@^5.6.8, required by druthers@4.0.0\nmissing: identity-obj-proxy@^3.0.0, required by druthers@4.0.0\nmissing: mini-css-extract-plugin@^2.10.2, required by druthers@4.0.0\nmissing: postcss-flexbugs-fixes@^5.0.2, required by druthers@4.0.0\nmissing: postcss-loader@^8.2.2, required by druthers@4.0.0\nmissing: postcss-normalize@^13.0.1, required by druthers@4.0.0\nmissing: postcss-preset-env@^11.6.3, required by druthers@4.0.0\nmissing: postcss@^8.5.34, required by druthers@4.0.0\nmissing: prompts@^2.4.2, required by druthers@4.0.0\nmissing: react-app-polyfill@^3.0.0, required by druthers@4.0.0\nmissing: react-dev-utils@^12.0.1, required by druthers@4.0.0\nmissing: react-dom@^19.3.1, required by druthers@4.0.0\nmissing: react-refresh@^0.19.0, required by druthers@4.0.0\nmissing: react@^19.3.1, required by druthers@4.0.0\nmissing: resolve-url-loader@^5.0.0, required by druthers@4.0.0\nmissing: resolve@^1.22.14, required by druthers@4.0.0\nmissing: sass-loader@^17.1.1, required by druthers@4.0.0\nmissing: semver@^7.8.6, required by druthers@4.0.0\nmissing: source-map-loader@^5.0.0, required by druthers@4.0.0\nmissing: style-loader@^4.0.0, required by druthers@4.0.0\nmissing: tailwindcss@^4.3.5, required by druthers@4.0.0\nmissing: terser-webpack-plugin@^5.6.1, required by druthers@4.0.0\nmissing: typescript@^7.0.2, required by druthers@4.0.0\nmissing: web-vitals@^6.2.3, required by druthers@4.0.0\nmissing: webpack-dev-server@^6.1.0, required by druthers@4.0.0\nmissing: webpack-manifest-plugin@^6.0.1, required by druthers@4.0.0\nmissing: webpack@^5.113.0, required by druthers@4.0.0\nmissing: workbox-webpack-plugin@^7.4.1, required by druthers@4.0.0",
+    "detail": ""
+  }
+}
+[09:48:51.473] [DEBUG] No installations found for typescript
+[09:48:51.473] [DEBUG] Using cached package.json for /Users/k.brenneman/src/druthers/package.json...
+[09:48:51.474] [DEBUG] Using cached package.json for /Users/k.brenneman/src/druthers/package.json...
+[09:48:51.474] [DEBUG] Using cached installed version for typescript...
+[09:48:51.474] [DEBUG] Using cached package.json for /Users/k.brenneman/src/druthers/package.json...
+[09:48:51.474] [WARN] Storybook found TypeScript 7.0.2 as the `typescript` package. TypeScript 7 does not include the compiler API that Storybook uses to read your component types for Controls and the Docs args table.
+
+If package.json has no `typescript` entry, your package manager installed TypeScript 7 for Storybook's peer dependency. Add `typescript@^6` to the devDependencies in package.json.
+
+If your project uses TypeScript 7, install TypeScript 7 and TypeScript 6 side by side. In package.json, replace the `typescript` entry in devDependencies with these two entries:
+
+  "@typescript/native": "npm:typescript@^7.0.2",
+  "typescript": "npm:@typescript/typescript6@^6.0.2"
+
+`tsc` stays on TypeScript 7, and the `typescript` package is TypeScript 6. Both entries are necessary.
+
+Then install dependencies and restart Storybook.
+
+Until then, Storybook falls back to the deprecated builder docgen with `react-docgen`, which will be removed in Storybook 12.
+
+More info: https://storybook.js.org/docs/configure/integration/typescript?ref=error#typescript-7
+
+[09:48:51.477] [INFO] base-generator-task-start: Generating Storybook configuration
+[09:48:51.477] [DEBUG] Using cached package.json for /Users/k.brenneman/src/druthers/package.json...
+[09:48:51.478] [DEBUG] Using cached package.json for /Users/k.brenneman/src/druthers/package.json...
+[09:48:51.478] [DEBUG] Using cached package.json for /Users/k.brenneman/src/druthers/package.json...
+[09:48:51.478] [INFO] base-generator-task: - Configuring ESLint plugin
+[09:48:51.478] [DEBUG] No ESLint config file found, configuring in package.json instead
+[09:48:51.478] [DEBUG] Using cached package.json for /Users/k.brenneman/src/druthers/package.json...
+[09:48:51.478] [DEBUG] Using cached package.json for /Users/k.brenneman/src/druthers/package.json...
+[09:48:51.531] [DEBUG] Using cached version for storybook...
+[09:48:51.531] [DEBUG] Getting CLI versions from NPM for @storybook/react-webpack5...
+[09:48:51.531] [DEBUG] Executing command: npm info @storybook/react-webpack5 version
+[09:48:51.532] [DEBUG] Getting CLI versions from NPM for eslint-plugin-storybook...
+[09:48:51.532] [DEBUG] Executing command: npm info eslint-plugin-storybook version
+[09:48:56.919] [INFO] base-generator-task: - Configuring main.ts
+[09:48:56.919] [INFO] base-generator-task: - Configuring preview.ts
+[09:48:56.919] [INFO] base-generator-task: - Adding Storybook command to package.json
+[09:48:56.920] [DEBUG] Getting package.json info for /Users/k.brenneman/src/druthers/package.json...
+[09:48:56.920] [DEBUG] Using cached package.json for /Users/k.brenneman/src/druthers/package.json...
+[09:48:56.920] [DEBUG] Using cached package.json for /Users/k.brenneman/src/druthers/package.json...
+[09:48:56.920] [INFO] base-generator-task: - Copying framework templates
+[09:48:56.929] [DEBUG] Executing command: npm config get registry --workspaces=false --include-workspace-root
+[09:48:57.408] [INFO] base-generator-task-success: Storybook configuration generated
+[09:48:57.409] [INFO] adding-dependencies-task-start: Adding dependencies to package.json
+[09:48:57.409] [INFO] adding-dependencies-task: Adding devDependencies:
+- react-docgen@^8.0.2
+- storybook@11.0.2
+- @storybook/react-webpack5@11.0.2
+- @storybook/addon-webpack5-compiler-swc
+- eslint-plugin-storybook@11.0.2
+[09:48:57.409] [DEBUG] Using cached package.json for /Users/k.brenneman/src/druthers/package.json...
+[09:48:57.409] [DEBUG] Using cached package.json for /Users/k.brenneman/src/druthers/package.json...
+[09:48:57.409] [INFO] adding-dependencies-task-success: Dependencies added to package.json
+[09:48:57.409] [INFO] Installing dependencies...
+[09:48:57.409] [INFO] install-dependencies-spinner-start: Installing dependencies...
+[09:48:57.410] [DEBUG] Using cached package.json for /Users/k.brenneman/src/druthers/package.json...
+[09:48:57.410] [DEBUG] Executing command: npm install
+[09:49:11.967] [ERROR] Installation of dependencies failed! {"error":"SB_CLI_INIT_0011 (PackageInstallDependencyConflictError): Dependency installation failed because of a version conflict.\n\nCommand failed with exit code 1: npm install\nnpm warn Unknown env config \"min-release-age\". This will stop working in the next major version of npm.\nnpm warn Unknown user config \"min-release-age\". This will stop working in the next major version of npm.\nnpm error code ERESOLVE\nnpm error ERESOLVE unable to resolve dependency tree\nnpm error\nnpm error While resolving: druthers@4.0.0\nnpm error Found: @babel/core@8.1.5\nnpm error node_modules/@babel/core\nnpm error   dev @babel/core@\"^8.1.4\" from the root project\nnpm error\nnpm error Could not resolve dependency:\nnpm error peer @babel/core@\"^7.1.0\" from babel-plugin-named-asset-import@0.3.8\nnpm error node_modules/babel-plugin-named-asset-import\nnpm error   dev babel-plugin-named-asset-import@\"^0.3.8\" from the root project\nnpm error\nnpm error Fix the upstream dependency conflict, or retry\nnpm error this command with --force or --legacy-peer-deps\nnpm error to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /Users/k.brenneman/.npm/_logs/2026-12-07T16_48_57_474Z-eresolve-report.txt\nnpm error A complete log of this run can be found in: /Users/k.brenneman/.npm/_logs/2026-12-07T16_48_57_474Z-debug-0.log\nCommand failed with exit code 1: npm install\n\nnpm warn Unknown env config \"min-release-age\". This will stop working in the next major version of npm.\nnpm warn Unknown user config \"min-release-age\". This will stop working in the next major version of npm.\nnpm error code ERESOLVE\nnpm error ERESOLVE unable to resolve dependency tree\nnpm error\nnpm error While resolving: druthers@4.0.0\nnpm error Found: @babel/core@8.1.5\nnpm error node_modules/@babel/core\nnpm error   dev @babel/core@\"^8.1.4\" from the root project\nnpm error\nnpm error Could not resolve dependency:\nnpm error peer @babel/core@\"^7.1.0\" from babel-plugin-named-asset-import@0.3.8\nnpm error node_modules/babel-plugin-named-asset-import\nnpm error   dev babel-plugin-named-asset-import@\"^0.3.8\" from the root project\nnpm error\nnpm error Fix the upstream dependency conflict, or retry\nnpm error this command with --force or --legacy-peer-deps\nnpm error to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /Users/k.brenneman/.npm/_logs/2026-12-07T16_48_57_474Z-eresolve-report.txt\nnpm error A complete log of this run can be found in: /Users/k.brenneman/.npm/_logs/2026-12-07T16_48_57_474Z-debug-0.log\n    at categorizeExecaError (file:///Users/k.brenneman/.npm/_npx/0f02c1f637d15309/node_modules/storybook/dist/_node-chunks/chunk-NDKHALHD.js:8879:373)\n    at categorize (file:///Users/k.brenneman/.npm/_npx/0f02c1f637d15309/node_modules/storybook/dist/_node-chunks/chunk-NDKHALHD.js:8889:31)\n    at file:///Users/k.brenneman/.npm/_npx/0f02c1f637d15309/node_modules/storybook/dist/_node-chunks/chunk-NDKHALHD.js:8892:61"}
+[09:49:11.967] [ERROR] install-dependencies-spinner-error: Installation of dependencies failed!
+[09:49:11.967] [ERROR] npm error   dev @babel/core@"^8.1.4" from the root project
+npm error
+npm error Could not resolve dependency:
+npm error peer @babel/core@"^7.1.0" from babel-plugin-named-asset-import@0.3.8
+npm error node_modules/babel-plugin-named-asset-import
+npm error   dev babel-plugin-named-asset-import@"^0.3.8" from the root project
+npm error
+npm error Fix the upstream dependency conflict, or retry
+npm error this command with --force or --legacy-peer-deps
+npm error to accept an incorrect (and potentially broken) dependency resolution.
+npm error
+npm error
+npm error For a full report see:
+npm error /Users/k.brenneman/.npm/_logs/2026-12-07T16_48_57_474Z-eresolve-report.txt
+npm error A complete log of this run can be found in: /Users/k.brenneman/.npm/_logs/2026-12-07T16_48_57_474Z-debug-0.log
