@@ -1,6 +1,6 @@
 import React, { forwardRef, useRef, useState } from "react";
 import { storiesOf } from "@storybook/react";
-import { action } from "@storybook/addon-actions";
+import { action } from "storybook/actions";
 import Druthers from "./Druthers";
 
 let options = [

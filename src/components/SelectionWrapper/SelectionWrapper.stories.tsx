@@ -1,6 +1,6 @@
 import React from "react";
 import { storiesOf } from "@storybook/react";
-import { action } from "@storybook/addon-actions";
+import { action } from "storybook/actions";
 import { mockStyles } from "../../mocks";
 import props from "../../utils/defaultProps";
 import { SelectionWrapper } from "../SelectionWrapper/styled";
