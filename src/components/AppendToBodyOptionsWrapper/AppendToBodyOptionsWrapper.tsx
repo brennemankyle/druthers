@@ -40,7 +40,7 @@ const StyledAppendToBodyOptionsWrapper = forwardRef(
 
 export interface Props {
   className: string;
-  children: ReactElement;
+  children: ReactElement<{ itemList: Item[] }>;
   parentRef: null;
   filteredOptions: Item[];
   updateOn: string[];

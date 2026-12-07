@@ -1,6 +1,5 @@
 import React, { forwardRef, useRef, useState } from "react";
-import { storiesOf } from "@storybook/react";
-import { action } from "@storybook/addon-actions";
+import { action } from "storybook/actions";
 import Druthers from "./Druthers";
 
 let options = [
@@ -222,355 +221,362 @@ const FocusButton = () => {
   );
 };
 
-const info = {
-  propTables: [Druthers],
-  propTablesExclude: [StoryDruthers],
-};
-
 let selection = [];
 
-storiesOf("Druthers", module)
-  .add(
-    "Single",
-    () => (
+export default {
+  title: "Druthers",
+  component: Druthers,
+};
+
+export const Single = {
+  render: () => (
+    <StoryDruthers
+      name="Single"
+      className="single"
+      selection={selection}
+      options={options}
+      checkRadioMaxCount={0}
+    />
+  ),
+};
+
+export const Multiple = {
+  render: () => (
+    <StoryDruthers
+      name="Multiple"
+      selection={selection}
+      options={options}
+      multiple
+      checkRadioMaxCount={0}
+    />
+  ),
+};
+
+export const CreateSingle = {
+  render: () => (
+    <StoryDruthers
+      name="SingleCreate"
+      selection={selection}
+      options={options}
+      creatable
+    />
+  ),
+};
+
+export const CreateMultiple = {
+  render: () => (
+    <StoryDruthers
+      name="MultipleCreate"
+      selection={selection}
+      options={options}
+      creatable
+      multiple
+    />
+  ),
+};
+
+export const OptionGroups = {
+  render: () => (
+    <StoryDruthers
+      name="OptionGroups"
+      selection={selection}
+      options={optionGroupOptions}
+    />
+  ),
+};
+
+export const TruncateOptions = {
+  render: () => (
+    <StoryDruthers
+      name="TruncateOptions"
+      selection={selection}
+      options={optionGroupOptions}
+      truncateOptions={5}
+    />
+  ),
+};
+
+export const Scroll = {
+  render: () => (
+    <StoryDruthers
+      name="Scroll"
+      className="Scroll"
+      selection={selection}
+      options={manyOptions}
+      checkRadioMaxCount={0}
+    />
+  ),
+};
+
+export const SelectableOptionGroups = {
+  render: () => (
+    <StoryDruthers
+      name="SelectableOptionGroups"
+      selection={selection}
+      options={selectableOptionGroupOptions}
+      multiple
+    />
+  ),
+};
+
+export const InfiniteNestedOptionGroups = {
+  render: () => (
+    <StoryDruthers
+      name="InfiniteOptionGroupOptions"
+      selection={selection}
+      options={infiniteOptionGroupOptions}
+      multiple
+    />
+  ),
+};
+
+export const ReactElementCustomDisplay = {
+  render: () => (
+    <StoryDruthers
+      name="ReactElementLabels"
+      selection={selection}
+      options={displayElementOptions}
+      checkRadioMaxCount={0}
+      optionsAlwaysOpen
+      overlayOptions={false}
+    />
+  ),
+};
+
+export const AlwaysOpenInPlaceOptions = {
+  render: () => (
+    <StoryDruthers
+      name="AlwaysOpenInPlaceOptions"
+      className="always-open-options"
+      selection={selection}
+      options={optionGroupOptions}
+      checkRadioMaxCount={0}
+      optionsAlwaysOpen={true}
+      overlayOptions={false}
+    />
+  ),
+};
+
+export const AppendToBody = {
+  name: "Append to body",
+  render: () => (
+    <>
       <StoryDruthers
-        name="Single"
-        className="single"
-        selection={selection}
-        options={options}
-        checkRadioMaxCount={0}
-      />
-    ),
-    { info }
-  )
-  .add(
-    "Multiple",
-    () => (
-      <StoryDruthers
-        name="Multiple"
-        selection={selection}
-        options={options}
-        multiple
-        checkRadioMaxCount={0}
-      />
-    ),
-    { info }
-  )
-  .add(
-    "Create Single",
-    () => (
-      <StoryDruthers
-        name="SingleCreate"
+        name="AppendToBody"
         selection={selection}
         options={options}
         creatable
-      />
-    ),
-    { info }
-  )
-  .add(
-    "Create Multiple",
-    () => (
-      <StoryDruthers
-        name="MultipleCreate"
-        selection={selection}
-        options={options}
-        creatable
         multiple
+        appendToBody
       />
-    ),
-    { info }
-  )
-  .add(
-    "Option Groups",
-    () => (
-      <StoryDruthers
-        name="OptionGroups"
-        selection={selection}
-        options={optionGroupOptions}
-      />
-    ),
-    { info }
-  )
-  .add(
-    "Truncate Options",
-    () => (
-      <StoryDruthers
-        name="TruncateOptions"
-        selection={selection}
-        options={optionGroupOptions}
-        truncateOptions={5}
-      />
-    ),
-    { info }
-  )
-  .add(
-    "Scroll",
-    () => (
-      <StoryDruthers
-        name="Scroll"
-        className="Scroll"
-        selection={selection}
-        options={manyOptions}
-        checkRadioMaxCount={0}
-      />
-    ),
-    { info }
-  )
-  .add(
-    "Selectable Option Groups",
-    () => (
-      <StoryDruthers
-        name="SelectableOptionGroups"
-        selection={selection}
-        options={selectableOptionGroupOptions}
-        multiple
-      />
-    ),
-    { info }
-  )
-  .add(
-    "Infinite Nested Option Groups",
-    () => (
-      <StoryDruthers
-        name="InfiniteOptionGroupOptions"
-        selection={selection}
-        options={infiniteOptionGroupOptions}
-        multiple
-      />
-    ),
-    { info }
-  )
-  .add(
-    "React Element Custom Display",
-    () => (
-      <StoryDruthers
-        name="ReactElementLabels"
-        selection={selection}
-        options={displayElementOptions}
-        checkRadioMaxCount={0}
-        optionsAlwaysOpen
-        overlayOptions={false}
-      />
-    ),
-    { info }
-  )
-  .add(
-    "Always Open In Place Options",
-    () => (
-      <StoryDruthers
-        name="AlwaysOpenInPlaceOptions"
-        className="always-open-options"
-        selection={selection}
-        options={optionGroupOptions}
-        checkRadioMaxCount={0}
-        optionsAlwaysOpen={true}
-        overlayOptions={false}
-      />
-    ),
-    { info }
-  )
-  .add(
-    "Append to body",
-    () => (
-      <>
-        <StoryDruthers
-          name="AppendToBody"
-          selection={selection}
-          options={options}
-          creatable
-          multiple
-          appendToBody
-        />
-        <div>
-          this is extra stuff to make sure the append to body works and goes
-          over this element
-        </div>
-      </>
-    ),
-    { info }
-  )
-  .add("Focus Select", () => <FocusButton />, { info })
-  .add(
-    "Right to left",
-    () => (
-      <StoryDruthers
-        name="RightToLeft"
-        selection={selection}
-        options={options}
-        rightToLeft
-        checkRadioMaxCount={0}
-      />
-    ),
-    { info }
-  )
-  .add(
-    "Radios",
-    () => (
-      <StoryDruthers
-        name="Radios"
-        selection={selection}
-        options={checkRadioOptions}
-      />
-    ),
-    {
-      info,
-      notes:
-        "Resize window to see it change from Radios to Select if it runs out of space on one line",
-    }
-  )
-  .add(
-    "Checkboxes",
-    () => (
-      <StoryDruthers
-        name="Checkboxes"
-        selection={selection}
-        options={checkRadioOptions}
-        multiple
-      />
-    ),
-    {
-      info,
-      notes:
-        "Resize window to see it change from Checkboxes to Select if it runs out of space on one line",
-    }
-  )
-  .add(
-    "Switch",
-    () => (
-      <StoryDruthers
-        name="Switch"
-        selection={selection}
-        options={switchOptions}
-      />
-    ),
-    {
-      info,
-      notes:
-        "Resize window to see it change from Switch to Select if it runs out of space on one line",
-    }
-  )
-  .add(
-    "True/False Switch",
-    () => (
-      <StoryDruthers
-        name="trueSwitch"
-        selection={selection}
-        options={trueSwitchOptions}
-      />
-    ),
-    {
-      info,
-      notes:
-        "Resize window to see it change from Switch to Select if it runs out of space on one line",
-    }
-  )
-  .add(
-    "Single No Options",
-    () => (
-      <StoryDruthers name="SingleNoOptions" selection={selection} creatable />
-    ),
-    { info }
-  )
-  .add(
-    "Multiple No Options",
-    () => (
-      <StoryDruthers
-        name="MultipleNoOptions"
-        selection={selection}
-        creatable
-        multiple
-      />
-    ),
-    { info }
-  )
-  .add(
-    "Single Disabled",
-    () => (
-      <StoryDruthers
-        name="SingleDisabled"
-        selection={["1"]}
-        options={options}
-        disabled
-        checkRadioMaxCount={0}
-      />
-    ),
-    { info }
-  )
-  .add(
-    "Multiple Disabled",
-    () => (
-      <StoryDruthers
-        name="MultipleDisabled"
-        selection={["2", "3"]}
-        options={options}
-        multiple
-        disabled
-        checkRadioMaxCount={0}
-      />
-    ),
-    { info }
-  )
-  .add(
-    "Radios Disabled",
-    () => (
-      <StoryDruthers
-        name="RadiosDisabled"
-        selection={["1"]}
-        options={checkRadioOptions}
-        disabled
-      />
-    ),
-    {
-      info,
-      notes:
-        "Resize window to see it change from Radios to Select if it runs out of space on one line",
-    }
-  )
-  .add(
-    "Checkboxes Disabled",
-    () => (
-      <StoryDruthers
-        name="CheckboxesDisabled"
-        selection={["1", "2"]}
-        options={checkRadioOptions}
-        multiple
-        disabled
-      />
-    ),
-    {
-      info,
-      notes:
-        "Resize window to see it change from Switch to Select if it runs out of space on one line",
-    }
-  )
-  .add(
-    "Switch Disabled",
-    () => (
-      <StoryDruthers
-        name="SwitchDisabled"
-        selection={["true"]}
-        options={switchOptions}
-        disabled
-      />
-    ),
-    {
-      info,
-      notes:
-        "Resize window to see it change from Switch to Select if it runs out of space on one line",
-    }
-  )
-  .add(
-    "No Duplicates",
-    () => (
-      <StoryDruthers
-        name="NoDuplicates"
-        selection={selection}
-        options={duplicateOptions}
-        creatable
-        multiple
-        allowDuplicates={false}
-      />
-    ),
-    { info }
-  );
+      <div>
+        this is extra stuff to make sure the append to body works and goes
+        over this element
+      </div>
+    </>
+  ),
+};
+
+export const FocusSelect = {
+  render: () => <FocusButton />,
+};
+
+export const RightToLeft = {
+  name: "Right to left",
+  render: () => (
+    <StoryDruthers
+      name="RightToLeft"
+      selection={selection}
+      options={options}
+      rightToLeft
+      checkRadioMaxCount={0}
+    />
+  ),
+};
+
+export const Radios = {
+  render: () => (
+    <StoryDruthers
+      name="Radios"
+      selection={selection}
+      options={checkRadioOptions}
+    />
+  ),
+  parameters: {
+    docs: {
+      description: {
+        story:
+          "Resize window to see it change from Radios to Select if it runs out of space on one line",
+      },
+    },
+  },
+};
+
+export const Checkboxes = {
+  render: () => (
+    <StoryDruthers
+      name="Checkboxes"
+      selection={selection}
+      options={checkRadioOptions}
+      multiple
+    />
+  ),
+  parameters: {
+    docs: {
+      description: {
+        story:
+          "Resize window to see it change from Checkboxes to Select if it runs out of space on one line",
+      },
+    },
+  },
+};
+
+export const Switch = {
+  render: () => (
+    <StoryDruthers
+      name="Switch"
+      selection={selection}
+      options={switchOptions}
+    />
+  ),
+  parameters: {
+    docs: {
+      description: {
+        story:
+          "Resize window to see it change from Switch to Select if it runs out of space on one line",
+      },
+    },
+  },
+};
+
+export const TrueFalseSwitch = {
+  name: "True/False Switch",
+  render: () => (
+    <StoryDruthers
+      name="trueSwitch"
+      selection={selection}
+      options={trueSwitchOptions}
+    />
+  ),
+  parameters: {
+    docs: {
+      description: {
+        story:
+          "Resize window to see it change from Switch to Select if it runs out of space on one line",
+      },
+    },
+  },
+};
+
+export const SingleNoOptions = {
+  render: () => (
+    <StoryDruthers name="SingleNoOptions" selection={selection} creatable />
+  ),
+};
+
+export const MultipleNoOptions = {
+  render: () => (
+    <StoryDruthers
+      name="MultipleNoOptions"
+      selection={selection}
+      creatable
+      multiple
+    />
+  ),
+};
+
+export const SingleDisabled = {
+  render: () => (
+    <StoryDruthers
+      name="SingleDisabled"
+      selection={["1"]}
+      options={options}
+      disabled
+      checkRadioMaxCount={0}
+    />
+  ),
+};
+
+export const MultipleDisabled = {
+  render: () => (
+    <StoryDruthers
+      name="MultipleDisabled"
+      selection={["2", "3"]}
+      options={options}
+      multiple
+      disabled
+      checkRadioMaxCount={0}
+    />
+  ),
+};
+
+export const RadiosDisabled = {
+  render: () => (
+    <StoryDruthers
+      name="RadiosDisabled"
+      selection={["1"]}
+      options={checkRadioOptions}
+      disabled
+    />
+  ),
+  parameters: {
+    docs: {
+      description: {
+        story:
+          "Resize window to see it change from Radios to Select if it runs out of space on one line",
+      },
+    },
+  },
+};
+
+export const CheckboxesDisabled = {
+  render: () => (
+    <StoryDruthers
+      name="CheckboxesDisabled"
+      selection={["1", "2"]}
+      options={checkRadioOptions}
+      multiple
+      disabled
+    />
+  ),
+  parameters: {
+    docs: {
+      description: {
+        story:
+          "Resize window to see it change from Switch to Select if it runs out of space on one line",
+      },
+    },
+  },
+};
+
+export const SwitchDisabled = {
+  render: () => (
+    <StoryDruthers
+      name="SwitchDisabled"
+      selection={["true"]}
+      options={switchOptions}
+      disabled
+    />
+  ),
+  parameters: {
+    docs: {
+      description: {
+        story:
+          "Resize window to see it change from Switch to Select if it runs out of space on one line",
+      },
+    },
+  },
+};
+
+export const NoDuplicates = {
+  render: () => (
+    <StoryDruthers
+      name="NoDuplicates"
+      selection={selection}
+      options={duplicateOptions}
+      creatable
+      multiple
+      allowDuplicates={false}
+    />
+  ),
+};

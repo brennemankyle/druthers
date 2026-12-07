@@ -71,8 +71,9 @@ export interface InternalStyles {
 
 export type Styles = InputStyles & InternalStyles;
 
-export interface Item
-  extends Required<Omit<StringifyRawItem, "options" | "displayElement">> {
+export interface Item extends Required<
+  Omit<StringifyRawItem, "options" | "displayElement">
+> {
   displayElement?: ReactElement;
   group: string;
   childGroup?: string;
@@ -111,7 +112,7 @@ export interface RawSelectPropsWithoutStyles {
   onBlur?: FocusEventHandler<HTMLInputElement>;
   onFocus?: FocusEventHandler<HTMLInputElement>;
   name?: string;
-  className: string;
+  className?: string;
   selection?: RawSelection;
   options: RawItem[];
   placeholder?: string;
@@ -165,8 +166,9 @@ export interface RawSelectPropsWithoutStyles {
   svg_Expand?: AnyReactComponent;
 }
 
-export interface MassagedSelectPropsWithoutStyles
-  extends Required<Omit<RawSelectPropsWithoutStyles, "options" | "selection">> {
+export interface MassagedSelectPropsWithoutStyles extends Required<
+  Omit<RawSelectPropsWithoutStyles, "options" | "selection">
+> {
   selection: Item[];
   options: Item[];
   hasSelection: boolean;

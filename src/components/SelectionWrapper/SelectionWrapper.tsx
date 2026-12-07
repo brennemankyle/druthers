@@ -12,7 +12,11 @@ import { MassagedSelectProps } from "../../utils/SelectTypes";
 export interface Props {
   className?: string;
   areOptionsOpen: boolean;
-  Search: ReactElement;
+  Search: ReactElement<
+    Pick<MassagedSelectProps, "onFocus" | "onBlur"> & {
+      ref: RefObject<HTMLInputElement>;
+    }
+  >;
   SelectionList: ReactElement;
 }
 
