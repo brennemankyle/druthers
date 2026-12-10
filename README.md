@@ -297,4 +297,5 @@ class SomeComponent extends React.Component {
 - Make code updates
 - Increment the version in the package.json
 - Run the typescript build `npm run tsc-build` to make sure it builds without error
+- Login to npm `npm login`
 - publish the npm package update `npm publish`
