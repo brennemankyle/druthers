@@ -7,5 +7,6 @@ export default defineMain({
   "addons": [
     "@storybook/addon-webpack5-compiler-swc"
   ],
-  "framework": "@storybook/react-webpack5"
+  "framework": "@storybook/react-webpack5",
+  "staticDirs": ["../public"]
 });
