@@ -620,13 +620,13 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">2/3 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">3/3 infos</a><span class="filter-pill ok" aria-disabled="true">31 stories ok</span></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">3/3 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">3/3 infos</a><span class="filter-pill ok" aria-disabled="true">31 stories ok</span></div>
   </div>
 </header>
 <main>
   <div class="wrap">
     <div class="note info" style="margin-bottom: 16px;">
-            <strong>Tip:</strong> You are using <code>react-docgen</code> (the default). Generation took <strong>0.1s</strong>. For higher quality prop types, consider switching to <code>react-docgen-typescript</code> in your <code>main.ts</code>:
+            <strong>Tip:</strong> You are using <code>react-docgen</code> (the default). Generation took <strong>0.0s</strong>. For higher quality prop types, consider switching to <code>react-docgen-typescript</code> in your <code>main.ts</code>:
             <pre><code>typescript: {
   reactDocgen: 'react-docgen-typescript',
 }</code></pre>
@@ -678,100 +678,20 @@
           
     <div class="note err">
       <div class="note-title">API error</div>
-      <div class="note-body"><pre><code>File: src/components/SelectionWrapper/styled.tsx
-Error:
-No suitable component definition found.
-You can debug your component file in this playground: https://react-docgen.dev/playground
-Code:
-import React from &quot;react&quot;;
-import styled from &quot;@emotion/styled&quot;;
-import RawSelectionWrapper from &quot;./SelectionWrapper&quot;;
+      <div class="note-body"><pre><code>Storybook found TypeScript 7.0.2 as the `typescript` package. TypeScript 7 does not include the compiler API that Storybook uses to read your component types for Controls and the Docs args table.
 
-const SelectionWrapper = styled(RawSelectionWrapper)(
-  (props) =&gt; `
-  border-color: ${props.styles_colors_secondary};
-  border-width: ${props.styles_borderWidth};
-  border-style: ${props.styles_borderStyle};
-  border-radius: ${props.styles_borderRadius};
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding-top: ${props.styles_paddingTop};
-  padding-bottom: ${props.styles_paddingBottom};
-  padding-right: ${props.styles_paddingRight};
-  padding-left: ${props.styles_paddingLeft};
-  &amp; &gt; div:first-of-type {
-    flex-grow: 1;
-    flex-shrink: 1;
-  }
-  &amp; &gt; * {
-    flex-shrink: 0;
-  }
+If package.json has no `typescript` entry, your package manager installed TypeScript 7 for Storybook&#39;s peer dependency. Add `typescript@^6` to the devDependencies in package.json.
 
-  svg.expand {
-    fill: ${props.styles_colors_primary};
-  }
+If your project uses TypeScript 7, install TypeScript 7 and TypeScript 6 side by side. In package.json, replace the `typescript` entry in devDependencies with these two entries:
 
-  ${
-    !props.styles_disabled
-      ? `&amp;:hover {
-          border-color: ${props.styles_colors_primary};
-        }`
-      : ``
-  }
+  &quot;@typescript/native&quot;: &quot;npm:typescript@^7.0.2&quot;,
+  &quot;typescript&quot;: &quot;npm:@typescript/typescript6@^6.0.2&quot;
 
-  ${
-    props.areOptionsOpen
-      ? `svg.expand {
-          transform: scaleY(-1);
-        }
-        border-color: ${props.styles_colors_primary};`
-      : ``
-  }
+`tsc` stays on TypeScript 7, and the `typescript` package is TypeScript 6. Both entries are necessary.
 
-  ${
-    props.styles_hasOptions &amp;&amp; !props.styles_optionsAlwaysOpen
-      ? `.divider {
-          width: 1px;
-          align-self: stretch;
-          background-color: ${props.styles_colors_secondary};
-          margin-top: calc(.2em - ${props.styles_paddingTop});
-          margin-bottom: calc(.2em - ${props.styles_paddingBottom});
-          margin-left: .4em;
-          margin-right: .4em;
-        }
+Then install dependencies and restart Storybook.
 
-        svg.expand {
-          width: ${props.styles_icon_width};
-          height: ${props.styles_icon_width};
-          margin-top: -1px;
-          ${
-            !props.styles_disabled
-              ? `&amp;:hover {
-                  opacity: 0.5;
-                }`
-              : ``
-          }
-        }`
-      : `.divider {
-        display: none;
-      }
-
-      .expand {
-        display: none;
-      }`
-  }
-
-  background-color: ${
-    props.styles_disabled
-      ? props.styles_colors_disabled
-      : props.styles_colors_background
-  };
-  ${props.styles_disabled ? `cursor: not-allowed;` : ``}
-`
-);
-
-export { SelectionWrapper };
+More info: https://storybook.js.org/docs/configure/integration/typescript?ref=error#typescript-7
 </code></pre></div>
     </div>
         </div>
@@ -878,7 +798,7 @@ export { SelectionWrapper };
 <article
   id="druthers"
   class="card 
-  no-error
+  has-error
   has-info
   no-story-error
   no-story-warning
@@ -888,9 +808,9 @@ export { SelectionWrapper };
   aria-label="Druthers">
   <div class="head">
     <div class="title">
-      <h2><span class="status-dot dot-ok"></span> Druthers</h2>
+      <h2><span class="status-dot dot-err"></span> Druthers</h2>
       <div class="badges">
-        <label for="c-1-druthers-props" class="badge ok as-toggle">53 prop types</label>
+        <label for="c-1-druthers-err" class="badge err as-toggle">API error</label>
         <label for="c-1-druthers-info" class="badge info as-toggle">1 info</label>
         <label for="c-1-druthers-stories" class="badge ok as-toggle">26 stories</label>
         
@@ -904,15 +824,36 @@ export { SelectionWrapper };
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  
+  <input id="c-1-druthers-err" class="tg tg-err" type="checkbox" hidden />
   <input id="c-1-druthers-info" class="tg tg-info" type="checkbox" hidden />
   <input id="c-1-druthers-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-1-druthers-props" class="tg tg-props" type="checkbox" hidden />
+  
 
   <div class="panels">
     
+        <div class="panel panel-err">
+          
+    <div class="note err">
+      <div class="note-title">API error</div>
+      <div class="note-body"><pre><code>Storybook found TypeScript 7.0.2 as the `typescript` package. TypeScript 7 does not include the compiler API that Storybook uses to read your component types for Controls and the Docs args table.
+
+If package.json has no `typescript` entry, your package manager installed TypeScript 7 for Storybook&#39;s peer dependency. Add `typescript@^6` to the devDependencies in package.json.
+
+If your project uses TypeScript 7, install TypeScript 7 and TypeScript 6 side by side. In package.json, replace the `typescript` entry in devDependencies with these two entries:
+
+  &quot;@typescript/native&quot;: &quot;npm:typescript@^7.0.2&quot;,
+  &quot;typescript&quot;: &quot;npm:@typescript/typescript6@^6.0.2&quot;
+
+`tsc` stays on TypeScript 7, and the `typescript` package is TypeScript 6. Both entries are necessary.
+
+Then install dependencies and restart Storybook.
+
+More info: https://storybook.js.org/docs/configure/integration/typescript?ref=error#typescript-7
+</code></pre></div>
+    </div>
+        </div>
     
         <div class="panel panel-info">
           
@@ -922,156 +863,6 @@ export { SelectionWrapper };
     </div>
         </div>
     
-        <div class="panel panel-props">
-          <div class="note ok">
-            <div class="row">
-              <span class="ex-name">Prop types <small>(react-docgen)</small></span>
-              <span class="badge ok">53 prop types</span>
-            </div>
-            <pre><code>Component: src/components/Druthers/Druthers.tsx::default</code></pre>
-            <pre><code>Props:</code></pre>
-            <pre><code>allowDuplicates?: boolean
-
-alwaysReturnArray?: boolean
-
-appendToBody?: boolean
-
-checkRadioMaxCount?: number
-
-className?: string
-
-component_AppendToBodyOptionsWrapper?: | StyledComponent&lt;any&gt;
-| FunctionComponent&lt;any&gt;
-| ForwardRefExoticComponent&lt;any&gt;
-
-component_HtmlFieldData?: | StyledComponent&lt;any&gt;
-| FunctionComponent&lt;any&gt;
-| ForwardRefExoticComponent&lt;any&gt;
-
-component_InPlaceOptionsWrapper?: | StyledComponent&lt;any&gt;
-| FunctionComponent&lt;any&gt;
-| ForwardRefExoticComponent&lt;any&gt;
-
-component_Option?: | StyledComponent&lt;any&gt;
-| FunctionComponent&lt;any&gt;
-| ForwardRefExoticComponent&lt;any&gt;
-
-component_OptionList?: | StyledComponent&lt;any&gt;
-| FunctionComponent&lt;any&gt;
-| ForwardRefExoticComponent&lt;any&gt;
-
-component_OverlayOptionsWrapper?: | StyledComponent&lt;any&gt;
-| FunctionComponent&lt;any&gt;
-| ForwardRefExoticComponent&lt;any&gt;
-
-component_Search?: | StyledComponent&lt;any&gt;
-| FunctionComponent&lt;any&gt;
-| ForwardRefExoticComponent&lt;any&gt;
-
-component_Selection?: | StyledComponent&lt;any&gt;
-| FunctionComponent&lt;any&gt;
-| ForwardRefExoticComponent&lt;any&gt;
-
-component_SelectionList?: | StyledComponent&lt;any&gt;
-| FunctionComponent&lt;any&gt;
-| ForwardRefExoticComponent&lt;any&gt;
-
-component_SelectionWrapper?: | StyledComponent&lt;any&gt;
-| FunctionComponent&lt;any&gt;
-| ForwardRefExoticComponent&lt;any&gt;
-
-component_StyledAppendToBodyOptionsWrapper?: | StyledComponent&lt;any&gt;
-| FunctionComponent&lt;any&gt;
-| ForwardRefExoticComponent&lt;any&gt;
-
-component_Wrapper?: | StyledComponent&lt;any&gt;
-| FunctionComponent&lt;any&gt;
-| ForwardRefExoticComponent&lt;any&gt;
-
-creatable?: boolean
-
-disabled?: boolean
-
-displayElementKey?: string | ((item: RawItem) =&gt; T | undefined)
-
-filterOptions?: filterOptions
-
-labelKey?: string | ((item: RawItem) =&gt; T | undefined)
-
-massaged?: boolean
-
-massageDataIn?: massageDataIn
-
-massageDataOut?: massageDataOut
-
-multiple?: boolean
-
-name?: string
-
-onBlur?: FocusEventHandler&lt;HTMLInputElement&gt;
-
-onChange?: ChangeEventHandler&lt;HTMLInputElement&gt;
-
-onFocus?: FocusEventHandler&lt;HTMLInputElement&gt;
-
-options: RawItem[]
-
-optionsAlwaysOpen?: boolean
-
-optionsKey?: string | ((item: RawItem) =&gt; T | undefined)
-
-overlayOptions?: boolean
-
-parseTo?: &quot;string&quot; | &quot;number&quot; | &quot;int&quot; | &quot;float&quot; | &quot;boolean&quot;
-
-placeholder?: string
-
-preventDisplayElementOptionClick?: boolean
-
-removable?: boolean
-
-rightToLeft?: boolean
-
-searchable?: boolean
-
-selectableKey?: string | ((item: RawItem) =&gt; T | undefined)
-
-selection?: | Array&lt;string | number | boolean&gt;
-| string
-| number
-| boolean
-| null
-| undefined
-
-selectReducer?: selectReducer
-
-svg_Checkmark?: | StyledComponent&lt;any&gt;
-| FunctionComponent&lt;any&gt;
-| ForwardRefExoticComponent&lt;any&gt;
-
-svg_Expand?: | StyledComponent&lt;any&gt;
-| FunctionComponent&lt;any&gt;
-| ForwardRefExoticComponent&lt;any&gt;
-
-svg_Remove?: | StyledComponent&lt;any&gt;
-| FunctionComponent&lt;any&gt;
-| ForwardRefExoticComponent&lt;any&gt;
-
-text_create?: string
-
-text_noOptions?: string
-
-text_placeholder?: string
-
-text_truncatedHide?: string
-
-text_truncatedShow?: string
-
-truncateOptions?: number | null
-
-valueKey?: string | ((item: RawItem) =&gt; T | undefined)</code></pre>
-          </div>
-        </div>
     
         <div class="panel panel-stories">
           
@@ -2571,11 +2362,11 @@ export const Demo = {
     </div>
     <div class="error-groups" role="region" aria-label="API error groups">
         <section class="group">
-          <input id="no-component-definition-found-toggle" class="group-tg" type="checkbox" hidden />
-          <label for="no-component-definition-found-toggle" class="group-header">
+          <input id="sb-core-common-0034-typescriptwithoutcompilerapierror--toggle" class="group-tg" type="checkbox" hidden />
+          <label for="sb-core-common-0034-typescriptwithoutcompilerapierror--toggle" class="group-header">
             <span class="caret">▸</span>
-            <span class="group-title">No component definition found</span>
-            <span class="group-count">1</span>
+            <span class="group-title">SB_CORE-COMMON_0034 (TypeScriptWithoutCompilerApiError)</span>
+            <span class="group-count">2</span>
           </label>
           <div class="group-cards">
 <article
@@ -2620,100 +2411,20 @@ export const Demo = {
           
     <div class="note err">
       <div class="note-title">API error</div>
-      <div class="note-body"><pre><code>File: src/components/SelectionWrapper/styled.tsx
-Error:
-No suitable component definition found.
-You can debug your component file in this playground: https://react-docgen.dev/playground
-Code:
-import React from &quot;react&quot;;
-import styled from &quot;@emotion/styled&quot;;
-import RawSelectionWrapper from &quot;./SelectionWrapper&quot;;
+      <div class="note-body"><pre><code>Storybook found TypeScript 7.0.2 as the `typescript` package. TypeScript 7 does not include the compiler API that Storybook uses to read your component types for Controls and the Docs args table.
 
-const SelectionWrapper = styled(RawSelectionWrapper)(
-  (props) =&gt; `
-  border-color: ${props.styles_colors_secondary};
-  border-width: ${props.styles_borderWidth};
-  border-style: ${props.styles_borderStyle};
-  border-radius: ${props.styles_borderRadius};
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding-top: ${props.styles_paddingTop};
-  padding-bottom: ${props.styles_paddingBottom};
-  padding-right: ${props.styles_paddingRight};
-  padding-left: ${props.styles_paddingLeft};
-  &amp; &gt; div:first-of-type {
-    flex-grow: 1;
-    flex-shrink: 1;
-  }
-  &amp; &gt; * {
-    flex-shrink: 0;
-  }
+If package.json has no `typescript` entry, your package manager installed TypeScript 7 for Storybook&#39;s peer dependency. Add `typescript@^6` to the devDependencies in package.json.
 
-  svg.expand {
-    fill: ${props.styles_colors_primary};
-  }
+If your project uses TypeScript 7, install TypeScript 7 and TypeScript 6 side by side. In package.json, replace the `typescript` entry in devDependencies with these two entries:
 
-  ${
-    !props.styles_disabled
-      ? `&amp;:hover {
-          border-color: ${props.styles_colors_primary};
-        }`
-      : ``
-  }
+  &quot;@typescript/native&quot;: &quot;npm:typescript@^7.0.2&quot;,
+  &quot;typescript&quot;: &quot;npm:@typescript/typescript6@^6.0.2&quot;
 
-  ${
-    props.areOptionsOpen
-      ? `svg.expand {
-          transform: scaleY(-1);
-        }
-        border-color: ${props.styles_colors_primary};`
-      : ``
-  }
+`tsc` stays on TypeScript 7, and the `typescript` package is TypeScript 6. Both entries are necessary.
 
-  ${
-    props.styles_hasOptions &amp;&amp; !props.styles_optionsAlwaysOpen
-      ? `.divider {
-          width: 1px;
-          align-self: stretch;
-          background-color: ${props.styles_colors_secondary};
-          margin-top: calc(.2em - ${props.styles_paddingTop});
-          margin-bottom: calc(.2em - ${props.styles_paddingBottom});
-          margin-left: .4em;
-          margin-right: .4em;
-        }
+Then install dependencies and restart Storybook.
 
-        svg.expand {
-          width: ${props.styles_icon_width};
-          height: ${props.styles_icon_width};
-          margin-top: -1px;
-          ${
-            !props.styles_disabled
-              ? `&amp;:hover {
-                  opacity: 0.5;
-                }`
-              : ``
-          }
-        }`
-      : `.divider {
-        display: none;
-      }
-
-      .expand {
-        display: none;
-      }`
-  }
-
-  background-color: ${
-    props.styles_disabled
-      ? props.styles_colors_disabled
-      : props.styles_colors_background
-  };
-  ${props.styles_disabled ? `cursor: not-allowed;` : ``}
-`
-);
-
-export { SelectionWrapper };
+More info: https://storybook.js.org/docs/configure/integration/typescript?ref=error#typescript-7
 </code></pre></div>
     </div>
         </div>
@@ -2808,6 +2519,542 @@ export { SelectionWrapper };
         {...styles}
       /&gt;
     }
+  /&gt;
+);</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  
+  class="card 
+  has-error
+  has-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="Druthers">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-err"></span> Druthers</h2>
+      <div class="badges">
+        <label for="c-error-1-druthers-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-1-druthers-info" class="badge info as-toggle">1 info</label>
+        <label for="c-error-1-druthers-stories" class="badge ok as-toggle">26 stories</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./src/components/Druthers/Druthers.stories.tsx">druthers · ./src/components/Druthers/Druthers.stories.tsx</div>
+    
+    
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  <input id="c-error-1-druthers-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-1-druthers-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-1-druthers-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  
+
+  <div class="panels">
+    
+        <div class="panel panel-err">
+          
+    <div class="note err">
+      <div class="note-title">API error</div>
+      <div class="note-body"><pre><code>Storybook found TypeScript 7.0.2 as the `typescript` package. TypeScript 7 does not include the compiler API that Storybook uses to read your component types for Controls and the Docs args table.
+
+If package.json has no `typescript` entry, your package manager installed TypeScript 7 for Storybook&#39;s peer dependency. Add `typescript@^6` to the devDependencies in package.json.
+
+If your project uses TypeScript 7, install TypeScript 7 and TypeScript 6 side by side. In package.json, replace the `typescript` entry in devDependencies with these two entries:
+
+  &quot;@typescript/native&quot;: &quot;npm:typescript@^7.0.2&quot;,
+  &quot;typescript&quot;: &quot;npm:@typescript/typescript6@^6.0.2&quot;
+
+`tsc` stays on TypeScript 7, and the `typescript` package is TypeScript 6. Both entries are necessary.
+
+Then install dependencies and restart Storybook.
+
+More info: https://storybook.js.org/docs/configure/integration/typescript?ref=error#typescript-7
+</code></pre></div>
+    </div>
+        </div>
+    
+        <div class="panel panel-info">
+          
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
+    </div>
+        </div>
+    
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { Druthers } from 'druthers';</code></pre>
+              </div>
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Single</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Single = () =&gt; (
+  &lt;StoryDruthers
+    name=&quot;Single&quot;
+    className=&quot;single&quot;
+    selection={selection}
+    options={options}
+    checkRadioMaxCount={0}
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Multiple</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Multiple = () =&gt; (
+  &lt;StoryDruthers
+    name=&quot;Multiple&quot;
+    selection={selection}
+    options={options}
+    multiple
+    checkRadioMaxCount={0}
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Create Single</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const CreateSingle = () =&gt; (
+  &lt;StoryDruthers
+    name=&quot;SingleCreate&quot;
+    selection={selection}
+    options={options}
+    creatable
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Create Multiple</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const CreateMultiple = () =&gt; (
+  &lt;StoryDruthers
+    name=&quot;MultipleCreate&quot;
+    selection={selection}
+    options={options}
+    creatable
+    multiple
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Option Groups</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const OptionGroups = () =&gt; (
+  &lt;StoryDruthers
+    name=&quot;OptionGroups&quot;
+    selection={selection}
+    options={optionGroupOptions}
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Truncate Options</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const TruncateOptions = () =&gt; (
+  &lt;StoryDruthers
+    name=&quot;TruncateOptions&quot;
+    selection={selection}
+    options={optionGroupOptions}
+    truncateOptions={5}
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Scroll</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Scroll = () =&gt; (
+  &lt;StoryDruthers
+    name=&quot;Scroll&quot;
+    className=&quot;Scroll&quot;
+    selection={selection}
+    options={manyOptions}
+    checkRadioMaxCount={0}
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Selectable Option Groups</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const SelectableOptionGroups = () =&gt; (
+  &lt;StoryDruthers
+    name=&quot;SelectableOptionGroups&quot;
+    selection={selection}
+    options={selectableOptionGroupOptions}
+    multiple
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Infinite Nested Option Groups</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const InfiniteNestedOptionGroups = () =&gt; (
+  &lt;StoryDruthers
+    name=&quot;InfiniteOptionGroupOptions&quot;
+    selection={selection}
+    options={infiniteOptionGroupOptions}
+    multiple
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">React Element Custom Display</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const ReactElementCustomDisplay = () =&gt; (
+  &lt;StoryDruthers
+    name=&quot;ReactElementLabels&quot;
+    selection={selection}
+    options={displayElementOptions}
+    checkRadioMaxCount={0}
+    optionsAlwaysOpen
+    overlayOptions={false}
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Always Open In Place Options</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const AlwaysOpenInPlaceOptions = () =&gt; (
+  &lt;StoryDruthers
+    name=&quot;AlwaysOpenInPlaceOptions&quot;
+    className=&quot;always-open-options&quot;
+    selection={selection}
+    options={optionGroupOptions}
+    checkRadioMaxCount={0}
+    optionsAlwaysOpen={true}
+    overlayOptions={false}
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Append to body</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const AppendToBody = () =&gt; (
+  &lt;&gt;
+    &lt;StoryDruthers
+      name=&quot;AppendToBody&quot;
+      selection={selection}
+      options={options}
+      creatable
+      multiple
+      appendToBody
+    /&gt;
+    &lt;div&gt;
+      this is extra stuff to make sure the append to body works and goes
+      over this element
+    &lt;/div&gt;
+  &lt;/&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Focus Select</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const FocusSelect = () =&gt; &lt;FocusButton /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Right to left</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const RightToLeft = () =&gt; (
+  &lt;StoryDruthers
+    name=&quot;RightToLeft&quot;
+    selection={selection}
+    options={options}
+    rightToLeft
+    checkRadioMaxCount={0}
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Radios</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Radios = () =&gt; (
+  &lt;StoryDruthers
+    name=&quot;Radios&quot;
+    selection={selection}
+    options={checkRadioOptions}
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Checkboxes</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Checkboxes = () =&gt; (
+  &lt;StoryDruthers
+    name=&quot;Checkboxes&quot;
+    selection={selection}
+    options={checkRadioOptions}
+    multiple
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Switch</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Switch = () =&gt; (
+  &lt;StoryDruthers
+    name=&quot;Switch&quot;
+    selection={selection}
+    options={switchOptions}
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">True/False Switch</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const TrueFalseSwitch = () =&gt; (
+  &lt;StoryDruthers
+    name=&quot;trueSwitch&quot;
+    selection={selection}
+    options={trueSwitchOptions}
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Single No Options</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const SingleNoOptions = () =&gt; (
+  &lt;StoryDruthers name=&quot;SingleNoOptions&quot; selection={selection} creatable /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Multiple No Options</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const MultipleNoOptions = () =&gt; (
+  &lt;StoryDruthers
+    name=&quot;MultipleNoOptions&quot;
+    selection={selection}
+    creatable
+    multiple
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Single Disabled</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const SingleDisabled = () =&gt; (
+  &lt;StoryDruthers
+    name=&quot;SingleDisabled&quot;
+    selection={[&quot;1&quot;]}
+    options={options}
+    disabled
+    checkRadioMaxCount={0}
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Multiple Disabled</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const MultipleDisabled = () =&gt; (
+  &lt;StoryDruthers
+    name=&quot;MultipleDisabled&quot;
+    selection={[&quot;2&quot;, &quot;3&quot;]}
+    options={options}
+    multiple
+    disabled
+    checkRadioMaxCount={0}
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Radios Disabled</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const RadiosDisabled = () =&gt; (
+  &lt;StoryDruthers
+    name=&quot;RadiosDisabled&quot;
+    selection={[&quot;1&quot;]}
+    options={checkRadioOptions}
+    disabled
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Checkboxes Disabled</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const CheckboxesDisabled = () =&gt; (
+  &lt;StoryDruthers
+    name=&quot;CheckboxesDisabled&quot;
+    selection={[&quot;1&quot;, &quot;2&quot;]}
+    options={checkRadioOptions}
+    multiple
+    disabled
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Switch Disabled</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const SwitchDisabled = () =&gt; (
+  &lt;StoryDruthers
+    name=&quot;SwitchDisabled&quot;
+    selection={[&quot;true&quot;]}
+    options={switchOptions}
+    disabled
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">No Duplicates</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const NoDuplicates = () =&gt; (
+  &lt;StoryDruthers
+    name=&quot;NoDuplicates&quot;
+    selection={selection}
+    options={duplicateOptions}
+    creatable
+    multiple
+    allowDuplicates={false}
   /&gt;
 );</code></pre>
               
