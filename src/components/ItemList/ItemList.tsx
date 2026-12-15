@@ -79,7 +79,7 @@ function ItemList({
           0,
           truncateOptions == null || showTruncated
             ? itemList.length
-            : truncateOptions
+            : truncateOptions,
         )
         .map(renderItem)}
       {hasItems && !!truncatedItemsCount && !showTruncated && (

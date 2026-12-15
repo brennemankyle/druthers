@@ -22,29 +22,30 @@ export interface Props {
 
 export type SelectionWrapperProps = Props & MassagedSelectProps;
 
-const preventBlur: MouseEventHandler<HTMLDivElement> = (e) =>
-  e.preventDefault();
-
-const preventBlurTouch: TouchEventHandler<HTMLDivElement> = (e) =>
-  e.preventDefault();
-
 const SelectionWrapper = forwardRef(function SelectionWrapper(
   props: SelectionWrapperProps,
-  ref: ForwardedRef<HTMLInputElement>
+  ref: ForwardedRef<HTMLInputElement>,
 ) {
   const _searchRef = useRef<HTMLInputElement>(null);
   const searchRef: RefObject<HTMLInputElement> =
     (ref as RefObject<HTMLInputElement>) ?? _searchRef;
 
-  let onClick: MouseEventHandler<HTMLDivElement> = (e) => {
+  // The document.activeElement changes before the onClick event fires. We need the it's value before it was changed
+  const activeElementRef = useRef<Element>(null);
+  const onMouseDown = () => {
+    activeElementRef.current = document.activeElement;
+  };
+
+  const onClick: MouseEventHandler<HTMLDivElement> = (e) => {
+    const selection = window.getSelection();
+    if (selection && selection.toString().trim() !== "") return; // Allow selection inside the search input
+
     e.preventDefault();
     if ((e.target as HTMLDivElement).classList.contains("remove")) return; // Don't open options if remove was clicked
 
-    if (!searchRef || !searchRef.current) {
-      return;
-    }
+    if (!searchRef || !searchRef.current) return;
 
-    if (document.activeElement === searchRef.current) {
+    if (activeElementRef.current === searchRef.current) {
       searchRef.current.blur(); // Close options
     } else {
       searchRef.current.focus(); // Open options
@@ -62,8 +63,7 @@ const SelectionWrapper = forwardRef(function SelectionWrapper(
     <div
       className={props.className}
       onClick={onClick}
-      onMouseDown={preventBlur}
-      onTouchStart={preventBlurTouch}
+      onMouseDown={onMouseDown}
     >
       <div>
         {props.SelectionList}
