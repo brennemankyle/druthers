@@ -255,7 +255,31 @@
                   "name": "string"
                 },
                 {
-                  "name": "unknown"
+                  "name": "signature",
+                  "type": "function",
+                  "raw": "(item: RawItem) => T | undefined",
+                  "signature": {
+                    "arguments": [
+                      {
+                        "type": {
+                          "name": "RawItem"
+                        },
+                        "name": "item"
+                      }
+                    ],
+                    "return": {
+                      "name": "union",
+                      "raw": "T | undefined",
+                      "elements": [
+                        {
+                          "name": "string"
+                        },
+                        {
+                          "name": "undefined"
+                        }
+                      ]
+                    }
+                  }
                 }
               ]
             },
@@ -271,7 +295,31 @@
                   "name": "string"
                 },
                 {
-                  "name": "unknown"
+                  "name": "signature",
+                  "type": "function",
+                  "raw": "(item: RawItem) => T | undefined",
+                  "signature": {
+                    "arguments": [
+                      {
+                        "type": {
+                          "name": "RawItem"
+                        },
+                        "name": "item"
+                      }
+                    ],
+                    "return": {
+                      "name": "union",
+                      "raw": "T | undefined",
+                      "elements": [
+                        {
+                          "name": "string"
+                        },
+                        {
+                          "name": "undefined"
+                        }
+                      ]
+                    }
+                  }
                 }
               ]
             },
@@ -287,7 +335,37 @@
                   "name": "string"
                 },
                 {
-                  "name": "unknown"
+                  "name": "signature",
+                  "type": "function",
+                  "raw": "(item: RawItem) => T | undefined",
+                  "signature": {
+                    "arguments": [
+                      {
+                        "type": {
+                          "name": "RawItem"
+                        },
+                        "name": "item"
+                      }
+                    ],
+                    "return": {
+                      "name": "union",
+                      "raw": "T | undefined",
+                      "elements": [
+                        {
+                          "name": "Array",
+                          "elements": [
+                            {
+                              "name": "RawItem"
+                            }
+                          ],
+                          "raw": "RawItem[]"
+                        },
+                        {
+                          "name": "undefined"
+                        }
+                      ]
+                    }
+                  }
                 }
               ]
             },
@@ -303,7 +381,73 @@
                   "name": "string"
                 },
                 {
-                  "name": "unknown"
+                  "name": "signature",
+                  "type": "function",
+                  "raw": "(item: RawItem) => T | undefined",
+                  "signature": {
+                    "arguments": [
+                      {
+                        "type": {
+                          "name": "RawItem"
+                        },
+                        "name": "item"
+                      }
+                    ],
+                    "return": {
+                      "name": "union",
+                      "raw": "T | undefined",
+                      "elements": [
+                        {
+                          "name": "union",
+                          "raw": "AnyReactComponent | ReactElement | Element",
+                          "elements": [
+                            {
+                              "name": "union",
+                              "raw": "| StyledComponent<any>\n| FunctionComponent<any>\n| ForwardRefExoticComponent<any>",
+                              "elements": [
+                                {
+                                  "name": "StyledComponent",
+                                  "elements": [
+                                    {
+                                      "name": "any"
+                                    }
+                                  ],
+                                  "raw": "StyledComponent<any>"
+                                },
+                                {
+                                  "name": "FunctionComponent",
+                                  "elements": [
+                                    {
+                                      "name": "any"
+                                    }
+                                  ],
+                                  "raw": "FunctionComponent<any>"
+                                },
+                                {
+                                  "name": "ForwardRefExoticComponent",
+                                  "elements": [
+                                    {
+                                      "name": "any"
+                                    }
+                                  ],
+                                  "raw": "ForwardRefExoticComponent<any>"
+                                }
+                              ]
+                            },
+                            {
+                              "name": "ReactElement"
+                            },
+                            {
+                              "name": "Element"
+                            }
+                          ]
+                        },
+                        {
+                          "name": "undefined"
+                        }
+                      ]
+                    }
+                  }
                 }
               ]
             },
@@ -319,7 +463,31 @@
                   "name": "string"
                 },
                 {
-                  "name": "unknown"
+                  "name": "signature",
+                  "type": "function",
+                  "raw": "(item: RawItem) => T | undefined",
+                  "signature": {
+                    "arguments": [
+                      {
+                        "type": {
+                          "name": "RawItem"
+                        },
+                        "name": "item"
+                      }
+                    ],
+                    "return": {
+                      "name": "union",
+                      "raw": "T | undefined",
+                      "elements": [
+                        {
+                          "name": "boolean"
+                        },
+                        {
+                          "name": "undefined"
+                        }
+                      ]
+                    }
+                  }
                 }
               ]
             },
@@ -1165,6 +1333,6 @@
   },
   "meta": {
     "docgen": "react-docgen",
-    "durationMs": 172
+    "durationMs": 117
   }
 }
